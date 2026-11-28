@@ -1,0 +1,3321 @@
+{
+ "app": "kartochki",
+ "version": 1,
+ "folders": [
+  {
+   "name": "ADN 2025",
+   "words": [
+    {
+     "word": "Wie lautet die Abkürzung des Europäischen Übereinkommens über die Internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen?",
+     "translation": "ADN.",
+     "known": false
+    },
+    {
+     "word": "Was wird mit dem ADN geregelt?",
+     "translation": "Die Beförderungsbedingungen, von gefährlichen Gütern auf Binnenwasserstraßen mit Schiffen.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle sind im ADN die Klassen der gefährlichen Güter aufgeführt?",
+     "translation": "Unter 2.1.1.1.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle sind im ADN die Stoffe, die zur Beförderung in Tankschiffen zugelassen sind, aufgeführt?",
+     "translation": "Im Kapitel 3.2 Tabelle A und C.",
+     "known": false
+    },
+    {
+     "word": "Welche ADN Vorschriften müssen bei der Beförderung gefährlicher Güter an Bord mitgeführt werden?",
+     "translation": "Das jeweils geltende ADN und genutzte Multilaterale Abkommen.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle sind im ADN die Betriebsvorschriften aufgeführt, die während der Beförderung gefährlicher Güter in Trockengüterschiffen zu beachten sind?",
+     "translation": "In den Unterabschnitten 7.1.3.1 bis 7.1.3.99.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle sind im ADN die Betriebsvorschriften aufgeführt, die während der Beförderung gefährlicher Güter in Tankschiffen zu beachten sind?",
+     "translation": "In den Unterabschnitten 7.2.3.1 bis 7.2.3.99.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle sind im ADN die technischen Normen zum Explosionsschutz bestimmter Bauteile zu finden?",
+     "translation": "Unter Abschnitt 1.2.1 des ADN.",
+     "known": false
+    },
+    {
+     "word": "Wer ist ein „Sachkundiger“ im Sinne des ADN?",
+     "translation": "Eine Person, die über besondere Kenntnisse des ADN verfügt und dies durch eine Bescheinigung einer zuständigen Behörde nachweisen kann.",
+     "known": false
+    },
+    {
+     "word": "In welchem Teil des ADN sind die Muster des „Zulassungszeugnisses“ und des „Vorläufigen Zulassungszeugnisses“ aufgeführt?",
+     "translation": "Im Teil 8.",
+     "known": false
+    },
+    {
+     "word": "Wer ist ein „Sachkundiger“ im Sinne von 8.2.1.2 ADN?",
+     "translation": "Eine Person, die durch einen Sachkundennachweis beweisen kann, dass sie besondere Kenntnisse des ADN hat.",
+     "known": false
+    },
+    {
+     "word": "Wie lange ist die Bescheinigung über besondere Kenntnisse des ADN gültig?",
+     "translation": "5 Jahre.",
+     "known": false
+    },
+    {
+     "word": "Wozu dienen die Vorschriften des ADN?",
+     "translation": "Das ADN bestimmt die Bedingungen, unter denen gefährliche Güter auf Binnenwasserstraßen befördert werden dürfen.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle sind im ADN die Bauvorschriften für Tankschiffe des Typs N aufgeführt?",
+     "translation": "Im Teil 9, Abschnitt 9.3.3.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle sind im ADN die Bauvorschriften für Trockengüterschiffe aufgeführt?",
+     "translation": "Im Teil 9, Kapitel 9.1.",
+     "known": false
+    },
+    {
+     "word": "Was wird mit dem ADN geregelt?",
+     "translation": "Die Beförderungsbedingungen für gefährliche Güter mit Binnenschiffen.",
+     "known": false
+    },
+    {
+     "word": "Welches Regelwerk enthält die Bedingungen für die Beförderung gefährlicher Güter auf Binnenwasserstraßen?",
+     "translation": "ADN.",
+     "known": false
+    },
+    {
+     "word": "Wie lange unterliegt ein Schiff den Vorschriften des ADN?",
+     "translation": "Solange die Ladetanks, Laderäume oder Behälter an Bord nicht frei von gefährlichen Gütern und Gasen sind.",
+     "known": false
+    },
+    {
+     "word": "Unterliegt die Beförderung von 2.750 kg gefährlicher Güter der Klasse 8 Verpackungsgruppe II in Versandstücken allen Vorschriften des ADN?",
+     "translation": "Nein, es gelten die Freistellungen des ADN wegen der an Bord beförderten Mengen.",
+     "known": false
+    },
+    {
+     "word": "Welche Beförderungsvorschriften des ADN gelten für einen tragbaren Rechner, der mit Lithium-Batterien betrieben wird, und im Steuerhaus eines Schiffes mitgeführt wird?",
+     "translation": "Es gilt die Vorschrift zur Freistellung für Einrichtungen zur Speicherung von elektrischer Energie in Geräten, die während der Beförderung verwendet werden.",
+     "known": false
+    },
+    {
+     "word": "Jedes Mitglied der Besatzung eines Schiffes, das gefährliche Güter befördert, muss nach den Vorschriften des ADN …",
+     "translation": "eine Sicherheitsunterweisung erhalten.",
+     "known": false
+    },
+    {
+     "word": "Wann unterliegen mitgeführte Farben, Lacke und Schmieröle für die Wartung des Schiffes den Beförderungsvorschriften des ADN?",
+     "translation": "Nie, da es eine Freistellung für gefährliche Güter zur Wartung des Schiffes gibt.",
+     "known": false
+    },
+    {
+     "word": "Welche Bedeutung haben die in Spalte (6) der Tabelle A des ADN angegebenen Sondervorschriften?",
+     "translation": "Diese Sondervorschriften betreffen insbesondere Beförderungsverbote oder Freistellungen.",
+     "known": false
+    },
+    {
+     "word": "Wer hat auf Grund seiner Sicherheitspflichten darauf zu achten, dass das Schiff nicht überladen wird?",
+     "translation": "Der Beförderer.",
+     "known": false
+    },
+    {
+     "word": "Was muss der hauptverantwortliche Schiffsführer tun, wenn an einem zur Beförderung übergebenen Tankcontainer die Gefahrzettel nicht mit dem Beförderungsdokument übereinstimmen?",
+     "translation": "Den Tankcontainer nicht befördern, bis die zutreffende Kennzeichnung angebracht ist.",
+     "known": false
+    },
+    {
+     "word": "Bis zu welcher Bruttomasse sind gefährliche Güter der Klasse 3, Verpackungsgruppe I vom ADN freigestellt?",
+     "translation": "Bis zu 300 kg, aber nur in Versandstücken.",
+     "known": false
+    },
+    {
+     "word": "In welchem Umfang müssen die neben dem ADN-Sachkundigen an Bord beschäftigten Personen mit den Vorschriften für die Beförderung gefährlicher Güter vertraut sein?",
+     "translation": "Entsprechend ihren Aufgaben und Verantwortlichkeiten.",
+     "known": false
+    },
+    {
+     "word": "Nach einer Änderung des ADN muss das Schiff nicht den neuen Bauvorschriften entsprechen …",
+     "translation": "wenn für diese Bauvorschrift eine Übergangsvorschrift erlassen wurde.",
+     "known": false
+    },
+    {
+     "word": "Wozu dienen Multilaterale Abkommen im Sinne des ADN?",
+     "translation": "Es werden bestimmte Beförderungen unter zeitweiligen Abweichungen vom ADN genehmigt.",
+     "known": false
+    },
+    {
+     "word": "Was sind im Sinne des ADN „gefährliche Güter mit hohem Gefahrenpotential“?",
+     "translation": "Güter, bei denen die Möglichkeit eines Missbrauchs zu terroristischen Zwecken besteht.",
+     "known": false
+    },
+    {
+     "word": "Wer muss die besondere Ausrüstung auf ihre ordnungsgemäße Funktion prüfen?",
+     "translation": "Eine vom Hersteller zugelassene Person.",
+     "known": false
+    },
+    {
+     "word": "Wie hoch muss der Flammpunkt der Kraftstoffe (außer LNG) sein, mit denen die Verbrennungsmotoren an Bord eines Schiffes, welches Gefahrgut befördert, betrieben werden dürfen?",
+     "translation": "> 55 °C.",
+     "known": false
+    },
+    {
+     "word": "Im Kapitel 3.2 Tabelle A wird ein Toximeter vorgeschrieben. Muss dieses auch auf Schubleichtern ohne Wohnräume vorhanden sein?",
+     "translation": "Nein, es genügt, wenn das Schubboot oder das Schiff, das die gekuppelte Zusammenstellung antreibt, mit einem solchen Gerät ausgerüstet ist.",
+     "known": false
+    },
+    {
+     "word": "Für welchen flüssigen Kraftstoff (außer LNG) ist die Verwendung auf Schiffen, die gefährliche Güter befördern, verboten?",
+     "translation": "Kraftstoff mit einem Flammpunkt ≤ 55 °C.",
+     "known": false
+    },
+    {
+     "word": "Wie weit müssen die Ansaugöffnungen der Verbrennungsmotoren vom geschützten Bereich bzw. vom Bereich der Ladung entfernt sein?",
+     "translation": "Mindestens 2,00 m.",
+     "known": false
+    },
+    {
+     "word": "Welche Einrichtung muss sich in den Abgasrohrleitungen eines Schiffes, das Gefahrgut befördert, befinden?",
+     "translation": "Ein Funkenfänger.",
+     "known": false
+    },
+    {
+     "word": "Wie weit müssen die Austrittsöffnungen der Abgasrohre mindestens vom geschützten Bereich bzw. vom Bereich der Ladung entfernt sein?",
+     "translation": "2,00 m.",
+     "known": false
+    },
+    {
+     "word": "Welcher flüssige Brennstoff ist für den Betrieb eines Heizkessels im Maschinenraum erlaubt?",
+     "translation": "Brennstoff mit einem Flammpunkt > 55 °C.",
+     "known": false
+    },
+    {
+     "word": "Wie weit müssen die Abgasrohre der Verbrennungsmotoren mindestens von den Laderaumöffnungen bzw. vom Bereich der Ladung entfernt sein?",
+     "translation": "2,00 m.",
+     "known": false
+    },
+    {
+     "word": "Wie hoch muss der Doppelboden eines Laderaums bzw. eines Aufstellungsraums mindestens sein, wenn er als Brennstofftank eingerichtet werden soll?",
+     "translation": "0,60 m.",
+     "known": false
+    },
+    {
+     "word": "Welche Schiffe müssen laut ADN unter Aufsicht einer anerkannten Klassifikationsgesellschaft gebaut und in ihre höchste Klasse eingestuft werden?",
+     "translation": "Bestimmte Doppelhüllen Trockengüterschiffe und alle Tankschiffe, die gefährliche Güter befördern.",
+     "known": false
+    },
+    {
+     "word": "In welcher Sprache oder in welchen Sprachen müssen die Gebrauchsanweisungen der laut ADN vorgeschriebenen Geräte an Bord abgefasst sein?",
+     "translation": "In der an Bord üblichen Sprache und falls erforderlich zusätzlich in deutscher, französischer oder englischer Sprache.",
+     "known": false
+    },
+    {
+     "word": "Wer muss die im ADN vorgeschriebene besondere Ausrüstung prüfen und bescheinigen?",
+     "translation": "Eine durch den jeweiligen Hersteller zugelassene Person.",
+     "known": false
+    },
+    {
+     "word": "Wo muss sich die laut ADN vorgeschriebene besondere Ausrüstung bei Schubverbänden oder gekuppelten Fahrzeugen befinden?",
+     "translation": "An Bord des Schiffes oder des Schubbootes, das für den Antrieb sorgt.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Akkumulatoren für den Betrieb des Schiffes im geschützten Bereich bzw. im Bereich der Ladung untergebracht sein?",
+     "translation": "Nein, außer bei Anwendung von Kapitel 1.6. für Tankschiffe des Typs N offen.",
+     "known": false
+    },
+    {
+     "word": "Was wird laut ADN unter dem Begriff „Rettungswinde“ verstanden?",
+     "translation": "Eine Vorrichtung, um Personen aus geschlossenen Räumen wie z.B. einem Ladetank herausholen zu können.",
+     "known": false
+    },
+    {
+     "word": "Welche Schiffstypen haben laut ADN einen „geschützten Bereich“?",
+     "translation": "Trockengüterschiffe.",
+     "known": false
+    },
+    {
+     "word": "In welchen Sprachen müssen sich die Gebrauchsanweisungen von Geräten und Einrichtungen an Bord, die laut ADN vorgeschrieben sind, abgefasst sein?",
+     "translation": "In der an Bord üblichen Sprache und falls erforderlich zusätzlich in Deutsch, Französisch oder Englisch.",
+     "known": false
+    },
+    {
+     "word": "Welche Schiffstypen haben Bereiche, die im ADN als „Zone 0“ eingestuft werden?",
+     "translation": "Tankschiffe.",
+     "known": false
+    },
+    {
+     "word": "Was wird laut ADN unter einem geeigneten Fluchtgerät verstanden?",
+     "translation": "Ein leicht anzulegendes Atemschutzgerät, das Mund, Nase und Augen des Trägers bedeckt und zur Flucht aus einem Gefahrenbereich bestimmt ist.",
+     "known": false
+    },
+    {
+     "word": "Wo dürfen laut ADN Akkumulatoren für den Betrieb des Schiffes untergebracht sein?",
+     "translation": "An Bord von Tankschiffen und Trockengüterschiffen nicht im Bereich der Ladung bzw. im geschützten Bereich, außer bei Anwendung von Kapitel 1.6. für Tankschiffe des Typs N offen.",
+     "known": false
+    },
+    {
+     "word": "Darf ein Binnenschiff zum Transport gefährlicher Güter gemäß ADN für seine Motoren LNG als Kraftstoff verwenden?",
+     "translation": "Ja, wenn die Antriebs- und Hilfssysteme den Anforderungen des ES-TRIN entsprechen.",
+     "known": false
+    },
+    {
+     "word": "Darf LNG (Flammpunkt von -188 ⁰C) als Kraftstoff auf einem Binnenschiff, das gefährliche Güter befördert, verwendet werden?",
+     "translation": "Ja, wenn die Antriebs- und Hilfssysteme die Anforderungen des ES-TRIN erfüllen.",
+     "known": false
+    },
+    {
+     "word": "Welche Unterlage muss für Gasspürgeräte und Toximeter mitgeführt werden?",
+     "translation": "Eine Gebrauchsanweisung.",
+     "known": false
+    },
+    {
+     "word": "Wie stellt man an Bord fest, ob von der Ladung herrührende giftige Gase in gefährlicher Konzentration frei geworden sind?",
+     "translation": "Mit einem Toximeter.",
+     "known": false
+    },
+    {
+     "word": "Wer muss die ordnungsgemäße Funktion der Gasspürgeräte prüfen?",
+     "translation": "Eine hierfür vom Hersteller zugelassene Person.",
+     "known": false
+    },
+    {
+     "word": "Wie ist der Explosionsbereich eines Stoffes festgelegt?",
+     "translation": "Zwischen der unteren und der oberen Explosionsgrenze.",
+     "known": false
+    },
+    {
+     "word": "Wo befindet sich der Explosionsbereich einer brennbaren Flüssigkeit?",
+     "translation": "Zwischen der unteren und der oberen Explosionsgrenze.",
+     "known": false
+    },
+    {
+     "word": "Wann und von wem müssen Messgeräte nach 8.1.6.3 geprüft werden?",
+     "translation": "Entsprechend den Angaben des jeweiligen Herstellers durch hierfür von dem betreffenden Hersteller zugelassene Personen.",
+     "known": false
+    },
+    {
+     "word": "Was bedeutet 1 ppm?",
+     "translation": "1 Teil pro 1 Million Teile.",
+     "known": false
+    },
+    {
+     "word": "Was entsteht, wenn man eine Gaskonzentration zwischen der unteren (UEG) und der oberen (OEG) Explosionsgrenze zündet?",
+     "translation": "Eine Explosion.",
+     "known": false
+    },
+    {
+     "word": "Wie ist die Lage in einem Raum mit einem Sauerstoffgehalt von 30 Vol.-% zu beurteilen?",
+     "translation": "Die Lage ist sehr feuergefährlich.",
+     "known": false
+    },
+    {
+     "word": "Was ist unter dem Gesichtspunkt einer Explosionsgefahr unter einem „mageren Gemisch“ zu verstehen?",
+     "translation": "Es ist wenig entzündbarer Stoff vorhanden.",
+     "known": false
+    },
+    {
+     "word": "Worin besteht die größte Gefahr, wenn ein Raum betreten werden muss, der lange Zeit geschlossen war?",
+     "translation": "Zu wenig Sauerstoff",
+     "known": false
+    },
+    {
+     "word": "Wie hoch ist normalerweise der Anteil Sauerstoff in der Umgebungsluft?",
+     "translation": "ca. 21 Volumenprozent.",
+     "known": false
+    },
+    {
+     "word": "Wie hoch muss der gemessene Sauerstoffgehalt sein, wenn leere Laderäume oder Ladetanks auf sichere Weise und ohne Verwendung eines umluftunabhängigen Atemschutzgeräts betreten werden sollen?",
+     "translation": "zwischen 20 und 23,5 Vol.-%.",
+     "known": false
+    },
+    {
+     "word": "Mit welchem Messgerät kann man giftige Gase und Dämpfe messen?",
+     "translation": "Mit einem Toximeter.",
+     "known": false
+    },
+    {
+     "word": "Mit welchem Gerät kann festgestellt werden, ob Explosionsgefahr besteht?",
+     "translation": "Mit einem Gasspürgerät.",
+     "known": false
+    },
+    {
+     "word": "Wofür steht die Abkürzung ppm?",
+     "translation": "Parts per million.",
+     "known": false
+    },
+    {
+     "word": "Wozu dienen an gewissen Gasprüfröhrchen die Vorröhrchen?",
+     "translation": "Um unter anderem Feuchtigkeit zu adsorbieren und Störsubstanzen zurückzuhalten.",
+     "known": false
+    },
+    {
+     "word": "Wie kann die Verwendbarkeit von Gasprüfröhrchen ermittelt werden?",
+     "translation": "Durch Kontrolle, ob das Ablaufdatum überschritten ist.",
+     "known": false
+    },
+    {
+     "word": "In welcher Messeinheit wird die explosionsfähige Atmosphäre gemessen?",
+     "translation": "In Volumenprozent.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Güter umfasst die Klasse 2?",
+     "translation": "Gase.",
+     "known": false
+    },
+    {
+     "word": "Zu welcher Klasse gehören Gase?",
+     "translation": "Klasse 2.",
+     "known": false
+    },
+    {
+     "word": "Zu welcher Klasse gehören entzündbare flüssige Stoffe?",
+     "translation": "Klasse 3.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Güter gehören zur Klasse 3?",
+     "translation": "Entzündbare flüssige Stoffe.",
+     "known": false
+    },
+    {
+     "word": "Was ist die Hauptgefahr einer gefährlichen Flüssigkeit der Klasse 8?",
+     "translation": "Ätzende Wirkung.",
+     "known": false
+    },
+    {
+     "word": "Zu welcher Klasse gehören die organischen Peroxide?",
+     "translation": "Klasse 5.2.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Güter gehören zur Klasse 8?",
+     "translation": "Ätzende Stoffe.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Güter gehören zur Klasse 6.2?",
+     "translation": "Ansteckungsgefährliche Stoffe.",
+     "known": false
+    },
+    {
+     "word": "Was ist die Hauptgefahr einer gefährlichen Flüssigkeit der Klasse 3?",
+     "translation": "Entzündbarkeit.",
+     "known": false
+    },
+    {
+     "word": "Was ist die Hauptgefahr einer entzündbaren Flüssigkeit der Klasse 6.1?",
+     "translation": "Giftigkeit.",
+     "known": false
+    },
+    {
+     "word": "Kann ein gefährliches Gut nach ADN mehrere Gefahren aufweisen?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "Was ist die Zündtemperatur?",
+     "translation": "Die experimentell ermittelte niedrigste Temperatur einer heißen Oberfläche, bei der die Entzündung eines brennbaren Stoffes als Gas/Luft- oder Dampf/Luft-Gemisch eintritt.",
+     "known": false
+    },
+    {
+     "word": "Was ist der Flammpunkt?",
+     "translation": "Die niedrigste Temperatur eines flüssigen Stoffes, bei der seine Dämpfe mit der Luft ein entzündbares Gemisch bilden.",
+     "known": false
+    },
+    {
+     "word": "Handelt es sich bei einer Ladung beschädigter Autobatterien um Gefahrgut?",
+     "translation": "Ja, beschädigte Batterien gelten als Gefahrgut.",
+     "known": false
+    },
+    {
+     "word": "Weshalb sind brennbare Stäube besonders gefährlich?",
+     "translation": "Weil es beim Aufwirbeln zu Staubexplosionen kommen kann.",
+     "known": false
+    },
+    {
+     "word": "Wie verhält sich UN 1203, BENZIN bei Erwärmung?",
+     "translation": "Es dehnt sich aus.",
+     "known": false
+    },
+    {
+     "word": "Welche Bedeutung haben die Buchstaben TF in folgender Bezeichnung: UN 1053, SCHWEFELWASSERSTOFF, Klasse 2, 2 TF?",
+     "translation": "Giftig, entzündbar.",
+     "known": false
+    },
+    {
+     "word": "Welche Bedeutung hat die Verpackungsgruppe II bei Stoffen der Klasse 6.1?",
+     "translation": "Giftig.",
+     "known": false
+    },
+    {
+     "word": "Was bedeuten die Verpackungsgruppen I, II oder III bei Stoffen der Klasse 3?",
+     "translation": "Sie geben den Grad der Gefährlichkeit an.",
+     "known": false
+    },
+    {
+     "word": "Welche Bedeutung hat die Verpackungsgruppe I bei Stoffen der Klasse 3?",
+     "translation": "Stoff mit hoher Gefahr.",
+     "known": false
+    },
+    {
+     "word": "Welche Bedeutung hat die Verpackungsgruppe III bei Stoffen der Klasse 8?",
+     "translation": "Schwach ätzender Stoff.",
+     "known": false
+    },
+    {
+     "word": "Welche Gefahr entsteht durch Auslaufen der tiefgekühlten, verflüssigten Gase Helium, Stickstoff, Kohlendioxid?",
+     "translation": "Erstickungsgefahr für Mensch und Tier.",
+     "known": false
+    },
+    {
+     "word": "Welches der folgenden Gase ist entzündbar?",
+     "translation": "UN 1978, PROPAN, Klasse 2, 2F.",
+     "known": false
+    },
+    {
+     "word": "Was ist die Hauptgefahr bei einem gefährlichen Stoff der Klasse 5.1?",
+     "translation": "Entzündend (oxidierend) wirkender Stoff.",
+     "known": false
+    },
+    {
+     "word": "Welche wesentliche Eigenschaft haben PROPAN, ARGON und KOHLENDIOXID?",
+     "translation": "Schwerer als Luft.",
+     "known": false
+    },
+    {
+     "word": "Was ist die Hauptgefahr bei einer gefährlichen Flüssigkeit der Klasse 8?",
+     "translation": "Ätzende Wirkung.",
+     "known": false
+    },
+    {
+     "word": "Zu welcher Klasse gehören Stoffe, die die Hauptgefahr „giftig“ haben?",
+     "translation": "Klasse 6.1.",
+     "known": false
+    },
+    {
+     "word": "Zu welcher Klasse gehören Stoffe, die die Hauptgefahr „entzündend (oxidierend) wirkend“ haben?",
+     "translation": "Klasse 5.1.",
+     "known": false
+    },
+    {
+     "word": "Welche Gefahrgüter gehören der Klasse 9 an?",
+     "translation": "Verschiedene gefährliche Stoffe und Gegenstände.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Stoffe gehören der Klasse 8 an?",
+     "translation": "Ätzende Stoffe.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Stoffe gehören der Klasse 7 an?",
+     "translation": "Radioaktive Stoffe.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Stoffe gehören der Klasse 6.2 an?",
+     "translation": "Ansteckungsgefährliche Stoffe.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Stoffe gehören der Klasse 6.1 an?",
+     "translation": "Giftige Stoffe.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Stoffe gehören der Klasse 5.2 an?",
+     "translation": "Organische Peroxide.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Stoffe gehören der Klasse 5.1 an?",
+     "translation": "Entzündend (oxidierend) wirkende Stoffe.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Stoffe gehören der Klasse 4.3 an?",
+     "translation": "Stoffe, die in Berührung mit Wasser entzündbare Gase entwickeln.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Stoffe gehören der Klasse 4.2 an?",
+     "translation": "Selbstentzündliche Stoffe.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Stoffe gehören der Klasse 4.1 an?",
+     "translation": "Entzündbare feste Stoffe.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Stoffe gehören der Klasse 2 an?",
+     "translation": "Gase.",
+     "known": false
+    },
+    {
+     "word": "Welche gefährlichen Stoffe gehören der Klasse 3 an?",
+     "translation": "Entzündbare flüssige Stoffe.",
+     "known": false
+    },
+    {
+     "word": "Welcher Klasse sind entzündbare flüssige Stoffe zuzuordnen?",
+     "translation": "Klasse 3.",
+     "known": false
+    },
+    {
+     "word": "Welcher Klasse sind radioaktive Stoffe zuzuordnen?",
+     "translation": "Klasse 7.",
+     "known": false
+    },
+    {
+     "word": "Welcher Klasse sind ätzende Stoffe zuzuordnen?",
+     "translation": "Klasse 8.",
+     "known": false
+    },
+    {
+     "word": "Welcher Klasse ist UN 1134, CHLORBENZEN zuzuordnen?",
+     "translation": "Klasse 3.",
+     "known": false
+    },
+    {
+     "word": "Die Dichte von Flüssigkeitsdämpfen ist im Verhältnis zur Dichte der Außenluft meist …",
+     "translation": "höher.",
+     "known": false
+    },
+    {
+     "word": "Wie lautet der lateinische Name für Sauerstoff?",
+     "translation": "Oxygenium.",
+     "known": false
+    },
+    {
+     "word": "Wofür steht der Buchstabe „N“ in chemischen Formeln?",
+     "translation": "Für Stickstoff.",
+     "known": false
+    },
+    {
+     "word": "Was ist das Elementsymbol für Kohlenstoff?",
+     "translation": "C.",
+     "known": false
+    },
+    {
+     "word": "Was ist der Siedepunkt einer Flüssigkeit?",
+     "translation": "Die Temperatur, bei der ein Stoff bei normalem atmosphärischem Druck vom flüssigen in den gasförmigen Aggregatzustand übergeht.",
+     "known": false
+    },
+    {
+     "word": "Wovon ist der Aggregatzustand eines Stoffes abhängig?",
+     "translation": "Von Druck und Temperatur.",
+     "known": false
+    },
+    {
+     "word": "Was ist der Siedepunkt einer Flüssigkeit?",
+     "translation": "Die Temperatur, bei der ein Stoff bei normalem atmosphärischem Druck vom flüssigen in den gasförmigen Aggregatzustand übergeht.",
+     "known": false
+    },
+    {
+     "word": "Wie nennt man den Übergang vom flüssigen in den gasförmigen Aggregatzustand?",
+     "translation": "Verdampfen.",
+     "known": false
+    },
+    {
+     "word": "Was bedeutet oxidieren?",
+     "translation": "Die Reaktion eines Stoffes mit Sauerstoff.",
+     "known": false
+    },
+    {
+     "word": "Wodurch werden Polymerisationsreaktionen oft eingeleitet?",
+     "translation": "Durch einen Temperaturanstieg.",
+     "known": false
+    },
+    {
+     "word": "Was geschieht in einem Tank mit gesättigtem Dampf, wenn die Temperatur sinkt?",
+     "translation": "Ein Teil des Dampfes kondensiert.",
+     "known": false
+    },
+    {
+     "word": "In welchem Flammpunktbereich ist eine brennbare Flüssigkeit am leichtesten zu entzünden?",
+     "translation": "Unter 23 °C.",
+     "known": false
+    },
+    {
+     "word": "Wie wird der Flammpunkt angegeben?",
+     "translation": "In °C.",
+     "known": false
+    },
+    {
+     "word": "Welche Bedeutung hat der kubische Ausdehnungskoeffizient einer Flüssigkeit?",
+     "translation": "Wert der Volumenausdehnung der Flüssigkeit je °C.",
+     "known": false
+    },
+    {
+     "word": "Wo findet die Verdampfung einer Flüssigkeit statt?",
+     "translation": "Direkt an der Oberfläche der Flüssigkeit.",
+     "known": false
+    },
+    {
+     "word": "Was bedeutet bei Flüssigkeiten der Begriff „Viskosität“?",
+     "translation": "die innere Reibung.",
+     "known": false
+    },
+    {
+     "word": "Wie nennt man die innere Reibung einer Flüssigkeit?",
+     "translation": "Viskosität.",
+     "known": false
+    },
+    {
+     "word": "Was passiert bei einem Temperaturanstieg eines Stoffes im Allgemeinen?",
+     "translation": "Die Geschwindigkeit der Moleküle wird höher.",
+     "known": false
+    },
+    {
+     "word": "Bei welcher Temperatur beträgt die Bewegungsenergie der Moleküle 0?",
+     "translation": "-273 °C.",
+     "known": false
+    },
+    {
+     "word": "Um Polymerisation zu vermeiden wird gewissen Produkten ein Stoff zugefügt. Worum handelt es sich bei diesem Stoff?",
+     "translation": "Um einen Stabilisator.",
+     "known": false
+    },
+    {
+     "word": "Wie groß ist die Masse von 1 m3 reinem Wasser bei 4 °C?",
+     "translation": "1000 kg.",
+     "known": false
+    },
+    {
+     "word": "Bei welcher Temperatur hat 1 m3 reines Wasser eine Masse von 1000 kg?",
+     "translation": "4 °C.",
+     "known": false
+    },
+    {
+     "word": "Warum ist Stickstoff ein problematisches Gas?",
+     "translation": "Weil es geruchlos ist.",
+     "known": false
+    },
+    {
+     "word": "Warum sollen aus der Ladung herrührende Gaswolken gemieden werden?",
+     "translation": "Weil sie in den meisten Fällen den Sauerstoffgehalt vermindern.",
+     "known": false
+    },
+    {
+     "word": "Welcher der nachstehenden Stoffe kann über die Haut in den Körper aufgenommen werden und dadurch eine Gesundheitsschädigung hervorrufen?",
+     "translation": "Benzen.",
+     "known": false
+    },
+    {
+     "word": "Bei welchem Stoff treten bei Berührung mit der Haut schwere Wunden auf?",
+     "translation": "Schwefelsäure.",
+     "known": false
+    },
+    {
+     "word": "Welcher der nachstehend genannten Stoffe ist ein Inertgas?",
+     "translation": "Stickstoff.",
+     "known": false
+    },
+    {
+     "word": "Um Polymerisation zu vermeiden, ist was hinzuzufügen?",
+     "translation": "Ein Stabilisator.",
+     "known": false
+    },
+    {
+     "word": "Welchen pH-Wert hat eine starke Säure?",
+     "translation": "0 bis 3.",
+     "known": false
+    },
+    {
+     "word": "Welche Eigenschaft haben Stoffe der Klasse 5.1?",
+     "translation": "Entzündend (oxidierend) wirkend.",
+     "known": false
+    },
+    {
+     "word": "Was ist Polymerisation?",
+     "translation": "Eine chemische Reaktion.",
+     "known": false
+    },
+    {
+     "word": "Zu welcher Klasse zählt die Zusatzgefahr bei UN 1230, METHANOL?",
+     "translation": "Klasse 6.1.",
+     "known": false
+    },
+    {
+     "word": "Zu welcher Klasse gehören explosive Stoffe und Gegenstände mit Explosivstoff?",
+     "translation": "Klasse 1.",
+     "known": false
+    },
+    {
+     "word": "Ist für den Inhalt des Treibstofftanks von 42 000 l Gasöl das ADN anzuwenden?",
+     "translation": "Nein, das Gasöl für den Antrieb des Schiffes, ist von der Anwendung des ADN freigestellt.",
+     "known": false
+    },
+    {
+     "word": "In welchem Fall sind Sondervorschriften nach Kapitel 3.3. anwendbar?",
+     "translation": "Wenn sie in Tabelle A Spalte (6) bei einer UN-Nummer oder Stoffnummer eingetragen sind.",
+     "known": false
+    },
+    {
+     "word": "Dürfen sich auf einem Schiff, das gefährliche Güter befördert, Personen aufhalten, die nicht zur Schiffsbesatzung gehören, normalerweise nicht an Bord leben oder nicht aus dienstlichen Gründen an Bord sind?",
+     "translation": "Nein, soweit nicht in Teil 7 etwas anderes bestimmt ist.",
+     "known": false
+    },
+    {
+     "word": "Sind beim Laden und Löschen außer den Bestimmungen des ADN noch zusätzliche Vorschriften zu beachten?",
+     "translation": "Ja, z.B. Hafenverordnungen / Hafenordnungen.",
+     "known": false
+    },
+    {
+     "word": "Darf ein gefährliches Gut außerhalb dafür zugelassener Umschlagstellen von einem Schiff auf ein anderes umgeladen werden?",
+     "translation": "Ja, mit Genehmigung der zuständigen Behörde.",
+     "known": false
+    },
+    {
+     "word": "Für welche Versandstücke mit gefährlichen Gütern ist nach den Vorschriften des ADN die Beförderung verboten?",
+     "translation": "Versandstücke, die nicht den internationalen Gefahrgutvorschriften entsprechen.",
+     "known": false
+    },
+    {
+     "word": "Wer muss sich vergewissern, dass die gefährlichen Güter nach ADN klassifiziert sind?",
+     "translation": "Der Absender.",
+     "known": false
+    },
+    {
+     "word": "Wer ist an Bord des Schiffes verantwortlich für die Bezeichnung des Schiffes mit blauem Kegel/blauem Licht?",
+     "translation": "Der Beförderer (Schiffsführer).",
+     "known": false
+    },
+    {
+     "word": "Wer ist für das Einholen der Bezeichnung mit einem blauen Kegel/blauen Licht verantwortlich?",
+     "translation": "Der Beförderer (Schiffsführer).",
+     "known": false
+    },
+    {
+     "word": "Unter welchen Voraussetzungen darf die Antriebsmaschine eines Tankschiffs oder Trockengüterschiffs nach ADN mit LNG angetrieben werden?",
+     "translation": "Das Antriebssystem muss den anwendbaren Anforderungen des ES-TRIN entsprechen.",
+     "known": false
+    },
+    {
+     "word": "Welche Mengen an gefährlichen Gütern dürfen nach ADN mit Trockengüterschiffen befördert werden?",
+     "translation": "Das ist abhängig von der Klasse der gefährlichen Güter und der Bauweise des Schiffes.",
+     "known": false
+    },
+    {
+     "word": "In welchen Regelwerken gibt es Bestimmungen für die Bezeichnung eines Schiffes, das gefährliche Güter befördert?",
+     "translation": "In der CEVNI oder darauf beruhende nationale Vorschriften und dem ADN.",
+     "known": false
+    },
+    {
+     "word": "Welche Personen dürfen sich neben der Besatzung auf einem Schiff, das gefährliche Güter befördert, aufhalten?",
+     "translation": "Personen, die normalerweise an Bord leben.",
+     "known": false
+    },
+    {
+     "word": "Wer ist an Bord dafür verantwortlich, dass bei der Beförderung von Gefahrgut die Vorschriften des ADN eingehalten werden?",
+     "translation": "Der Schiffsführer/ Beförderer.",
+     "known": false
+    },
+    {
+     "word": "CEVNI, Artikel 3.14 Wie stellt man fest, ob ein Schiff mit blauem Kegel / blauem Licht bezeichnet werden muss?",
+     "translation": "Anhand der Tabelle A und 7.1.5.0.2 oder der Tabelle C und 7.2.5.0.",
+     "known": false
+    },
+    {
+     "word": "Wann darf außerhalb einer dafür zugelassenen Umschlagstelle Ladung umgeladen werden?",
+     "translation": "Wenn die zuständige Behörde dies genehmigt hat.",
+     "known": false
+    },
+    {
+     "word": "Ein Ladetank wurde mit 50 000 Liter Benzin UN 1203 mit einer Temperatur von 10 °C befüllt. Die Temperatur des Benzins steigt auf 20 °C. Der kubische Ausdehnungskoeffizient von Benzin beträgt 0,001 per °C. Wie viel Liter Benzin befinden sich nach der Temperaturerhöhung im Ladetank?",
+     "translation": "50 500 Liter.",
+     "known": false
+    },
+    {
+     "word": "Ein mit gefährlichen Gütern beladenes Schiff kann wegen Niedrigwasser seine Reise nicht fortsetzen. Ein Teil der Ladung muss außerhalb einer Umschlagstelle auf ein anderes Schiff umgeladen werden. Was schreibt das ADN in diesem Fall vor?",
+     "translation": "Das Umladen darf nur mit Genehmigung der zuständigen Behörde erfolgen.",
+     "known": false
+    },
+    {
+     "word": "Was ist nach CEVNI oder darauf beruhender nationaler Vorschriften das „Bleib-weg-Signal“?",
+     "translation": "Ein kombiniertes Schall- und Sichtzeichen.",
+     "known": false
+    },
+    {
+     "word": "Was trifft auf stillliegende Schiffe mit einer Bezeichnung nach 3.2 Tabelle A, Spalte (12) zu (wenn keine Befreiungen durch die zuständige Behörde vorliegen)?",
+     "translation": "Ein Sachkundiger nach 8.2.1 muss an Bord sein.",
+     "known": false
+    },
+    {
+     "word": "Welchen Abstand muss ein Schiff, das einen blauen Kegel / ein blaues Licht führt mindestens einhalten, wenn es vor einer Schleuse oder Brücke wartet?",
+     "translation": "100 m.",
+     "known": false
+    },
+    {
+     "word": "Welchen Abstand muss ein Schiff, das zwei blaue Kegel / zwei blaue Lichter führt, im Normalfall mindestens einhalten, wenn es vor einer Schleuse oder Brücke wartet?",
+     "translation": "100 m.",
+     "known": false
+    },
+    {
+     "word": "Was muss für stillliegende Tankschiffe mit Gefahrgut erfüllt sein, wenn keine Befreiungen durch die zuständige Behörde vorliegen?",
+     "translation": "Ein Sachkundiger nach 8.2.1 muss an Bord sein.",
+     "known": false
+    },
+    {
+     "word": "Wozu dienen die im ADN aufgeführten Evakuierungsmittel an Lade- und Löschstellen für gefährliche Güter?",
+     "translation": "Damit sich die Menschen an Bord aus einer Gefahr in Sicherheit bringen können.",
+     "known": false
+    },
+    {
+     "word": "Warum müssen an Lade- und Löschstellen für gefährliche Güter Evakuierungsmittel vorhanden sein?",
+     "translation": "Damit das Schiff in Notfällen verlassen werden kann.",
+     "known": false
+    },
+    {
+     "word": "Wer hat sicherzustellen, dass an einer Ladestelle für gefährliche Güter die vorgeschriebenen Evakuierungsmittel vorhanden sind?",
+     "translation": "Der Verlader oder der Befüller zusammen mit dem Beförderer.",
+     "known": false
+    },
+    {
+     "word": "Wer ist für die Bereitstellung der Evakuierungsmittel an einer Ladestelle für gefährliche Güter zuständig?",
+     "translation": "Vorrangig der Befüller oder Verlader zusammen mit dem Beförderer.",
+     "known": false
+    },
+    {
+     "word": "Wann hat der Beförderer beim Entladen von UN 1203 für die Bereitstellung eines zweiten Evakuierungsmittels zu sorgen?",
+     "translation": "Wenn der Entlader nur ein Evakuierungsmittel bereitgestellt hat.",
+     "known": false
+    },
+    {
+     "word": "Was ist zu tun, bevor mit dem Entladen von Gefahrgut in Tankcontainern an einer Löschstelle ohne Evakuierungsmittel begonnen wird?",
+     "translation": "Vor dem Entladen ist die Zustimmung der zuständigen Behörde einzuholen.",
+     "known": false
+    },
+    {
+     "word": "An einer Löschstelle für Mineralölprodukte werden keine Evakuierungsmittel vorgehalten. In welchem Fall darf ohne Zustimmung der zuständigen Behörde mit dem Löschen des Tankschiffes begonnen werden?",
+     "translation": "In keinem Fall.",
+     "known": false
+    },
+    {
+     "word": "Wodurch wird eine Schutzzone an Bord des Schiffes gebildet?",
+     "translation": "Durch eine Wassersprühanlage.",
+     "known": false
+    },
+    {
+     "word": "Wie lange muss eine Schutzzone an Bord Schutz vor den Risiken durch die Ladung bieten?",
+     "translation": "Eine Stunde.",
+     "known": false
+    },
+    {
+     "word": "Wann reicht das Beiboot als alleiniges Evakuierungsmittel beim Laden oder Löschen von gefährlichen Gütern aus?",
+     "translation": "Nie.",
+     "known": false
+    },
+    {
+     "word": "Ein Tankschiff soll an einer Ladestelle Gefahrgut mit der UN-Nummer 1830 SCHWEFELSÄURE mit mehr als 51 % Säure laden. Dort ist ein fester Fluchtweg vorhanden, der sich außerhalb des Bereichs der Ladung befindet. Ist ein Evakuierungsmittel ausreichend?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff befördert UN 1365 BAUMWOLLE; NASS. Welche Evakuierungsmittel sind nicht zulässig?",
+     "translation": "Ein oder mehrere Evakuierungsboote.",
+     "known": false
+    },
+    {
+     "word": "Ein Schiff hat 4 Ladetanks und die zugelassene relative Dichte gemäß Zulassungszeugnis ist 1. Die relative Dichte des zu ladenden und in der Schiffstoffliste genannten Stoffes beträgt 2. Welcher Füllungsgrad der Ladetanks ist zulässig?",
+     "translation": "Alle Ladetanks 50 %.",
+     "known": false
+    },
+    {
+     "word": "Der hauptverantwortliche Schiffsführer eines Verbandes ist der einzige Sachkundige an Bord. Das Motortankschiff wurde bereits entladen, ist aber noch nicht entgast. Der Tankschubleichter soll bei der Umschlagsstelle entladen werden. Darf sich das Motortankschiff entfernen?",
+     "translation": "Ja, aber nur wenn auf dem Schubleichter ein weiterer Sachkundiger bereitgestellt werden kann, der für die Be- und Entladung und für die Ballastierung des Tankschubleichters die Verantwortung trägt.",
+     "known": false
+    },
+    {
+     "word": "Wer muss die im ADN geforderten Messungen an Bord durchführen?",
+     "translation": "Ein Sachkundiger gemäß Unterabschnitt 8.2.1.2 ADN.",
+     "known": false
+    },
+    {
+     "word": "Wer muss sich durch eine Sichtprüfung vergewissern, dass das Schiff keine offensichtlichen Mängel aufweist?",
+     "translation": "Der Beförderer/Schiffsführer.",
+     "known": false
+    },
+    {
+     "word": "Wann muss der Beförderer einen Unfallbericht abgeben?",
+     "translation": "Bei jedem schweren Unfall oder Zwischenfall bei der Beförderung.",
+     "known": false
+    },
+    {
+     "word": "Wie lange gelten für ein Schiff die Vorschriften des ADN, wenn keine Freistellungen anwendbar sind?",
+     "translation": "Solange Laderäume, Ladetanks und Behälter noch Reste von gefährlichen Stoffen und Gasen enthalten.",
+     "known": false
+    },
+    {
+     "word": "Was hat Vorrang, wenn örtliche Vorschriften zu gleichen Sachverhalten im Widerspruch zum ADN stehen?",
+     "translation": "Das ADN.",
+     "known": false
+    },
+    {
+     "word": "Woran erkennt man, ob ein gefährliches Gut in Binnenschiffen auch in loser Schüttung oder in Ladetanks befördert werden darf?",
+     "translation": "An dem zutreffenden Eintrag in Tabelle A des ADN.",
+     "known": false
+    },
+    {
+     "word": "Für welche Güter wird ein Sicherungsplan benötigt?",
+     "translation": "Für gefährliche Güter mit hohem Gefahrenpotenzial.",
+     "known": false
+    },
+    {
+     "word": "Wie heißt das Dokument, das für jedes zu befördernde gefährliche Gut nach ADN vom Absender ausgestellt und an Bord mitgeführt wird?",
+     "translation": "Beförderungspapier.",
+     "known": false
+    },
+    {
+     "word": "Wozu dient das Beförderungspapier nach ADN?",
+     "translation": "Zur Identifizierung der nach ADN beförderten gefährlichen Güter.",
+     "known": false
+    },
+    {
+     "word": "Welche Angaben müssen die Beförderungspapiere über die geladenen gefährlichen Güter enthalten?",
+     "translation": "Die in 5.4.1 vorgeschriebenen Vermerke.",
+     "known": false
+    },
+    {
+     "word": "Welche der folgenden Angaben müssen im Beförderungspapier nach ADN enthalten sein?",
+     "translation": "Den Namen und die Anschrift des Empfängers (der Empfänger).",
+     "known": false
+    },
+    {
+     "word": "Welche der folgenden Angaben müssen unter anderem im Beförderungspapier nach ADN enthalten sein?",
+     "translation": "Die offizielle Benennung des Stoffes, die UN-Nummer / Stoffnummer und gegebenenfalls die Verpackungsgruppe.",
+     "known": false
+    },
+    {
+     "word": "Muss der Schiffsführer darauf achten, dass alle betroffenen Mitglieder der Besatzung über die schriftlichen Weisungen informiert sind und sie anwenden können?",
+     "translation": "Ja, andernfalls wären die Personen an Bord im Störfall nicht in der Lage, richtig zu reagieren.",
+     "known": false
+    },
+    {
+     "word": "Welches der nachstehenden Dokumente muss sich gemäß ADN neben anderen an Bord befinden?",
+     "translation": "Das Beförderungspapier.",
+     "known": false
+    },
+    {
+     "word": "Wer hat dem Schiffsführer die bei der Beförderung gefährlicher Güter auf Binnenwasserstraßen an Bord mitzuführenden schriftlichen Weisungen bereitzustellen?",
+     "translation": "Der Beförderer.",
+     "known": false
+    },
+    {
+     "word": "Wer ist verantwortlich für die Erteilung des Zulassungszeugnisses?",
+     "translation": "Die zuständige Behörde einer Vertragspartei des ADN-Übereinkommens.",
+     "known": false
+    },
+    {
+     "word": "Wie lange ist ein Zulassungszeugnis ohne Verlängerung maximal gültig?",
+     "translation": "Fünf Jahre.",
+     "known": false
+    },
+    {
+     "word": "Wie heißt das Dokument, das Hinweise für das Verhalten bei Unfällen oder Zwischenfällen, die sich während der Beförderung gefährlicher Güter ereignen können enthält?",
+     "translation": "Schriftliche Weisungen.",
+     "known": false
+    },
+    {
+     "word": "In welchem Dokument sind die Maßnahmen beschrieben, die bei einem Unfall oder Zwischenfall zu ergreifen sind?",
+     "translation": "In den schriftlichen Weisungen.",
+     "known": false
+    },
+    {
+     "word": "Wer muss dem Schiffsführer die schriftlichen Weisungen bereitstellen?",
+     "translation": "Der Beförderer.",
+     "known": false
+    },
+    {
+     "word": "Wozu dienen die schriftlichen Weisungen nach 5.4.3.1 ADN?",
+     "translation": "Als Instruktion für das Verhalten bei unfallbedingten Notfallsituationen.",
+     "known": false
+    },
+    {
+     "word": "In welchem Dokument sind die Maßnahmen beschrieben, die bei einem Unfall unmittelbar zu ergreifen sind, sofern diese sicher und praktisch durchgeführt werden können?",
+     "translation": "In den schriftlichen Weisungen.",
+     "known": false
+    },
+    {
+     "word": "In welchem Dokument sind die Gefahreneigenschaften, die während der Beförderung bestimmter gefährlicher Güter bei Unfällen auftreten können, beschrieben?",
+     "translation": "In den schriftlichen Weisungen.",
+     "known": false
+    },
+    {
+     "word": "In welchen Sprachen müssen die schriftlichen Weisungen abgefasst sein?",
+     "translation": "In der Sprache oder in den Sprachen, die der Schiffsführer und der Sachkundige lesen und verstehen können.",
+     "known": false
+    },
+    {
+     "word": "Wo und wie sind die schriftlichen Weisungen an Bord mitzuführen, wenn ein Schiff ein gefährliches Gut befördert?",
+     "translation": "Im Steuerhaus an leicht zugänglicher Stelle.",
+     "known": false
+    },
+    {
+     "word": "Wer hat darauf zu achten, dass die Besatzung die schriftlichen Weisungen versteht und in der Lage ist, die Weisungen richtig anzuwenden?",
+     "translation": "Der Schiffsführer.",
+     "known": false
+    },
+    {
+     "word": "Bei wem muss der Schiffsführer darauf achten, dass die schriftlichen Weisungen verstanden und richtig angewendet werden?",
+     "translation": "Bei allen Personen an Bord.",
+     "known": false
+    },
+    {
+     "word": "Wozu ist der Schiffsführer verpflichtet, wenn er mit seinem Schiff ein gefährliches Gut befördert?",
+     "translation": "Er hat darauf zu achten, dass alle Personen an Bord die schriftlichen Weisungen verstehen und in der Lage sind die Anweisungen richtig anzuwenden.",
+     "known": false
+    },
+    {
+     "word": "Wann müssen die schriftlichen Weisungen eingesehen werden?",
+     "translation": "Vor dem Ladebeginn.",
+     "known": false
+    },
+    {
+     "word": "In welchem Begleitdokument sind Gefahren beschrieben, die von den beförderten gefährlichen Gütern ausgehen?",
+     "translation": "In den schriftlichen Weisungen.",
+     "known": false
+    },
+    {
+     "word": "In welcher Sprache oder in welchen Sprachen müssen die durch den Absender in das Beförderungspapier einzutragenden Vermerke mindestens abgefasst sein, wenn gefährliche Güter von den Niederlanden nach Österreich befördert werden?",
+     "translation": "Niederländisch und zusätzlich in Deutsch, Französisch oder Englisch.",
+     "known": false
+    },
+    {
+     "word": "Was muss mit den schriftlichen Weisungen gemacht werden?",
+     "translation": "Sie müssen während der Beförderung im Steuerhaus aufbewahrt werden.",
+     "known": false
+    },
+    {
+     "word": "Wo müssen die schriftlichen Weisungen aufbewahrt werden?",
+     "translation": "Im Steuerhaus.",
+     "known": false
+    },
+    {
+     "word": "In welchem Dokument wird beschrieben, wie bei Unfällen oder Zwischenfällen gehandelt werden muss?",
+     "translation": "In den schriftlichen Weisungen.",
+     "known": false
+    },
+    {
+     "word": "In welchem Dokument sind die bei Unfällen mit gefährlichen Gütern zu treffenden Maßnahmen beschrieben?",
+     "translation": "In den schriftlichen Weisungen.",
+     "known": false
+    },
+    {
+     "word": "Wo kann die Besatzung nachlesen, welche Maßnahmen bei einem Unfall oder Zwischenfall ergriffen werden müssen?",
+     "translation": "In den schriftlichen Weisungen.",
+     "known": false
+    },
+    {
+     "word": "Welche Behörde ist berechtigt, das Zulassungszeugnis endgültig einzuziehen?",
+     "translation": "Die Behörde, die das Zulassungszeugnis ausgestellt hat.",
+     "known": false
+    },
+    {
+     "word": "Wie lange ist ein vorläufiges Zulassungszeugnis für ein Schiff, das unmittelbar nach einer Havarie nicht mehr allen Vorschriften des ADN entspricht, gültig?",
+     "translation": "Für eine einmalige Fahrt und für eine bestimmte Ladung.",
+     "known": false
+    },
+    {
+     "word": "In welchem Dokument muss vermerkt sein, dass der beförderte Stoff umweltgefährdend ist?",
+     "translation": "Im Beförderungspapier.",
+     "known": false
+    },
+    {
+     "word": "Für die Beförderung von bestimmten gefährlichen Gütern ist die Schutzausrüstung nach 8.1.5.1 nicht ausreichend. Wie erfährt der Schiffsführer, welche zusätzliche Schutzausrüstung er an Bord des Schiffes mitführen muss?",
+     "translation": "Diese Angaben erhält er aus zusätzlichen Informationen des Absenders (Beispielsweise Sicherheitsdatenblatt).",
+     "known": false
+    },
+    {
+     "word": "Was ist zuerst zu tun, wenn man einen ätzenden Stoff auf den Arm bekommen hat?",
+     "translation": "Den Arm gründlich mit Wasser spülen, Kleidung ausziehen.",
+     "known": false
+    },
+    {
+     "word": "Was ist zu tun, wenn man beim Abflanschen der Füllleitung Dieselkraftstoff an die Arme bekommen hat?",
+     "translation": "Kleidung entfernen, Arme mit Wasser und Seife waschen.",
+     "known": false
+    },
+    {
+     "word": "Was ist zuerst zu tun, wenn bei einem Unfall an Deck eines Schiffes, das Gefahrgut befördert, ein Personenschaden entstanden ist?",
+     "translation": "Unter Beachtung des Selbstschutzes, Erste-Hilfe leisten.",
+     "known": false
+    },
+    {
+     "word": "Was ist bei einem Unfall an Deck mit Personenschaden durch einen giftigen Stoff zuerst zu tun?",
+     "translation": "Schutzausrüstung anziehen und Verletzte aus der Gefahrenzone bringen.",
+     "known": false
+    },
+    {
+     "word": "Dürfen bei der Beförderung von gefährlichen Gütern an Bord außerhalb von Steuerhaus und Wohnung elektronische Zigaretten benutzt werden?",
+     "translation": "Nein, das Rauchverbot gilt auch für elektronische Zigaretten.",
+     "known": false
+    },
+    {
+     "word": "Entstehen bei einer Havarie Gefahren, wenn größere Mengen leicht entzündbarer flüssiger Stoffe in das Wasser gelangen?",
+     "translation": "Ja, es können sich über der Wasseroberfläche Gas/Luftgemische bilden, die unter Umständen an weit entfernt liegenden Stellen gezündet werden und zur Explosion führen können.",
+     "known": false
+    },
+    {
+     "word": "Was muss mit einem Handfeuerlöscher geschehen, bei dem die Sicherung nicht mehr vorhanden ist?",
+     "translation": "Der Handfeuerlöscher muss unverzüglich ersetzt werden.",
+     "known": false
+    },
+    {
+     "word": "Was muss der Schiffsführer unmittelbar nach einem Unfall oder Zwischenfall mit Gefahrgut durchführen?",
+     "translation": "Maßnahmen entsprechend den schriftlichen Weisungen durchführen.",
+     "known": false
+    },
+    {
+     "word": "Wie viele zusätzlichen Handfeuerlöscher sind nach ADN an Bord mitzuführen?",
+     "translation": "Mindestens zwei zusätzliche Handfeuerlöscher.",
+     "known": false
+    },
+    {
+     "word": "Welche Personen, die die Laderäume oder bei Tankschiffen bestimmte Räume unter Deck betreten, sind befugt, umluftunabhängige Atemschutzgeräte, die durch mitgeführte Druckluft versorgt werden, zu tragen?",
+     "translation": "Personen, die eine besondere Ausbildung für diese Geräte erhalten haben und den zusätzlichen Belastungen gesundheitlich gewachsen sind.",
+     "known": false
+    },
+    {
+     "word": "Darf an Bord geraucht werden, wenn ein Schiff gefährliche Güter befördert?",
+     "translation": "Bedingt in den Wohnungen und im Steuerhaus, sofern deren Fenster, Türen, Oberlichter und Luken geschlossen sind oder wenn das Lüftungssystem so eingestellt ist, dass ein Überdruck von 0,1 kPa gewährleistet ist.",
+     "known": false
+    },
+    {
+     "word": "Auf welche Weise wird das Rauchverbot an Bord bekannt gegeben?",
+     "translation": "Durch Hinweistafeln an geeigneten Stellen an Bord.",
+     "known": false
+    },
+    {
+     "word": "Welche der nachfolgenden Maßnahmen muss man treffen, wenn die letzte Untersuchung der Feuerlöscher mehr als zwei Jahre zurückliegt?",
+     "translation": "Die Feuerlöscher unverzüglich prüfen oder durch solche ersetzen lassen, deren Prüfbescheinigung nicht abgelaufen ist.",
+     "known": false
+    },
+    {
+     "word": "Wie oft müssen die Feuerlöschgeräte an Bord eines Schiffes, das gefährliche Güter befördert, untersucht werden?",
+     "translation": "Mindestens einmal innerhalb von zwei Jahren.",
+     "known": false
+    },
+    {
+     "word": "Wie kann man erkennen, ob ein Handfeuerlöscher geprüft ist?",
+     "translation": "An dem auf dem Feuerlöscher angebrachten Prüfnachweis und der intakten Plombierung des Auslösehebels.",
+     "known": false
+    },
+    {
+     "word": "Wo sollte man mit einem Feuerlöscher möglichst stehen, wenn ein Brand zu bekämpfen ist?",
+     "translation": "Auf der Seite des Feuers aus der der Wind kommt.",
+     "known": false
+    },
+    {
+     "word": "Darf im geschützten Bereich oder im Bereich der Ladung, in dem bewegliche elektrische Leitungen verboten sind eine Landstegleuchte verwendet werden?",
+     "translation": "Ja, das Verbot gilt nicht für elektrische Kabel zum Anschluss von Signal- und Landstegleuchten, wenn die Anschlussstelle (z. B. Steckdose) in unmittelbarer Nähe des Signalmastes oder des Landstegs am Schiff fest montiert ist.",
+     "known": false
+    },
+    {
+     "word": "Welchen Zweck erfüllt der Anschluss eines Erdungskabels am Behälter bei der Befüllung?",
+     "translation": "Ableitung elektrostatischer Aufladung.",
+     "known": false
+    },
+    {
+     "word": "Innerhalb welcher Frist müssen Feuerlöschgeräte geprüft werden?",
+     "translation": "Einmal innerhalb von zwei Jahren.",
+     "known": false
+    },
+    {
+     "word": "Wo findet man die Anforderungen an die zusätzlich vorgeschriebenen Handfeuerlöscher?",
+     "translation": "In Abschnitt 8.1.4.",
+     "known": false
+    },
+    {
+     "word": "Wo im ADN steht, dass an Bord Rauchverbotstafeln anzuschlagen sind?",
+     "translation": "In Abschnitt 8.3.4.",
+     "known": false
+    },
+    {
+     "word": "Was muss getan werden, wenn ein geschlossener Raum mit Sauerstoffmangel sofort betreten werden muss?",
+     "translation": "Ein umluftunabhängiges Atemschutzgerät benutzen.",
+     "known": false
+    },
+    {
+     "word": "Wodurch kann eine mechanische Funkenbildung entstehen?",
+     "translation": "Durch einen Schlag von Metall auf Metall.",
+     "known": false
+    },
+    {
+     "word": "Wodurch wird die Gefahr statischer Aufladung nicht erhöht?",
+     "translation": "Erwärmen der Flüssigkeit.",
+     "known": false
+    },
+    {
+     "word": "Wo müssen Aschenbecher angebracht sein?",
+     "translation": "In der Nähe jedes Ausgangs von Wohnungen und Steuerhaus.",
+     "known": false
+    },
+    {
+     "word": "Mit wie vielen zusätzlichen Handfeuerlöschern müssen Schiffe, die dem ADN unterliegen, über die allgemeinen technischen Vorschriften hinaus ausgerüstet sein?",
+     "translation": "2.",
+     "known": false
+    },
+    {
+     "word": "Welches Feuerlöschmittel wird auch „Kohlensäureschnee“ genannt?",
+     "translation": "CO2.",
+     "known": false
+    },
+    {
+     "word": "Aus welchem Grund dürfen so genannte Filtermasken nie in geschlossenen Räumen verwendet werden?",
+     "translation": "Weil Filtermasken abhängig sind vom Sauerstoffgehalt der Umgebungsluft.",
+     "known": false
+    },
+    {
+     "word": "Worin besteht die Wirkung eines Pulverlöschers?",
+     "translation": "Er wirkt überwiegend negativ katalytisch.",
+     "known": false
+    },
+    {
+     "word": "Welche persönliche Schutzausrüstung muss beim Betreten eines Raumes mit Rauchentwicklung benutzt werden?",
+     "translation": "Ein umluftunabhängiges Atemschutzgerät.",
+     "known": false
+    },
+    {
+     "word": "Welcher Schutz wird „Geeigneter Augenschutz“ genannt?",
+     "translation": "Eine Schutzbrille.",
+     "known": false
+    },
+    {
+     "word": "Wohin muss sich die Besatzung, die sich an Deck befindet, beim Entweichen einer Gaswolke schnellstmöglich begeben?",
+     "translation": "An einen Ort gegen die Windrichtung.",
+     "known": false
+    },
+    {
+     "word": "Wozu dürfen Filtermasken verwendet werden?",
+     "translation": "Für Arbeiten an Deck.",
+     "known": false
+    },
+    {
+     "word": "Bei welchen Arbeiten dürfen Filtermasken ohne vorherige Sauerstoffmessung verwendet werden?",
+     "translation": "Bei Arbeiten an Deck.",
+     "known": false
+    },
+    {
+     "word": "Wo oder wie dürfen Filtermasken mit absorbierendem Material keinesfalls verwendet werden?",
+     "translation": "In geschlossenen Räumen.",
+     "known": false
+    },
+    {
+     "word": "Womit dürfen Räume mit einem Sauerstoffgehalt von weniger als 20% nur betreten werden?",
+     "translation": "Mit einem umluftunabhängigen Atemschutzgerät.",
+     "known": false
+    },
+    {
+     "word": "Welches Löschmittel eignet sich am besten zur Bekämpfung eines Benzinbrands?",
+     "translation": "Löschpulver.",
+     "known": false
+    },
+    {
+     "word": "Wozu ist ein Handfeuerlöscher für die Brandklasse „C“ speziell geeignet?",
+     "translation": "Für das Bekämpfen von brennendem Gas.",
+     "known": false
+    },
+    {
+     "word": "Welches Löschmittel eignet sich am besten zur Bekämpfung von Bränden an spannungsführenden elektrischen Installationen?",
+     "translation": "CO2.",
+     "known": false
+    },
+    {
+     "word": "Welche Behauptung ist richtig?",
+     "translation": "Sauerstoff fördert den Verbrennungsvorgang.",
+     "known": false
+    },
+    {
+     "word": "Damit ein Brand entstehen kann, müssen drei Faktoren zusammentreffen. Welcher der nachstehend genannten Faktoren gehört nicht dazu?",
+     "translation": "Stickstoff.",
+     "known": false
+    },
+    {
+     "word": "Wozu ist ein ABC-Pulverlöscher nicht geeignet?",
+     "translation": "Zum Bekämpfen von Metallbränden.",
+     "known": false
+    },
+    {
+     "word": "Warum wird bei der Brandbekämpfung ein Sprühstrahl verwendet?",
+     "translation": "Weil das Feuer durch die Kühlwirkung besser gelöscht werden kann.",
+     "known": false
+    },
+    {
+     "word": "Was muss zuerst unternommen werden, wenn aus einem Schiff das mit giftigen Stoffen beladen ist, nach einer Leckage Ladung austritt?",
+     "translation": "Das „Bleib-weg-Signal“ betätigen.",
+     "known": false
+    },
+    {
+     "word": "Warum wird bei der Brandbekämpfung, wenn möglich Sprühstrahl verwendet?",
+     "translation": "Weil Sprühstrahl eine gute Kühlwirkung hat.",
+     "known": false
+    },
+    {
+     "word": "Welches der nachstehend genannten Löschmittel ist am besten geeignet, um einen Brand in einer elektrischen Schalttafel zu löschen?",
+     "translation": "CO2.",
+     "known": false
+    },
+    {
+     "word": "Wie wird am zweckmäßigsten kontrolliert, ob es in einem abgeschlossenen Raum brennt?",
+     "translation": "Durch vorsichtiges Abtasten der Wände oder Türe.",
+     "known": false
+    },
+    {
+     "word": "Es hat sich ein Unfall mit Personenschaden ereignet. Worauf muss die Person, die Erste Hilfe leistet, zuerst achten?",
+     "translation": "Auf die Gefahr für sich (den Hilfeleistenden) selbst.",
+     "known": false
+    },
+    {
+     "word": "Was muss zuerst getan werden, wenn jemand während der Arbeit mit einem bestimmten Stoff Atembeschwerden bekommt?",
+     "translation": "Den Betroffenen an die frische Außenluft bringen.",
+     "known": false
+    },
+    {
+     "word": "Was gibt man immer mit, wenn eine Person an Bord einen gefährlichen Stoff eingeatmet hat und sie in ein Krankenhaus eingeliefert werden muss?",
+     "translation": "Die Angaben des Beförderungspapiers zum betroffenen gefährlichen Stoff.",
+     "known": false
+    },
+    {
+     "word": "Wie können giftige Stoffe in den menschlichen Körper gelangen?",
+     "translation": "Durch Mund, Nase und über die Haut.",
+     "known": false
+    },
+    {
+     "word": "Wie geht man zuerst vor, wenn jemand bewusstlos geworden ist?",
+     "translation": "Den Betroffenen von einengenden Kleidungsstücken befreien.",
+     "known": false
+    },
+    {
+     "word": "Warum soll jemandem, der Verbrennungen erlitten hat, die Kleidung nicht ausgezogen werden?",
+     "translation": "Um zu vermeiden, dass die Wunde dadurch größer wird.",
+     "known": false
+    },
+    {
+     "word": "Was ist im Allgemeinen zuerst zu tun, wenn Körperteile mit gefährlichen Stoffen in Berührung gekommen sind?",
+     "translation": "Mit viel Wasser spülen.",
+     "known": false
+    },
+    {
+     "word": "Damit eine Explosion entstehen kann, müssen drei Faktoren zusammentreffen. Welcher der nachstehend genannten Faktoren gehört nicht dazu?",
+     "translation": "Stickstoff.",
+     "known": false
+    },
+    {
+     "word": "Was ist zu tun, wenn jemand Säure in die Augen bekam?",
+     "translation": "Spülen mit viel Wasser.",
+     "known": false
+    },
+    {
+     "word": "Was darf man nie tun, wenn jemand einen ätzenden Stoff verschluckt hat?",
+     "translation": "Einen Brechreiz auslösen.",
+     "known": false
+    },
+    {
+     "word": "Worin besteht die Erste Hilfe bei Verbrennungen?",
+     "translation": "Übergießen mit viel kaltem Wasser.",
+     "known": false
+    },
+    {
+     "word": "Womit darf das Kühlen von Verbrennungen ausschließlich erfolgen?",
+     "translation": "Mit viel kaltem Wasser.",
+     "known": false
+    },
+    {
+     "word": "Wann wird von Bewusstlosigkeit gesprochen?",
+     "translation": "Wenn das Opfer nicht oder kaum reagiert.",
+     "known": false
+    },
+    {
+     "word": "Wie werden Augen, die mit gefährlichen Stoffen in Berührung gekommen sind behandelt?",
+     "translation": "Spülen mit viel Wasser.",
+     "known": false
+    },
+    {
+     "word": "Worin besteht die Erste Hilfe bei Bewusstlosigkeit?",
+     "translation": "Das Opfer in stabile Seitenlage bringen und Atmung kontrollieren.",
+     "known": false
+    },
+    {
+     "word": "Wie handelt man richtig bei bewusstlosen Opfern, welche ätzende Stoffe verschluckt haben?",
+     "translation": "Einen Brechreiz in keinem Fall auslösen.",
+     "known": false
+    },
+    {
+     "word": "Was ist bei Unfällen mit Elektrizität als erstes zu tun?",
+     "translation": "Versuchen, auf sichere Weise den Strom auszuschalten.",
+     "known": false
+    },
+    {
+     "word": "Was sind die wichtigsten Regeln bei der Leistung von Erster Hilfe?",
+     "translation": "Auf Gefahr achten, untersuchen, was dem Opfer fehlt, wenn möglich direkt an der Unfallstelle helfen, das Opfer beruhigen.",
+     "known": false
+    },
+    {
+     "word": "Was ist zu tun, wenn eine Person möglicherweise einen Schock erlitten hat?",
+     "translation": "Nicht auskühlen und nicht trinken lassen.",
+     "known": false
+    },
+    {
+     "word": "Wie wird eine Brandwunde zuerst behandelt?",
+     "translation": "Mit viel Wasser kühlen.",
+     "known": false
+    },
+    {
+     "word": "Welche Unterlagen sollen zum Arzt mitgeben werden, wenn jemand durch gefährliche Ladung eine Verwundung erlitten hat?",
+     "translation": "Die Angaben im Beförderungspapier.",
+     "known": false
+    },
+    {
+     "word": "Wo muss sich die besondere Ausrüstung befinden, wenn ein Schubboot vier Schubleichter schiebt, von denen zwei mit ätzenden Stoffen der Klasse 8 beladen sind?",
+     "translation": "Nur auf dem Schubboot.",
+     "known": false
+    },
+    {
+     "word": "Für wen müssen geeignete Fluchtgeräte an Bord mitgeführt werden?",
+     "translation": "Für jede an Bord befindliche Person.",
+     "known": false
+    },
+    {
+     "word": "In welchen Räumen darf an Bord eines Schiffes, das gefährliche Güter befördert, unter gewissen Bedingungen geraucht werden?",
+     "translation": "In Wohnungen und im Steuerhaus.",
+     "known": false
+    },
+    {
+     "word": "Welche Personen sind befugt, umluftunabhängige Atemschutzgeräte zu benutzen?",
+     "translation": "Personen, die an den Geräten besonders ausgebildet und den zusätzlichen Belastungen gesundheitlich gewachsen sind.",
+     "known": false
+    },
+    {
+     "word": "Wodurch müssen die Grundwerte für die Stabilitätsberechnung ermittelt werden?",
+     "translation": "Durch einen Krängungsversuch oder durch eine detaillierte Gewichtsberechnung.",
+     "known": false
+    },
+    {
+     "word": "Wozu dienen die Stabilitätsberechnungen für die Intaktstabilität?",
+     "translation": "Für den Nachweis von ausreichender Stabilität in jedem Beladungszustand des Schiffes.",
+     "known": false
+    },
+    {
+     "word": "Wie groß darf die Neigung eines Doppelhüllenschiffes in der Gleichgewichtslage sein, wenn ein Leckfall auftritt?",
+     "translation": "12 Grad.",
+     "known": false
+    },
+    {
+     "word": "Wie groß darf die Neigung eines Doppelhüllenschiffes, das den zusätzlichen Bauvorschriften des ADN entspricht und mit ungesicherten Containern beladen ist, in der Gleichgewichtslage sein?",
+     "translation": "5 Grad.",
+     "known": false
+    },
+    {
+     "word": "Ein Tankschiff mit Tanks ohne Mittellängsschott hat alle Ladetanks zu 60 % gefüllt. Worauf sollte der Schiffsführer bei diesem Füllungsgrad besonders achten?",
+     "translation": "dass die Stabilität des Schiffes durch eine Stabilitätsberechnung nachgewiesen ist.",
+     "known": false
+    },
+    {
+     "word": "Wie kann eine bedrohliche Krängung verlässlich verringert werden, wenn während der Fahrt durch eine Flussbiegung Fliehkräfte auftreten?",
+     "translation": "Durch eine Verminderung der Geschwindigkeit.",
+     "known": false
+    },
+    {
+     "word": "Bei einem Tankschiff mit Mitteltanks (center tanks) sind alle Ladetanks zu 60 % gefüllt. Worauf sollte der Schiffsführer bei dieser Füllungsgrad besonders achten?",
+     "translation": "Dass die Stabilität des Schiffes durch eine Stabilitätsberechnung nachgewiesen ist.",
+     "known": false
+    },
+    {
+     "word": "Ist es für ein Tankschiff mit Tanks ohne Mittellängsschott erlaubt, für die Kanalfahrt Ballast in die Wallgangzellen zu nehmen?",
+     "translation": "Ja, wenn das in der Intaktstabilitätsberechnung und der Leckstabilitätsberechnung des Schiffes berücksichtigt worden ist und dies produktbezogen erlaubt ist.",
+     "known": false
+    },
+    {
+     "word": "Wie wirkt sich eine große Schiffslänge und geringe Schiffsbreite auf die Stabilität aus?",
+     "translation": "Negativ.",
+     "known": false
+    },
+    {
+     "word": "Mit welchem Rechenverfahren wird der gemeinsame Schwerpunkt von mehreren Körpern ermittelt?",
+     "translation": "Momentrechnung.",
+     "known": false
+    },
+    {
+     "word": "Was versteht man unter Stabilität eines Schiffes?",
+     "translation": "Die Fähigkeit eines Schiffes, sich aus einer gekrängten (geneigten) Lage wieder aufzurichten.",
+     "known": false
+    },
+    {
+     "word": "Wodurch kann die Stabilität eines Schiffes gefährdet werden?",
+     "translation": "Freie Flüssigkeitsoberflächen im Schiff.",
+     "known": false
+    },
+    {
+     "word": "Welches Kriterium verbessert die Stabilität eines Schiffes?",
+     "translation": "Niedriger Gewichtsschwerpunkt.",
+     "known": false
+    },
+    {
+     "word": "Wann muss die Intaktstabilität eines Doppelhüllenschiffes überprüft werden?",
+     "translation": "Vor jeder Änderung des Ladungsgewichtes.",
+     "known": false
+    },
+    {
+     "word": "Was enthält der Lecksicherheitsplan unter anderem?",
+     "translation": "Alle Verschlusseinrichtungen die während der Fahrt geschlossen sein müssen.",
+     "known": false
+    },
+    {
+     "word": "Wo findet man das Schiffsleergewicht?",
+     "translation": "In den Stabilitätsunterlagen.",
+     "known": false
+    },
+    {
+     "word": "Was ist unter „Restsicherheitsabstand“ eines Schiffes zu verstehen?",
+     "translation": "Bei einer Krängung des Schiffes der vorhandene senkrechte Abstand zwischen Wasserspiegel und dem tiefsten Punkt der eingetauchten Seite, über dem das Schiff nicht mehr als wasserdicht angesehen wird.",
+     "known": false
+    },
+    {
+     "word": "Welche Stabilitätsarten kennzeichnen die Intaktstabilität?",
+     "translation": "Formstabilität und Gewichtsstabilität.",
+     "known": false
+    },
+    {
+     "word": "Welche Kräfte bestimmen die aufrechte Schwimmlage des Schiffes?",
+     "translation": "Gewichtskraft Fg und Auftrieb Fa.",
+     "known": false
+    },
+    {
+     "word": "Welcher Punkt ist für die Stabilität des Schiffes maßgebend?",
+     "translation": "Metazentrum des Schiffes.",
+     "known": false
+    },
+    {
+     "word": "Wie wirken sich freie Oberflächen im Allgemeinen auf die Stabilität eines Schiffes aus?",
+     "translation": "Negativ.",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff befördert gefährliche Güter in Versandstücken. Ist der Einsatz von tragbaren Lenzpumpen, die mit flüssigem Kraftstoff betrieben werden, außerhalb des geschützten Bereichs erlaubt?",
+     "translation": "Ja, wenn der Flammpunkt des Kraftstoffes mehr als 55 °C beträgt.",
+     "known": false
+    },
+    {
+     "word": "Wodurch müssen Laderäume von Trockengüterschiffen, die gefährliche Güter befördern, vorn und hinten begrenzt sein?",
+     "translation": "Durch wasserdichte Metallschotte.",
+     "known": false
+    },
+    {
+     "word": "Wie weit müssen die Austrittsöffnungen der Abgasrohre der Verbrennungsmotoren von den Laderaumöffnungen mindestens entfernt sein?",
+     "translation": "2,00 m.",
+     "known": false
+    },
+    {
+     "word": "Wie müssen die Schotte, die einen Laderaum vorn und hinten begrenzen, ausgeführt sein?",
+     "translation": "Wasserdicht.",
+     "known": false
+    },
+    {
+     "word": "Dürfen auf einem Trockengüterschiff, das gefährliche Güter befördert, Planen zur Abdeckung der betroffenen Laderäume verwendet werden?",
+     "translation": "Ja, wenn die Planen schwer entflammbar sind.",
+     "known": false
+    },
+    {
+     "word": "Wie groß muss die Kapazität der Ventilatoren auf Gefahrgut befördernden Trockengüterschiffen im Fall des mechanischen Lüftens der Laderäume sein?",
+     "translation": "Sie müssen zusammen das Volumen des leeren Laderaums mindestens fünfmal pro Stunde erneuern können.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Doppelböden im Laderaumbereich als Brennstofftanks eingerichtet werden?",
+     "translation": "Ja, wenn ihre Höhe mindestens 0,60 m beträgt und keine Brennstoffleitungen oder Öffnungen durch die Laderäume führen.",
+     "known": false
+    },
+    {
+     "word": "Müssen an Bord eines Güterschubleichters ohne eigenen Antrieb, der gefährliche Güter befördert, Feuerlöschpumpen vorhanden sein?",
+     "translation": "Ja, mindestens eine Feuerlösch- oder Ballastwasserpumpe.",
+     "known": false
+    },
+    {
+     "word": "Von wo aus muss die im Maschinenraum festeingebaute Feuerlöscheinrichtung in Betrieb gesetzt werden können?",
+     "translation": "Von einer geeigneten Stelle außerhalb des zu schützenden Raumes.",
+     "known": false
+    },
+    {
+     "word": "Womit müssen die Leitungen der Feuerlöscheinrichtungen versehen sein, damit Gase nicht über die Feuerlöscheinrichtung in Wohnungen oder Diensträume außerhalb des geschützten Bereiches gelangen können?",
+     "translation": "Mit einem federbelasteten Rückschlagventil.",
+     "known": false
+    },
+    {
+     "word": "Welche Geräte dürfen an Bord von Trockengüterschiffen, die gefährliche Güter transportieren, als Kochgeräte verwendet werden?",
+     "translation": "Geräte, die elektrisch betrieben werden.",
+     "known": false
+    },
+    {
+     "word": "Welcher Abstand muss an Bord von Trockengüterschiffen zwischen gefährlichen Gütern und Gegenständen der Klasse 1 und Antennen von Sprechfunkgeräten mindestens eingehalten werden?",
+     "translation": "2,00 m.",
+     "known": false
+    },
+    {
+     "word": "Was muss auf einem Trockengüterschiff in der Nähe jedes Ausganges des Steuerhauses angebracht sein?",
+     "translation": "Ein Aschenbecher.",
+     "known": false
+    },
+    {
+     "word": "Wie groß muss bei Trockengüterschiffen, die den zusätzlichen Bauvorschriften des ADN für Doppelhüllenschiffe entsprechen, der Abstand zwischen der Seitenwand des Schiffes und der Seitenwand des Laderaums mindestens sein?",
+     "translation": "0,80 m.",
+     "known": false
+    },
+    {
+     "word": "Wie groß muss die Doppelbodenhöhe bei einem Trockengüterschiff, das den zusätzlichen Bauvorschriften des ADN für Doppelhüllenschiffe entspricht, sein?",
+     "translation": "Sie muss mindestens 0,50 m betragen.",
+     "known": false
+    },
+    {
+     "word": "Wie muss ein Trockengüterschiff, das den zusätzlichen Bauvorschriften des ADN für Doppelhüllenschiffe entspricht, im geschützten Bereich ausgeführt sein?",
+     "translation": "Es muss mindestens mit Wallgängen und Doppelböden ausgeführt sein.",
+     "known": false
+    },
+    {
+     "word": "Wie groß muss bei Trockengüterschiffen, die den zusätzlichen Bauvorschriften des ADN für Doppelhüllenschiffe entsprechen und mit Lenzbrunnen im Doppelboden ausgestattet sind, der Abstand zwischen dem Schiffsboden und dem Lenzbrunnen mindestens sein?",
+     "translation": "0,40 m.",
+     "known": false
+    },
+    {
+     "word": "Wo müssen sich bei Seeschiffen, die den Vorschriften von SOLAS Kapitel II-2, Regel 54 entsprechen, laut ADN die Austrittsöffnungen der Abgasrohre befinden?",
+     "translation": "Sie müssen mindestens 2,00 m von den Laderaumöffnungen entfernt sein.",
+     "known": false
+    },
+    {
+     "word": "Unter welchen Voraussetzungen sind laut ADN Kochgeräte im Steuerhaus von Trockengüterschiffen zugelassen?",
+     "translation": "Wenn das Unterteil des Steuerhauses aus Metall ist.",
+     "known": false
+    },
+    {
+     "word": "Welche Bestimmungen gelten auf Trockengüterschiffen für Türen der Wohnungen, die zu den Laderäumen gerichtet sind?",
+     "translation": "Sie muss gasdicht geschlossen werden können.",
+     "known": false
+    },
+    {
+     "word": "Welche Aussage trifft für die Beförderung von folgenden Gütern der Klasse 7 zu: UN 2912, UN 2913, UN 2915, UN 2916, UN 2917, UN 2919, UN 2977, UN 2978 und UN 3321 bis UN 3333?",
+     "translation": "Sie dürfen nur mit Doppelhüllenschiffen, die den zusätzlichen Bauvorschriften des ADN entsprechen, befördert werden.",
+     "known": false
+    },
+    {
+     "word": "Wie müssen an Bord die Absaugschächte für das Belüften der Laderäume angeordnet sein?",
+     "translation": "Die Absaugschächte müssen sich vorne und hinten im Laderaum befinden. Sie müssen bis zu 50 mm Abstand an den Laderaumboden geführt sein.",
+     "known": false
+    },
+    {
+     "word": "Ist es erlaubt in einem Trockengüterschiff mit Wallgängen und Doppelboden die Wallgänge als Ballasttanks einzurichten?",
+     "translation": "Ja, Wallgänge dürfen zur Aufnahme von Ballastwasser eingerichtet werden.",
+     "known": false
+    },
+    {
+     "word": "Wo müssen sich nach Abschnitt 8.1.4 ADN die zusätzlichen Handfeuerlöscher an Bord befinden?",
+     "translation": "Im geschützten Bereich, bzw. in unmittelbarer Nähe des geschützten Bereichs.",
+     "known": false
+    },
+    {
+     "word": "Müssen die Mündungen der Schornsteine auf einem Trockengüterschiff nach ADN mit besonderen Einrichtungen versehen sein?",
+     "translation": "Ja, mit Einrichtungen die das Austreten von Funken und das Eindringen von Wasser verhindern.",
+     "known": false
+    },
+    {
+     "word": "Welche Bestimmungen gelten nach ADN für elektrische Anlagen und Geräte, die sich an Deck im geschützten Bereich eines Trockengüterschiffes befinden und die nicht durch einen zentralen Schalter spannungslos gemacht werden können?",
+     "translation": "Sie müssen dem Typ „begrenzte Explosionsgefahr“ entsprechen.",
+     "known": false
+    },
+    {
+     "word": "Was muss bei der Beförderung von UN 1435, ZINK-ASCHEN in loser Schüttung während der Fahrt beachtet werden?",
+     "translation": "Die Räume, die an den Laderaum mit Zink-Aschen angrenzen, lüften.",
+     "known": false
+    },
+    {
+     "word": "Wie oft pro Stunde muss auf einem mit Straßenfahrzeugen beladen Ro-Ro-Schiff die Luft im Laderaum ausgetauscht werden?",
+     "translation": "5 mal.",
+     "known": false
+    },
+    {
+     "word": "Wann müssen bei der Beförderung von UN 2211, SCHÄUMBARE POLYMER-KÜGELCHEN verpackt die Laderäume gelüftet werden?",
+     "translation": "Wenn bei einer Messung eine Gaskonzentration von über 10% der unteren Explosionsgrenze gemessen wird.",
+     "known": false
+    },
+    {
+     "word": "Wie müssen die Laderäume gelüftet werden, wenn ein Schiff UN 1408, FERROSILICIUM in loser Schüttung oder unverpackt befördert und bei einer Messung eine Gaskonzentration von über 10% der unteren Explosionsgrenze gemessen wird?",
+     "translation": "Mit voller Leistung der Ventilatoren.",
+     "known": false
+    },
+    {
+     "word": "Welche Laderäume oder Räume müssen während der Beförderung gelüftet werden, wenn ein Trockengüterschiff mit 4 Laderäumen 300 t UN 1408 FERROSILICIUM in loser Schüttung im Laderaum 2 geladen hat?",
+     "translation": "Laderaum 2 und alle Laderäume und Räume, die an Laderaum 2 angrenzen.",
+     "known": false
+    },
+    {
+     "word": "Was muss mit den Laderäumen geschehen, wenn ein Schiff UN 1398, ALUMINIUMSILICIUMPULVER, NICHT ÜBERZOGEN in loser Schüttung befördert und nach einer Messung festgestellt wird, dass die Gaskonzentration von aus der Ladung herrührenden Gasen 10% der unteren Explosionsgrenze übersteigt?",
+     "translation": "Die Laderäume müssen mit der vollen Leistung der Ventilatoren gelüftet werden.",
+     "known": false
+    },
+    {
+     "word": "Welche der untenstehenden Maßnahmen müssen getroffen werden, bevor mit dem Löschen von UN 2211, SCHÄUMBARE POLYMER-KÜGELCHEN in loser Schüttung begonnen werden darf?",
+     "translation": "Der Entlader oder ein Sachkundiger nach Unterabschnitt 8.2.1.2 muss die Gaskonzentration in den entsprechenden Laderäumen messen",
+     "known": false
+    },
+    {
+     "word": "Unter welchem Wert muss die Gaskonzentration mindestens liegen, bevor mit dem Entladen von UN 2211, SCHÄUMBARE POLYMER-KÜGELCHEN in loser Schüttung begonnen werden darf?",
+     "translation": "Sie muss mindestens 50 Prozent unter der unteren Explosionsgrenze liegen.",
+     "known": false
+    },
+    {
+     "word": "Wann muss die Gaskonzentration im Laderaum gemessen werden, wenn UN 2211, SCHÄUMBARE POLYMER-KÜGELCHEN in loser Schüttung geladen wurde?",
+     "translation": "Unmittelbar nach dem Laden und nach einer Stunde.",
+     "known": false
+    },
+    {
+     "word": "Welche Maßnahmen müssen getroffen werden, wenn bei der Beförderung von UN 2211, SCHÄUMBARE POLYMER-KÜGELCHEN in loser Schüttung während der Fahrt im Laderaum eine Gaskonzentration von 20% der unteren Explosionsgrenze gemessen wird?",
+     "translation": "Die Laderäume müssen mit der vollen Leistung der Ventilatoren gelüftet werden.",
+     "known": false
+    },
+    {
+     "word": "Wann muss, unter normalen Bedingungen, im Laderaum eine Gaskonzentrationsmessung durchgeführt werden, wenn UN 1408, FERROSILICIUM in loser Schüttung befördert wird?",
+     "translation": "Unmittelbar nach dem Laden und dann nach einer Stunde.",
+     "known": false
+    },
+    {
+     "word": "Unter welchen Bedingungen braucht gemäß ADN bei der Beförderung in loser Schüttung ein Laderaum nicht gereinigt zu werden?",
+     "translation": "Wenn die neue Ladung aus dem gleichen Gut besteht wie die vorhergehende.",
+     "known": false
+    },
+    {
+     "word": "Muss bei der Beförderung von UN 3101 ORGANISCHES PEROXID TYP B, FLÜSSIG in einem Trockengüterschiff die Wohnung gelüftet werden?",
+     "translation": "Nein, das ist nicht notwendig.",
+     "known": false
+    },
+    {
+     "word": "Was muss gemacht werden, wenn ein Laderaum nach dem Löschen mit Gütern der Klasse 9 verunreinigt ist?",
+     "translation": "Der Laderaum muss gereinigt werden, es sei denn, die neue Ladung besteht aus dem gleichen Gut wie die vorhergehende Ladung in loser Schüttung.",
+     "known": false
+    },
+    {
+     "word": "Welche Maßnahmen müssen für die Laderäume getroffen werden, wenn UN 2506, AMMONIUMHYDROGENSULFAT in loser Schüttung befördert wird?",
+     "translation": "Die Innenflächen des Laderaums müssen so ausgekleidet oder behandelt sein, dass Korrosion durch die Ladung ausgeschlossen ist.",
+     "known": false
+    },
+    {
+     "word": "Welche Maßnahmen müssen für die Laderäume getroffen werden, wenn UN 1334, NAPHTHALEN, ROH in loser Schüttung befördert wird?",
+     "translation": "Die Innenflächen der Laderäume müssen so ausgekleidet oder behandelt sein, dass sie schwer entflammbar sind und eine Durchtränkung mit Ladegut ausgeschlossen ist.",
+     "known": false
+    },
+    {
+     "word": "Was muss bei der Beförderung von explosiven Stoffen und Gegenständen auf einem Trockengüterschiff in den Laderäumen mit elektrischen Anlagen, welche nicht die Anforderungen der Zone 1 erfüllen, gemacht werden?",
+     "translation": "Sie müssen spannungslos und gegen unbeabsichtigtes Einschalten gesichert sein.",
+     "known": false
+    },
+    {
+     "word": "Wann müssen die offenen Laderäume gelüftet werden, wenn ein Trockengüterschiff Container mit Gütern der Klasse 5.2 befördert?",
+     "translation": "Die Laderäume müssen gelüftet werden, wenn der Verdacht besteht, dass ein Container leck ist oder bei Verdacht, dass der Inhalt sich innerhalb der Container freigesetzt hat.",
+     "known": false
+    },
+    {
+     "word": "Welche Maßnahmen müssen an Bord getroffen werden, wenn bei der Beförderung von Containern mit Gütern der Klasse 3 der Verdacht besteht, dass ein Container leckt?",
+     "translation": "Der Laderaum muss gelüftet werden.",
+     "known": false
+    },
+    {
+     "word": "Unterliegt die Beförderung von Ölsaatkuchen, Ölschroten und Ölkuchen, welche pflanzliches Öl enthalten, lösemittelbehandelt und nicht selbstentzündlich sind, dem ADN?",
+     "translation": "Nein, wenn während der Beförderung keine gefährlichen Gase in gefährlichen Mengen frei werden können (keine Explosionsgefahr) und dies im Beförderungspapier bescheinigt ist.",
+     "known": false
+    },
+    {
+     "word": "Versandstücke können mit RID-, ADR- und IMDG-Gefahrzetteln gekennzeichnet sein. Wo kann die Bedeutung dieser Gefahrzettel nachgelesen werden?",
+     "translation": "Im Teil 5 des ADN.",
+     "known": false
+    },
+    {
+     "word": "Bis zu welcher Bruttomasse kann für UN 1428, NATRIUM, Klasse 4.3, Verpackungsgruppe I, eine Freistellung wegen der beförderten Menge genutzt werden?",
+     "translation": "300 kg.",
+     "known": false
+    },
+    {
+     "word": "Wie hoch darf die Bruttomasse für UN 3102, ORGANISCHES PEROXID TYP B, FEST, Klasse 5.2 in Versandstücken sein, damit nur Absatz 1.1.3.6.2 ADN anzuwenden ist?",
+     "translation": "Für diesen Stoff gelten keine Freimengen.",
+     "known": false
+    },
+    {
+     "word": "Wie hoch darf die Bruttomasse für ätzende Stoffe der Klasse 8, Verpackungsgruppe III in Versandstücken sein, damit nur Absatz 1.1.3.6.2 ADN anzuwenden ist?",
+     "translation": "3 000 kg.",
+     "known": false
+    },
+    {
+     "word": "Neben 1000 t Bandstahl besteht die Ladung eines Schiffes noch aus 30 t UN 1830, SCHWEFELSÄURE in Versandstücken (Klasse 8). Dürfen sich bei dieser Zuladung Personen, die nicht zur Schiffsbesatzung gehören, normalerweise nicht an Bord leben oder nicht aus dienstlichen Gründen an Bord sind, an Bord aufhalten?",
+     "translation": "Der Aufenthalt solcher Personen an Bord ist verboten.",
+     "known": false
+    },
+    {
+     "word": "Welcher Abstand zu Wohngebieten muss beim Stillliegen außerhalb der von der zuständigen Behörde besonders angegebenen Liegeplätze mindestens eingehalten werden, wenn ein Schiff drei blaue Kegel / drei blaue Lichter führt?",
+     "translation": "500 m.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Güter der Klassen 6.1 und 8 in IBCs zusammen im gleichen Laderaum gestaut werden?",
+     "translation": "Ja, wenn sie in einem horizontalen Abstand von mindestens 3,00 m voneinander getrennt und nicht übereinander gestaut werden.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Güter der Klasse 1 unterschiedlicher Verträglichkeitsgruppen zusammen im gleichen Laderaum gestaut werden?",
+     "translation": "Ja, soweit sich dies aus der Tabelle unter 7.1.4.3.4 ergibt.",
+     "known": false
+    },
+    {
+     "word": "Ein Schiff befördert Güter der Klasse 1 in Holzkisten, für die in 3.2.1 Tabelle A die Bezeichnung mit drei blauen Kegeln oder drei blauen Lichtern vorgeschrieben ist. Dürfen im gleichen Laderaum Güter der Klasse 6.2 gestaut werden?",
+     "translation": "Ja, jedoch nur wenn sie durch einen Abstand von mindestens 12,00 m voneinander getrennt sind.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Versandstücke mit UN 1614 CYANWASSERSTOFF, STABILISIERT, und Versandstücke mit UN 2309 OCTADIENE zusammen im gleichen Laderaum gestaut werden?",
+     "translation": "Nein, diese Güter dürfen nicht im selben Laderaum gestaut werden.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle findet man im ADN die Vorschriften für Zusammenladeverbote für die Beförderung gefährlicher Güter in Versandstücken?",
+     "translation": "In den Unterabschnitten 7.1.4.3 bis 7.1.4.5.",
+     "known": false
+    },
+    {
+     "word": "Darf man Versandstücke, die verschiedene gefährliche Güter enthalten, nebeneinander stauen?",
+     "translation": "Ja, aber nur unter Beachtung der Zusammenladeverbote.",
+     "known": false
+    },
+    {
+     "word": "Dürfen in einem Einhüllenschiff mit Zulassungszeugnis unter Beachtung der Mengenbegrenzung folgende Stoffe und Gegenstände der Klasse 1 zusammen befördert werden: - 20 t UN 0340, NITROCELLULOSE (Klassifizierungscode 1.1D) - 5 t UN 0131, ANZÜNDER, ANZÜNDSCHNUR (Klassifizierungscode 1.4S) - 10 t UN 0238, RAKETEN, LEINENWURF (Klassifizierungscode 1.2G)?",
+     "translation": "Nein, eine der 3 Partien überschreitet die zulässige Bruttomasse.",
+     "known": false
+    },
+    {
+     "word": "Welchen Mindestabstand zu anderen Schiffen müssen Schiffe, die eine Bezeichnung mit 3 blauen Kegeln / 3 blauen Lichtern führen, während der Fahrt nach Möglichkeit halten?",
+     "translation": "50 m.",
+     "known": false
+    },
+    {
+     "word": "Muss ein Schiff mit einer Ladung von 25 t UN 1223, KEROSIN in Versandstücken (Stahlfässer) blaue Kegel führen?",
+     "translation": "Nein, weil für KEROSIN keine Bezeichnung vorgeschrieben ist.",
+     "known": false
+    },
+    {
+     "word": "Muss ein Schiff mit einer Ladung von 30 t UN 1263, FARBZUBEHÖRSTOFFE, Verpackungsgruppe I in Versandstücken (Stahlfässern) blaue Lichter oder Kegel führen?",
+     "translation": "Ja, weil die Bruttomasse der Ladung 300 kg übersteigt.",
+     "known": false
+    },
+    {
+     "word": "Welche maximale Menge ist bei der Beförderung von ausschließlich UN 3101, ORGANISCHES PEROXID, TYP B, FLÜSSIG in Versandstücken in einem Einhüllen-Trockengüterschiff mit Zulassungszeugnis zulässig?",
+     "translation": "15 000 kg.",
+     "known": false
+    },
+    {
+     "word": "Was soll durch die Kennzeichnung der Versandstücke mit Gefahrzetteln hauptsächlich erreicht werden?",
+     "translation": "Die Symbole lassen erkennen, welche Gefahren von dem Gefahrgut ausgehen.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle im ADN findet man die Muster der Gefahrzettel?",
+     "translation": "In den Kapiteln 5.2 und 5.3.",
+     "known": false
+    },
+    {
+     "word": "Welche Bedeutung hat es, wenn auf einem Versandstück zwei unterschiedliche Gefahrzettel geklebt sind?",
+     "translation": "Von diesem Versandstück gehen mehrere Gefahren aus.",
+     "known": false
+    },
+    {
+     "word": "Bei einigen Stoffen der Klasse 3 besteht außer der Brandgefahr noch eine andere Gefahr. Wie wird man bei Versandstücken auf diese zusätzliche Gefahr aufmerksam gemacht?",
+     "translation": "Durch Kennzeichnung der Versandstücke mit entsprechenden zusätzlichen Gefahrzetteln.",
+     "known": false
+    },
+    {
+     "word": "Unter welchen Bedingungen dürfen Güter der Klassen 6.1 und 8, geladen in verschiedenen geschlossenen Containern, im gleichen Laderaum gestaut werden?",
+     "translation": "Jederzeit, ohne weitere Bedingungen.",
+     "known": false
+    },
+    {
+     "word": "Bis zu welcher Menge dürfen Versandstücke mit UN 1428, NATRIUM befördert werden, so dass nur Absatz 1.1.3.6.2 ADN anzuwenden ist?",
+     "translation": "Bis 300 kg.",
+     "known": false
+    },
+    {
+     "word": "Welches ist die maximal zugelassene Bruttomasse für Gefahrgut der Klasse 2 mit Gefahrzettel 2.3 in Versandstücken, wenn es sich nicht um ein Doppelhüllenschiff im Sinne des ADN handelt?",
+     "translation": "120 000 kg.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Versandstücke mit Gütern der Klasse 6.1 und Versandstücke mit UN 3102 ORGANISCHES PEROXID TYP B, FEST Klasse 5.2 im gleichen Laderaum gestaut werden?",
+     "translation": "Ja, sofern diese Versandstücke durch einen Abstand von mindestens 12,00 m voneinander getrennt sind.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Güter der Klassen 6.1 und 6.2 in IBCs im Laderaum zusammen gestaut werden?",
+     "translation": "Ja, sofern sie durch einen horizontalen Abstand von mindestens 3,00 m voneinander getrennt sind.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Güter der Klassen 3 und 6.1 in IBCs, wenn für beide in Abschnitt 3.2.1 Tabelle A keine Bezeichnung mit Kegel gefordert wird, im Laderaum zusammengestaut werden?",
+     "translation": "Ja, sofern sie durch einen horizontalen Abstand von mindestens 3,00 m voneinander getrennt sind.",
+     "known": false
+    },
+    {
+     "word": "Welche Bedeutung hat es, wenn auf einem Versandstück 2 unterschiedliche Gefahrzettel geklebt sind?",
+     "translation": "Von diesem Versandstück gehen mehrere Gefahren aus.",
+     "known": false
+    },
+    {
+     "word": "Wo im ADN findet man die bei der Beförderung gewisser gefährlicher Güter geltenden zulässigen Höchstbruttomassen (Mengenbegrenzung)?",
+     "translation": "Im Unterabschnitt 7.1.4.1.",
+     "known": false
+    },
+    {
+     "word": "In welchem Kapitel des ADN stehen die Vorschriften für das Laden, Löschen und sonstige Handhaben der Ladung für Trockengüterschiffe?",
+     "translation": "Im Kapitel 7.1.",
+     "known": false
+    },
+    {
+     "word": "Was steht im ADN über das Beheizen der Laderäume?",
+     "translation": "Das Beheizen der Laderäume ist verboten.",
+     "known": false
+    },
+    {
+     "word": "An welchen Stellen dürfen gefährliche Güter in Versandstücken, für die ein blauer Kegel/blaues Licht gefordert wird, geladen oder gelöscht werden?",
+     "translation": "An von der zuständigen Behörde für diesen Zweck bezeichneten oder zugelassenen Stellen.",
+     "known": false
+    },
+    {
+     "word": "Bei welcher Klasse muss zur Beachtung der Zusammenladeverbote von Ladungen in Versandstücken die Verträglichkeitsgruppe berücksichtigt werden?",
+     "translation": "Klasse 1.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Versandstücke mit Gütern der Klasse 6.1, für die zwei blaue Kegel/zwei blaue Lichter vorgeschrieben ist, mit allen anderen Gütern im selben Laderaum gestaut werden?",
+     "translation": "Nein, nicht mit entzündbaren Gütern, für die ein blauer Kegel/ blaues Licht vorgeschrieben ist.",
+     "known": false
+    },
+    {
+     "word": "Welcher seitliche Mindestabstand gilt gemäß ADN für das Stauen von geschlossenen Containern, die Güter der Klasse 6.1 enthalten, und geschlossenen Containern, die Güter der Klasse 8 enthalten?",
+     "translation": "Mindestabstände sind nicht vorgeschrieben.",
+     "known": false
+    },
+    {
+     "word": "Durch welchen horizontalen Abstand müssen Güter der Klassen 6.1 und 6.2 auf Paletten getrennt sein?",
+     "translation": "3,00 m.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Versandstücke mit Gütern der Klasse 1, für die eine Bezeichnung mit drei blauen Kegeln oder drei blauen Lichtern vorgeschrieben ist, und Güter der Klasse 6.1 zusammen geladen werden?",
+     "translation": "Ja, wenn sie durch einen horizontalen Abstand von mindestens 12,00 m voneinander getrennt sind.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Stoffe der Klassen 6.1 und 8, für die in Abschnitt 3.2.1 Tabelle A keine Bezeichnung gefordert wird, im selben Laderaum gestaut werden?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "Wann darf außerhalb einer dafür zugelassenen Umschlagstelle Ladung in ein anderes Schiff umgeladen werden?",
+     "translation": "Wenn die zuständige Behörde dies genehmigt hat.",
+     "known": false
+    },
+    {
+     "word": "Ist es zulässig, zwei Container mit geschlossenen Metallwänden übereinander zu stauen, wenn einer davon mit Stoffen der Klasse 6.1 und der andere mit Stoffen der Klasse 8 beladen ist?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "Welcher Mindestabstand muss zwischen zwei Containern mit Planendach eingehalten werden, von denen einer mit Stoffen der Klasse 3 und der andere mit Stoffen der Klasse 5.1 beladen ist?",
+     "translation": "2,40 m.",
+     "known": false
+    },
+    {
+     "word": "Wie muss ein Schiff bezeichnet werden, das Container mit UN 1397, ALUMINIUMPHOSPHID mit einer Gesamtmasse von 50 000 kg befördert?",
+     "translation": "2 blaue Kegel / Lichter.",
+     "known": false
+    },
+    {
+     "word": "Wie muss ein Schiff bezeichnet werden, wenn ein Container mit 5 200 kg UN 1950 DRUCKGASPACKUNGEN, entzündbar, Klasse 2, Klassifizierungscode 5F befördert wird?",
+     "translation": "Keine Bezeichnung.",
+     "known": false
+    },
+    {
+     "word": "Wo sind im ADN die zur Beförderung gefährlicher Güter zulässigen Bruttomassen (Mengenbegrenzung) je Schiff zu finden?",
+     "translation": "Im Unterabschnitt 7.1.4.1.",
+     "known": false
+    },
+    {
+     "word": "Wie muss ein Trockengüterschiff bezeichnet werden, wenn als einziges Gefahrgut 2 500 kg UN 1159, DIISOPROPYLETHER befördert werden?",
+     "translation": "Das Schiff muss nicht bezeichnet werden.",
+     "known": false
+    },
+    {
+     "word": "Wie muss das Schiff bezeichnet werden, wenn folgende gefährliche Güter in geschlossenen Containern befördert werden: - Stahlfässer mit UN 1100 ALLYLCHLORID, Klasse 3 (6.1), Verpackungsgruppe I, Gesamtmasse 11 000 kg; und - Kunststoffkanister mit UN 2256 CYCLOHEXEN, Klasse 3, Verpackungsgruppe II, Gesamtmasse 1 850 kg?",
+     "translation": "Keine Bezeichnung.",
+     "known": false
+    },
+    {
+     "word": "Wie muss ein Schiff bezeichnet werden, wenn 500 Stahlfässer mit je 200 Liter UN 1100 ALLYLCHLORID, Klasse 3 (6.1), Verpackungsgruppe I, mit einer Gesamtmasse von 110 000 kg in geschlossenen Containern befördert werden sollen?",
+     "translation": "2 blaue Kegel / blaue Lichter.",
+     "known": false
+    },
+    {
+     "word": "Wie muss ein Schiff bezeichnet werden, wenn 10 Tankcontainer mit je 24 t UN 1203 BENZIN, Klasse 3, Verpackungsgruppe II befördert werden sollen?",
+     "translation": "1 blauer Kegel / blaues Licht.",
+     "known": false
+    },
+    {
+     "word": "Wie muss ein Schiff bezeichnet werden, wenn 500 Stahlfässer mit je 200 Liter UN 1230 METHANOL, Klasse 3 (6.1), Verpackungsgruppe II, Gesamtmasse 85 000 kg in Containern befördert werden sollen?",
+     "translation": "Keine Bezeichnung.",
+     "known": false
+    },
+    {
+     "word": "In einem Binnenschiff sollen zwei Container mit geschlossenen Metallwänden, einer geladen mit: -Fässern mit UN 1100 ALLYLCHLORID, Klasse 3 (6.1), Verpackungsgruppe I der andere geladen mit: -Kunststoffkanistern mit UN 2256 CYCLOHEXEN, Klasse 3, Verpackungsgruppe II befördert werden. Dürfen diese beiden Container laut ADN im gleichen Raum nebeneinander gestaut werden?",
+     "translation": "Ja, denn beide Stoffe befinden sich in Containern mit geschlossenen Metallwänden.",
+     "known": false
+    },
+    {
+     "word": "Ein Schiff befördert unter anderem 20 t UN 2448, SCHWEFEL, GESCHMOLZEN, 30 t UN 1498, NATRIUMNITRAT und 10 t UN 2031, SALPETERSÄURE. Benötigt das Schiff für diese Ladung ein Zulassungszeugnis nach Absatz 1.16.1.1.1 des ADN?",
+     "translation": "Ja, auf jeden Fall.",
+     "known": false
+    },
+    {
+     "word": "Der Schiffsführer eines Trockengüterschiffes muss bei der Beförderung gefährlicher Güter vor Antritt der Fahrt mehrere Dokumente erstellen. Welches der nachfolgend aufgeführten Dokumente ist dies unter anderem?",
+     "translation": "Ein Stauplan, aus dem ersichtlich ist, welche gefährlichen Güter (Benennung gemäß Beförderungspapier) in den einzelnen Laderäumen oder an Deck untergebracht sind.",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff hat gefährliche Güter verschiedener Klassen geladen. Wer hat den Stauplan aufzustellen?",
+     "translation": "Der Schiffsführer.",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff hat eine Partie von 10 Flaschen Gas UN 1978 PROPAN geladen. Die Bruttomasse pro Flasche beträgt 35 kg. Benötigt das Schiff für die Beförderung dieser Flüssiggaspartie ein Zulassungszeugnis?",
+     "translation": "Ja, das Schiff braucht im vorliegenden Fall ein Zulassungszeugnis, weil die Gesamtbruttomasse der Partie mehr als 300 kg beträgt.",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff, das über ein Zulassungszeugnis verfügt, hat eine Ladung Weizen an Bord. Der Schiffsführer erhält Order, einen leeren Schubleichter ohne Zulassungszeugnis im Koppelverband mitzunehmen. Darf er dies tun?",
+     "translation": "Ja, sofern beide Fahrzeuge gemäß Schiffsattest oder Gemeinschaftszeugnis für die Fahrt im Verband geeignet sind.",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff befördert Weizen. Darf es einen leeren, nicht entgasten Tankschubleichter, der zuvor gefährliche Güter beförderte, längsseits gekoppelt mitnehmen?",
+     "translation": "Ja, aber nur wenn auch das Trockengüterschiff über ein Zulassungszeugnis verfügt.",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff, gekuppelt mit einem Schubleichter, befördert im Verband gefährliche Güter. Der Schubleichter befördert Kies. Welche(s) Schiff(e) muss/müssen mit einem Zulassungszeugnis versehen sein?",
+     "translation": "Beide Schiffe.",
+     "known": false
+    },
+    {
+     "word": "Ein Containerschiff mit einer niederländisch sprechenden Besatzung befördert gefährliche Güter von den Niederlanden nach Bulgarien. In welcher Sprache müssen die durch den Beförderer abzugebenden schriftlichen Weisungen abgefasst sein.",
+     "translation": "In Niederländisch.",
+     "known": false
+    },
+    {
+     "word": "Für das Laden von Explosivstoffen, für die in Abschnitt 3.2.1 Tabelle A eine Bezeichnung mit drei blauen Kegeln oder drei blauen Lichtern vorgeschrieben ist, ist eine schriftliche Genehmigung erforderlich. Wer erteilt diese Genehmigung?",
+     "translation": "Die zuständige Behörde.",
+     "known": false
+    },
+    {
+     "word": "Ein Schiff befördert Explosivstoffe, für die in Abschnitt 3.2.1 Tabelle A eine Bezeichnung mit drei blauen Kegeln oder drei blauen Lichtern vorgeschrieben ist. Für das Löschen ist eine schriftliche Genehmigung erforderlich. Wer erteilt diese Genehmigung?",
+     "translation": "Die zuständige Behörde.",
+     "known": false
+    },
+    {
+     "word": "Für das Umladen von Explosivstoffen, für die in Abschnitt 3.2.1 Tabelle A eine Bezeichnung mit drei blauen Kegeln oder drei blauen Lichtern vorgeschrieben ist, ist eine Genehmigung erforderlich. Wer erteilt diese Genehmigung?",
+     "translation": "Die zuständige Behörde.",
+     "known": false
+    },
+    {
+     "word": "Gemäß ADN muss auf Trockengüterschiffen ein Stauplan erstellt werden. Wie sind die Gefahrgüter in diesem Stauplan aufzuführen.",
+     "translation": "Gemäß Beförderungspapier.",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff, beladen mit Gefahrgut, überschreitet die Freimenge. Welche der nachfolgenden Dokumente müssen an Bord sein?",
+     "translation": "Das Zulassungszeugnis und die schriftlichen Weisungen.",
+     "known": false
+    },
+    {
+     "word": "Während der Fahrt tritt eine sehr geringe Menge Ladung aus einer Verpackung. Wo sind die zu ergreifenden Maßnahmen nachzulesen?",
+     "translation": "In den schriftlichen Weisungen.",
+     "known": false
+    },
+    {
+     "word": "Was muss der Schiffsführer eines Containerschiffs in den Stauplan eintragen?",
+     "translation": "Die Nummer des Containers.",
+     "known": false
+    },
+    {
+     "word": "Ein Schiff befördert einen Stoff der Klasse 1, der im Beförderungspapier wie folgt beschrieben ist: „UN 0392 HEXANITROSTILBEN 1.1 D“ Welche Bedeutung hat in diesem Zusammenhang der Buchstabe „D“?",
+     "translation": "Anhand dieses Buchstabens kann bestimmt werden, ob eine gleichzeitige Beförderung mit bestimmten anderen Explosivstoffen im gleichen Laderaum verboten oder zugelassen ist.",
+     "known": false
+    },
+    {
+     "word": "Welche Dokumente müssen sich immer an Bord befinden, selbst wenn das Schiff Gefahrgut befördert, das nach Absatz 1.1.3.6.1 ADN unter die Freimengen fällt?",
+     "translation": "Das Beförderungspapier und der Stauplan.",
+     "known": false
+    },
+    {
+     "word": "Ein Schiff muss ein gefährliches Gut von Antwerpen nach Rotterdam befördern. Der Schiffsführer und der Sachkundige beherrschen nur die französische Sprache. In welcher Sprache oder in welchen Sprachen müssen die schriftlichen Weisungen abgefasst sein?",
+     "translation": "In Französisch.",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff wird mit 1.500 kg Gefahrgut der Klasse 3, Verpackungsgruppe III in Versandstücken beladen. Muss der Beförderer eine schriftliche Weisung übergeben?",
+     "translation": "Nein, bei dieser Menge braucht keine schriftliche Weisung übergeben zu werden.",
+     "known": false
+    },
+    {
+     "word": "Wozu dient an Bord eines Trockengüterschiffes ein Prüfbuch?",
+     "translation": "Im Prüfbuch müssen alle Messergebnisse der Toxizitätsmessung, der Gaskonzentrationsmessung und der Sauerstoffmessung eingetragen werden.",
+     "known": false
+    },
+    {
+     "word": "Welche Dokumente müssen vor Beginn des Ladens eines Trockengüterschiffes, das gefährliche Güter transportiert, dem Schiffsführer übergeben werden?",
+     "translation": "Die Beförderungspapiere und die schriftlichen Weisungen.",
+     "known": false
+    },
+    {
+     "word": "Was bestätigt das Zulassungszeugnis eines Trockengüterschiffes?",
+     "translation": "Dass das Schiff den anwendbaren Vorschriften des ADN entspricht.",
+     "known": false
+    },
+    {
+     "word": "Gas der Klasse 2 tritt aus einem Tankcontainer aus. Wer ist von den nachfolgend genannten Stellen zuerst zu informieren?",
+     "translation": "Die zuständigen Stellen (z.B. Revierzentrale).",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff ist mit gefährlichen Gütern beladenen. Die Farbe am Dennebaum (Lukensüll) soll abgestoßen werden. Ist das erlaubt?",
+     "translation": "Nein, bei diesen Arbeiten am Dennebaum (Lukensüll) können Funken entstehen.",
+     "known": false
+    },
+    {
+     "word": "Während der Beförderung von Stückgütern, die alle vom gleichen Absender kommen, tritt ein unangenehmer Geruch auf. Die Ursache ist nicht bekannt. Sind Maßnahmen zu treffen, und wenn ja, welche?",
+     "translation": "Die in den schriftlichen Weisungen angegebenen Maßnahmen sind anzuwenden.",
+     "known": false
+    },
+    {
+     "word": "Ein Schiff wird mit explosiven Stoffen beladen. Ein Gewitter zieht auf. Was ist zu tun?",
+     "translation": "Die Ladearbeiten während des Gewitters unterbrechen.",
+     "known": false
+    },
+    {
+     "word": "Darf an Deck eines Schiffes geraucht werden, wenn 800 t Baumstämme und 10 t UN 1812 KALIUMFLUORID, FEST befördert werden?",
+     "translation": "Nein.",
+     "known": false
+    },
+    {
+     "word": "Ist es verboten an Deck zu rauchen, wenn Versandstücke mit Gütern der Klasse 3, Verpackungsgruppe III mit einer Bruttomasse von 9 000 kg befördert werden? Welche Stelle im ADN regelt den Sachverhalt?",
+     "translation": "Ja, im Absatz 7.1.3.41.1 und im Abschnitt 8.3.4.",
+     "known": false
+    },
+    {
+     "word": "Dürfen auf einem Trockengüterschiff mit gefährlichen Gütern außerhalb des geschützten Bereichs Schweißarbeiten durchgeführt werden?",
+     "translation": "Ja, aber nur in Betriebsräumen außerhalb des geschützten Bereichs, wenn deren Türen und Öffnungen für die Dauer der Arbeiten geschlossen sind und das Schiff nicht beladen, gelöscht oder entgast wird.",
+     "known": false
+    },
+    {
+     "word": "Dürfen an Bord eines Trockengüterschiffes, das mit gefährlichen Gütern beladen ist, mit Flüssigkeiten mit einem Flammpunkt von weniger als 55 °C Reinigungsarbeiten durchgeführt werden?",
+     "translation": "Nein.",
+     "known": false
+    },
+    {
+     "word": "Müssen auf einem Trockengüterschiff, das in einem Container 2 000 kg UN 1986, ALKOHOLE, ENTZÜNDBAR, GIFTIG, N.A.G., Verpackungsgruppe III befördert, ein Toximeter sowie eine Gebrauchsanweisung für dieses Gerät an Bord mitgeführt werden?",
+     "translation": "Nein, die Bruttomasse ist kleiner als 3 000 kg.",
+     "known": false
+    },
+    {
+     "word": "Muss an Bord ein Fluchtgerät mitgeführt werden, wenn UN 2067 AMMONIUMNITRATHALTIGE DÜNGEMITTEL befördert wird?",
+     "translation": "Nein.",
+     "known": false
+    },
+    {
+     "word": "Müssen sich ein Toximeter und eine Gebrauchsanweisung für dieses Gerät an Bord befinden, wenn auf einem Trockengüterschiff 60 t UN 2224, BENZONITRIL befördert werden und das deshalb in Übereinstimmung mit Abschnitt 3.2.1 Tabelle A zwei blaue Kegel oder zwei blaue Lichter führt?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "Müssen sich ein Gasspürgerät und ein Toximeter an Bord befinden, wenn auf einem Trockengüterschiff 10 t Explosivstoffe der Klasse 1, UN 0012 befördert werden?",
+     "translation": "Nein.",
+     "known": false
+    },
+    {
+     "word": "Welche der nachstehend genannten Gegenstände sind nach dem ADN für die Beförderung von UN 3170 NEBENPRODUKTE DER ALUMINIUMHERSTELLUNG in loser Schüttung auf einem Trockengüterschiff nicht vorgeschrieben?",
+     "translation": "Ein Toximeter mit Gebrauchsanweisung.",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff befördert UN 1398, ALUMINIUMSILICIUM-PULVER, NICHT ÜBERZOGEN in loser Schüttung. Es muss eine Gaskonzentrationsmessung durchgeführt werden. Welche Schutzausrüstung muss die Person, die die Messung durchführt, laut ADN mindestens tragen?",
+     "translation": "Geeignetes Atemschutzgerät.",
+     "known": false
+    },
+    {
+     "word": "Ein Trockengüterschiff befördert UN1779 Ameisensäure (gefährliches Gut der Klasse 8 mit Nebengefahr 3). Eine kleine Menge dieses Stoffes tritt aus der Verpackung aus. Welche Maßnahmen müssen mindestens getroffen werden, bevor der Laderaum betreten werden darf?",
+     "translation": "Es muss ein Gasspürgerät benutzt und eine Sauerstoffmessung durchgeführt werden.",
+     "known": false
+    },
+    {
+     "word": "Welche Maßnahmen muss der Schiffsführer treffen, wenn auf einem Trockengüterschiff ein Tankcontainer, beladen mit einem Stoff der Klasse 3, undicht ist und Produkt austritt?",
+     "translation": "Die zuständigen Stellen benachrichtigen und den Absender oder den Empfänger informieren.",
+     "known": false
+    },
+    {
+     "word": "Müssen auf einem Trockengüterschiff, das 120 t UN 1363, KOPRA befördert, Fluchtgeräte an Bord sein?",
+     "translation": "Nein",
+     "known": false
+    },
+    {
+     "word": "Ein Gascontainer, beladen mit einem Stoff der Klasse 2, ist undicht. Der Sauerstoffgehalt im Laderaum liegt unter 20 Vol.%. Der Laderaum soll betreten werden. Welcher Atemschutz benutzt werden?",
+     "translation": "Umluftunabhängiges Atemschutzgerät.",
+     "known": false
+    },
+    {
+     "word": "In einem Laderaum befinden sich Versandstücke mit UN 2903 PESTIZID, FLÜSSIG, GIFTIG, ENTZÜNDBAR, N.A.G., Verpackungsgruppe II. Aufgrund von Kontrollarbeiten muss der Laderaum betreten werden. Welche Messungen müssen bei einem Schadensverdacht durchgeführt werden?",
+     "translation": "Messung von entzündbaren Gasen, giftigen Gasen und Sauerstoff.",
+     "known": false
+    },
+    {
+     "word": "In einem Laderaum befinden sich Versandstücke mit UN 1604 ETHYLENDIAMIN. Der Laderaum soll zu Kontrollarbeiten betreten werden. Welche Geräte sind erforderlich um entsprechende Messungen durchführen zu können?",
+     "translation": "Ein Gasspürgerät und ein Sauerstoffmessgerät.",
+     "known": false
+    },
+    {
+     "word": "Müssen bei der Beförderung von 80 kg eines Gutes der Klasse 4.1, Verpackungsgruppe II, Gefahrzettel 4.1 + 6.1 auf einem Trockengüterschiff Fluchtgeräte an Bord mitgeführt werden?",
+     "translation": "Nein.",
+     "known": false
+    },
+    {
+     "word": "Welches Atemschutzgerät wird verlangt, wenn auf einem Trockengüterschiff UN 2929 GIFTIGER ORGANISCHER FLÜSSIGER STOFF, ENTZÜNDBAR, N.A.G. befördert wird?",
+     "translation": "Umluftabhängiges Atemschutzgerät.",
+     "known": false
+    },
+    {
+     "word": "Müssen sich laut ADN für die Besatzung Schutzbrillen an Bord befinden, wenn UN 1408 FERROSILICIUM, Klasse 4.3 befördert wird?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "Welche persönliche Schutzausrüstung ist bei der Beförderung von UN 0257 ZÜNDER, SPRENGKRÄFTIG laut ADN an Bord mitzuführen?",
+     "translation": "Eine Schutzbrille, ein Paar Schutzhandschuhe, ein Schutzanzug und ein Paar geeignete Schutzschuhe.",
+     "known": false
+    },
+    {
+     "word": "Müssen sich bei der Beförderung von UN 3106 ORGANISCHES PEROXID TYP D, FEST der Klasse 5.2 laut ADN Atemschutzgeräte an Bord befinden?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "Welche spezielle Ausrüstung muss sich laut ADN an Bord befinden, wenn ein Trockengüterschiff den Stoff UN 2977 RADIOAKTIVE STOFFE, URANHEXAFLUORID, SPALTBAR der Klasse 7 befördert?",
+     "translation": "Die persönliche Schutzausrüstung, aber keine spezielle strahlungssichere Schutzkleidung.",
+     "known": false
+    },
+    {
+     "word": "Welche Anzahl Feuerlöscher wird im ADN verlangt, wenn ein Trockengüterschiff gefährliche Güter in größeren Mengen als die Freimenge befördert?",
+     "translation": "Zu den nach den allgemeinen technischen Vorschriften vorgeschriebenen Feuerlöschgeräten mindestens zwei zusätzliche Handfeuerlöscher.",
+     "known": false
+    },
+    {
+     "word": "Muss ein Tankschiff des Typs N mit Kofferdämmen versehen sein?",
+     "translation": "Ja, Kofferdämme sind an beiden Enden des Bereichs der Ladung vorgeschrieben.",
+     "known": false
+    },
+    {
+     "word": "Müssen sich an Bord eines Tankschiffes des Typs N die Ladepumpen und die dazugehörenden Lade- und Löschleitungen im Bereich der Ladung befinden?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "Wie müssen Lade- und Löschleitungen angeordnet sein?",
+     "translation": "Sie müssen so angeordnet sein, dass nach dem Laden oder Löschen die in ihnen enthaltene Flüssigkeit gefahrlos entfernt werden und entweder in die Lade- oder in die Landtanks zurückfließen kann.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Lade- und Löschleitungen über den vorderen oder hinteren Kofferdamm verlängert werden?",
+     "translation": "Nein, das ist verboten, außer für die Schlauchleitungen, welche bei der Übernahme von öl- und fetthaltigen Schiffsbetriebsabfällen und bei der Übergabe von Schiffsbetriebsstoffen benutzt werden.",
+     "known": false
+    },
+    {
+     "word": "Wo müssen Verbrennungsmotoren aufgestellt sein, wenn sie während des Ladens, Löschens oder Entgasens betrieben werden sollen?",
+     "translation": "Außerhalb des Bereichs der Ladung.",
+     "known": false
+    },
+    {
+     "word": "Welchem Tankschifftyp ist UN 1203 BENZIN mindestens zugeordnet?",
+     "translation": "Typ N geschlossen.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle im ADN ist festgelegt, in welchem Tankschiffstyp die jeweiligen Stoffe mindestens befördert werden müssen?",
+     "translation": "Im Unterabschnitt 3.2.3.2 Tabelle C.",
+     "known": false
+    },
+    {
+     "word": "Welches der folgenden Merkmale ist typisch für ein Typ G-Tankschiff?",
+     "translation": "Die Ladetanks sind als Druckbehälter oder als Membrantanks ausgebildet.",
+     "known": false
+    },
+    {
+     "word": "An welchen Stellen müssen sich auf einem Tankschiff des Typs N geschlossen Flammendurchschlagsicherungen befinden, wenn die Schiffsstoffliste Stoffe enthält, für die Explosionsschutz gefordert ist?",
+     "translation": "In den Lüftungsöffnungen der Kofferdämme.",
+     "known": false
+    },
+    {
+     "word": "Welche Aufgabe hat eine Flammendurchschlagsicherung?",
+     "translation": "Sie soll den Flammendurchschlag in einen zu schützenden Raum (z. B. Ladetank, Kofferdamm) verhindern.",
+     "known": false
+    },
+    {
+     "word": "Bei welchem Füllungsgrad muss der Grenzwertgeber für die Auslösung der Überlaufsicherung im Ladetank eines Tankschiffes spätestens ansprechen?",
+     "translation": "Bei 97,5 %.",
+     "known": false
+    },
+    {
+     "word": "Was ist nach ADN ein Niveau-Warngerät?",
+     "translation": "Ein Gerät, das beim Laden einen Alarm auslöst, wenn der höchstzulässige Füllungsgrad eines Ladetanks bald erreicht ist.",
+     "known": false
+    },
+    {
+     "word": "Bei welchem Füllungsgrad muss ein Niveau-Warngerät auf einem Tankschiff des Typs N spätestens ansprechen?",
+     "translation": "Bei 90 %.",
+     "known": false
+    },
+    {
+     "word": "Was ist das typische Merkmal eines Typ C-Tankschiffs?",
+     "translation": "Glattdeck-Schiff in Doppelhüllen-Bauweise.",
+     "known": false
+    },
+    {
+     "word": "In welchem Zeitabstand müssen die für das Laden und Löschen benutzten Schläuche und Schlauchleitungen von Tankschiffen geprüft werden?",
+     "translation": "Jährlich einmal, durch hierfür von der zuständigen Behörde zugelassene Personen.",
+     "known": false
+    },
+    {
+     "word": "Was ist beim Anschließen der Umschlagsleitung der Landanlage an das Rohrleitungssystem eines Tankschiffes zu beachten?",
+     "translation": "Alle Verbindungsbolzen müssen eingesetzt und angezogen werden.",
+     "known": false
+    },
+    {
+     "word": "Wo ist im ADN vorgeschrieben, dass die Lade- und Löschleitungen nach jeder Beladung entleert werden müssen?",
+     "translation": "Im Absatz 7.2.4.25.4.",
+     "known": false
+    },
+    {
+     "word": "Was ist eine Gasabfuhrleitung?",
+     "translation": "Eine Leitung der Bordanlage, die einen oder mehrere Ladetanks während des Ladens oder Löschens mit der Gasrückfuhrleitung verbindet und mit Sicherheitsventilen zum Schutz des oder der Ladetanks gegen unzulässigen inneren Über- oder Unterdruck versehen ist.",
+     "known": false
+    },
+    {
+     "word": "Was ist eine Gasrückfuhrleitung?",
+     "translation": "Eine Leitung der Landanlage, die mit der Gasabfuhrleitung des Schiffes während des Ladens oder Löschens verbunden wird und die so ausgeführt ist, dass das Schiff gegen Detonation und Flammendurchschlag von Land aus geschützt ist.",
+     "known": false
+    },
+    {
+     "word": "Müssen sich die Lade- und Löschleitungen an Deck der Tankschiffe von den übrigen Rohrleitungen unterscheiden?",
+     "translation": "Ja, und zwar deutlich, z. B. durch farbliche Kennzeichnung.",
+     "known": false
+    },
+    {
+     "word": "In welcher Höhe über Deck müssen sich auf einem Tankschiff des Typs N Ladetanköffnungen mit einem Querschnitt von mehr als 0,10 m 2 mindestens befinden?",
+     "translation": "50 cm.",
+     "known": false
+    },
+    {
+     "word": "Von wo aus muss der Füllstand eines Ladetanks abgelesen werden können?",
+     "translation": "Von den Bedienungsstellen der Absperrorgane.",
+     "known": false
+    },
+    {
+     "word": "Über das Lade- und Löschsystem eines Tankschiffes des Typs N wird Ballastwasser in die Ladetanks geleitet. Welche Bestimmungen gelten für die Anschlüsse, die für das Ansaugen notwendig sind?",
+     "translation": "Sie müssen sich innerhalb des Bereichs der Ladung, jedoch außerhalb der Ladetanks befinden.",
+     "known": false
+    },
+    {
+     "word": "Was versteht man unter einem Trunk auf einem Tankschiff?",
+     "translation": "Die Erhöhung des Tankdecks über dem Gangbordniveau.",
+     "known": false
+    },
+    {
+     "word": "Welcher Raum eines Tankschiffs des Typs N zählt zum Bereich der Ladung?",
+     "translation": "Der Kofferdamm.",
+     "known": false
+    },
+    {
+     "word": "Wie weit müssen die Ansaugöffnungen der Verbrennungsmotoren an Bord eines Tankschiffes des Typs N mindestens vom Bereich der Ladung entfernt sein?",
+     "translation": "2,00 m.",
+     "known": false
+    },
+    {
+     "word": "Wie groß ist der höchstzulässige Inhalt eines Ladetanks eines Tankschiffes mit einem L*B*H von über 3 750 m 3 ohne dass eine Berechnung für einen größeren Inhalt vorliegt?",
+     "translation": "380 m3.",
+     "known": false
+    },
+    {
+     "word": "Wie viel Meter Wasserdruck über Deck muss das Schott eines Tankschiffes standhalten, damit es im Sinne des ADN als wasserdicht gilt?",
+     "translation": "1,00 m.",
+     "known": false
+    },
+    {
+     "word": "Für welchen Betriebsdruck müssen die Drucktanks eines Tankschiffes mindestens ausgelegt sein?",
+     "translation": "400 kPa.",
+     "known": false
+    },
+    {
+     "word": "Wo muss sich auf einem Tankschiff ein Kofferdamm befinden?",
+     "translation": "Hinten und vorne im Bereich der Ladung.",
+     "known": false
+    },
+    {
+     "word": "Um welchen Faktor muss der Prüfdruck der Ladetanks an Bord eines Tankschiffes des Typs N mindestens über dem Entwurfsdruck liegen?",
+     "translation": "1,3.",
+     "known": false
+    },
+    {
+     "word": "Von wo aus muss auf Tankschiffen des Typs N geschlossen der Über- und Unterdruck im Ladetank abgelesen werden können?",
+     "translation": "Von einer Stelle an Bord, von der das Laden oder Löschen unterbrochen werden kann.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle sind im ADN die Bauvorschriften für Tankschiffe des Typs N zu finden?",
+     "translation": "In 9.3.3.0 bis 9.3.3.99.",
+     "known": false
+    },
+    {
+     "word": "Welche Einrichtung ist nach dem ADN keine Sicherheits- oder Kontrolleinrichtung zur Vermeidung von Tanküberfüllungen?",
+     "translation": "Die Aluminium-Messlatte.",
+     "known": false
+    },
+    {
+     "word": "Mit welchen Einrichtungen oder Ausrüstungen müssen Tankschiffe des Typs N geschlossen ausgerüstet sein?",
+     "translation": "Mit Sicherheitsventilen, die unzulässige Über- und Unterdrücke verhindern.",
+     "known": false
+    },
+    {
+     "word": "Mit welcher Leitung darf die Lade- und Löschleitung eines Tankschiffs fest verbunden sein?",
+     "translation": "Mit keiner der genannten Leitungen.",
+     "known": false
+    },
+    {
+     "word": "Wo müssen sich die Ladepumpen und die dazugehörenden Lade- und Löschleitungen an Bord eines Tankschiffes befinden?",
+     "translation": "Im Bereich der Ladung.",
+     "known": false
+    },
+    {
+     "word": "Womit muss auf einem Tankschiff des Typs N die Leitung für die Aufnahme von Ballastwasser in einen Ladetank bei der Verbindung mit der Lade- und Löschleitung ausgerüstet sein?",
+     "translation": "Mit einem Rückschlagventil.",
+     "known": false
+    },
+    {
+     "word": "Womit müssen die Lade- und Löschleitungen eines Tankschiffs des Typs N ausgerüstet sein?",
+     "translation": "Mit Einrichtungen zum Messen des Drucks am Ausgang der Pumpen.",
+     "known": false
+    },
+    {
+     "word": "Wie müssen Lade- und Löschleitungen ausgeführt sein?",
+     "translation": "Sie müssen die erforderliche Elastizität, Dichtheit und Druckfestigkeit beim Prüfdruck aufweisen.",
+     "known": false
+    },
+    {
+     "word": "Womit muss die Verbindungsstelle zwischen der Wasser- und der Ladeleitung ausgerüstet sein, wenn über die Ladeleitung Wasser zum Reinigen der Ladetanks oder zur Aufnahme von Ballastwasser aufgenommen wird?",
+     "translation": "Mit einem Rückschlagventil.",
+     "known": false
+    },
+    {
+     "word": "Wie hoch muss der Prüfdruck für die Lade- und Löschleitungen von Tankschiffen des Typs N mindestens sein?",
+     "translation": "1 000 kPa.",
+     "known": false
+    },
+    {
+     "word": "An welcher Stelle des Ladetanks von Tankschiffen des Typs N geschlossen muss sich die Mündung der Ladeleitung befinden?",
+     "translation": "Am Boden.",
+     "known": false
+    },
+    {
+     "word": "Welchem Zweck dienen Kofferdämme?",
+     "translation": "Sie trennen Vor- und Achterschiff von den Ladetanks.",
+     "known": false
+    },
+    {
+     "word": "Welche der unten aufgeführten Angaben ist in der Dokumentation über die im Bereich der Ladung installierten elektrischen Anlagen und Geräte auf einem Tankschiff des Typs N nicht vorgeschrieben?",
+     "translation": "Abmessungen und Leistung.",
+     "known": false
+    },
+    {
+     "word": "Welchen Flammpunkt müssen Kraftstoffe (außer LNG) für Verbrennungsmotoren an Bord von Tankschiffen, die Gefahrgut befördern, haben?",
+     "translation": "Mehr als 55 °C.",
+     "known": false
+    },
+    {
+     "word": "Wie groß ist auf Tankschiffen die Mindestsüllhöhe von Türen in den Seitenwänden von Aufbauten und von Zugangsluken zu Räumen unter Deck?",
+     "translation": "0,50 m.",
+     "known": false
+    },
+    {
+     "word": "Wodurch müssen auf einem Tankschiff die unter Deck gelegenen Betriebsräume außerhalb des Bereichs der Ladung von den Ladetanks getrennt sein?",
+     "translation": "Durch einen Kofferdamm.",
+     "known": false
+    },
+    {
+     "word": "Wer gilt hinsichtlich der Beförderungspapiere als Absender des restlichen Gefahrguts, wenn ein Tankschiff nur leere, ungereinigte Ladetanks hat?",
+     "translation": "Der Schiffsführer.",
+     "known": false
+    },
+    {
+     "word": "Dürfen auf einem entladenen Tankschiff des Typs N mit von der Außenhaut unabhängigen Ladetanks, die nicht isoliert sind, Wallgänge und Doppelböden zur Aufnahme von Ballastwasser benutzt werden?",
+     "translation": "Ja, die Aufnahme von Ballastwasser ist in diesem Fall zugelassen, wenn dies in der Intaktstabilitätsberechnung und der Leckstabilitätsberechnung mitberücksichtigt worden ist, und das Füllen in Unterabschnitt 3.2.3.2 Tabelle C Spalte 20 nicht verboten ist.",
+     "known": false
+    },
+    {
+     "word": "Durch wen wird die Genehmigung für Reparatur- und Wartungsarbeiten, die die Anwendung von Feuer oder elektrischem Strom erfordern oder bei deren Ausführung Funken entstehen können ausgestellt?",
+     "translation": "Durch die zuständige Behörde.",
+     "known": false
+    },
+    {
+     "word": "Unter welchen Bedingungen darf das Entgasen von Tankschiffen während der Fahrt erfolgen?",
+     "translation": "Unter den in Unterabschnitt 7.2.3.7 genannten Bedingungen.",
+     "known": false
+    },
+    {
+     "word": "Was kann bei der Beladung geschehen, wenn bei einem geschlossenen Tankschiff Überdruckventile auf der Gasabfuhrleitung positioniert sind und die Flammendurchschlagsicherungen in den Öffnungen der Ladetanks verschmutzt sind?",
+     "translation": "Der Ladetank wird deformiert („aufgeblasen“).",
+     "known": false
+    },
+    {
+     "word": "Wie groß ist der höchstzulässige Inhalt eines Restetanks auf Tankschiffen des Typs N?",
+     "translation": "30 m3.",
+     "known": false
+    },
+    {
+     "word": "Warum sind auf Tankschiffen Nachlenzleitungen vorhanden?",
+     "translation": "Um die Ladetanks und Lade- und Löschleitungen möglichst vollständig bis auf Ladungsrückstände entleeren zu können.",
+     "known": false
+    },
+    {
+     "word": "Warum wird ein Nachlenzsystem auf einem Tankschiff installiert?",
+     "translation": "Um die Ladetanks und Lade- und Löschleitungen so leer wie möglich zu bekommen.",
+     "known": false
+    },
+    {
+     "word": "Welche Gefahr entsteht beim Durchblasen der Ladeleitung durch die Landanlage mittels Druckluft?",
+     "translation": "Die Ladetanks können deformiert werden.",
+     "known": false
+    },
+    {
+     "word": "Müssen die Lade- und Löschleitungen nach jeder Beladung leer gemacht werden?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "Bei welcher Gaskonzentration muss das Entgasen der Ladetanks unterbrochen werden, wenn infolge ungünstiger Windverhältnisse außerhalb des Bereichs der Ladung, vor der Wohnung, mit gefährlichen Gasen zu rechnen ist?",
+     "translation": "Bei mehr als 20 % der unteren Explosionsgrenze.",
+     "known": false
+    },
+    {
+     "word": "Wo darf das Entgasen von stillliegenden Tankschiffen erfolgen?",
+     "translation": "An von der zuständigen Behörde zugelassenen Stellen.",
+     "known": false
+    },
+    {
+     "word": "Warum werden die Heizschlangen durchspült, wenn ein so ausgerüstetes Schiff zur Werft fährt?",
+     "translation": "Um sicher zu sein, dass in den Heizschlangen durch Leckage keine Ladungsreste zurückgeblieben sind.",
+     "known": false
+    },
+    {
+     "word": "Enthält das ADN Bestimmungen über die Zulässigkeit des Entgasens von Stoffen?",
+     "translation": "Ja, der Unterabschnitt 7.2.3.7 enthält Bestimmungen für das Entgasen.",
+     "known": false
+    },
+    {
+     "word": "Welches ist der höchstzulässige Inhalt eines Restetanks?",
+     "translation": "30 m3.",
+     "known": false
+    },
+    {
+     "word": "Ein leeres Tankschiff hat ein Produkt der Klasse 3, Klassifizierungscode F1, befördert. Die Ladetanks dürfen nach anderen Vorschriften in die Atmosphäre entgast werden. Wie hoch darf, laut ADN die maximale Gaskonzentration sein, die über die Flammendurchschlagsicherung an die Umgebungsluft austritt?",
+     "translation": "< 50 % der unteren Explosionsgrenze.",
+     "known": false
+    },
+    {
+     "word": "Wie hoch darf die maximale Produktkonzentration im ausgeblasenen Gemisch an der Austrittstelle sein, wenn die Ladetanks nach der Beförderung von einem Produkt der Klasse 8, Verpackungsgruppe I während der Fahrt entgast werden und das Entgasen nicht nach anderen Vorschriften verboten ist?",
+     "translation": "< 10 % der unteren Explosionsgrenze.",
+     "known": false
+    },
+    {
+     "word": "Müssen Slopbehälter mit Deckeln verschlossen werden können?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "Unter welchen Bedingungen dürfen Flammendurchschlagsicherungen zur Reinigung entfernt werden?",
+     "translation": "Wenn die Ladetanks entladen sind und die Konzentration an entzündbaren Gasen im Ladetank unter 10 % der unteren Explosionsgrenze liegt.",
+     "known": false
+    },
+    {
+     "word": "Ein Ladetank ist entgast worden von UN 1294, TOLUEN. Für Reinigungsarbeiten muss er betreten werden. Vor dem Betreten muss jedoch eine Messung durch einen Sachkundigen durchgeführt werden. Unter welchen Bedingungen darf diese Messung durchgeführt werden?",
+     "translation": "Wenn er mit einem für den zu befördernden Stoff geeigneten Atemfilter ausgerüstet ist.",
+     "known": false
+    },
+    {
+     "word": "Welche Gefahr kann entstehen, wenn ein Ladetank mit einem Hochdruckreinigungsgerät gereinigt wird?",
+     "translation": "Es besteht die Gefahr einer statischen Aufladung.",
+     "known": false
+    },
+    {
+     "word": "Dürfen auf einem Tankschiff mit Wallgängen und Doppelboden, die Wallgänge bis zu 90 % mit Wasser gefüllt werden, wenn alle Ladetanks mit UN 1780, FUMARYLCHLORID beladen sind?",
+     "translation": "Nein, es ist mit dieser Ladung nicht erlaubt, die Wallgänge mit Wasser zu füllen.",
+     "known": false
+    },
+    {
+     "word": "Worauf ist zu achten, wenn Ladungsrückstände im Restetank deponiert werden sollen, in dem sich bereits ein anderes Produkt befindet?",
+     "translation": "Es muss sichergestellt werden, dass die beiden Stoffe nicht so miteinander reagieren, dass eine Gefahr entstehen kann.",
+     "known": false
+    },
+    {
+     "word": "Welche Bedingungen muss der Restetank eines Tankschiffs des Typs N geschlossen erfüllen?",
+     "translation": "Er muss mit Über- und Unterdruckventil und einem Niveau-Anzeigegerät ausgerüstet sein.",
+     "known": false
+    },
+    {
+     "word": "Wozu dient eine Gasfreiheitsbescheinigung?",
+     "translation": "Um nachzuweisen, dass an Bord von Schiffen ohne Gefährdung durch die vorhergehenden Ladungen gearbeitet werden kann.",
+     "known": false
+    },
+    {
+     "word": "Bei welcher maximalen Konzentration an entzündbaren Gasen darf der Schiffsführer nach dem Entgasen der Ladetanks die Bezeichnung nach Unterabschnitt 3.2.3.1 Tabelle C (blaue(r) Kegel oder blaues Licht/blaue Lichter) wegnehmen?",
+     "translation": "20% der unteren Explosionsgrenze.",
+     "known": false
+    },
+    {
+     "word": "Womit muss der Ladetank / müssen die Ladetanks laut ADN ausgerüstet sein, wenn ein Tankschiff eine Ladung beheizt befördern muss?",
+     "translation": "Mit einem Thermometer.",
+     "known": false
+    },
+    {
+     "word": "Müssen auf einem Tankschiff des Typs N-offen mit Flammendurchschlagsicherungen, das einen Stoff befördert, für den in Unterabschnitt 3.2.3.2 Tabelle C, Spalte 9 eine Ladungsheizungsanlage vorgeschrieben ist, die Ladetanks bei der Beförderung dieses Produkts mit einem Thermometer ausgestattet sein?",
+     "translation": "Ja, das ist bei diesen Stoffen erforderlich.",
+     "known": false
+    },
+    {
+     "word": "Müssen die Ladetanks eines Tankschiffs des Typs N-offen mit Flammendurchschlagsicherungen bei der Beförderung von UN 1229, MESITYLOXID mit einem Thermometer ausgerüstet sein?",
+     "translation": "Nein, das ist bei diesem Produkt nicht erforderlich.",
+     "known": false
+    },
+    {
+     "word": "Unterhalb welcher Außentemperatur darf mit einem Tankschiff des Typs N ohne Ladungsheizungsmöglichkeit UN 1779, AMEISENSÄURE nicht mehr befördert werden?",
+     "translation": "12 °C.",
+     "known": false
+    },
+    {
+     "word": "Was ist laut ADN die höchste zulässige Beförderungstemperatur für UN 2215, MALEINSÄUREANHYDRID, GESCHMOLZEN, für das kein Explosionsschutz gefordert ist?",
+     "translation": "88 °C.",
+     "known": false
+    },
+    {
+     "word": "Welche Gefahr kann beim Durchblasen der Ladeleitung durch die Landanlage mittels Druckluft nach dem Entladen einer entzündbaren Flüssigkeit entstehen?",
+     "translation": "In der Ladeleitung entsteht durch die Luft und Ladungsreste ein explosionsfähiges Gemisch.",
+     "known": false
+    },
+    {
+     "word": "Dürfen während des Beladens eines Tankschiffes die Probeentnahmeöffnungen eines Ladetanks geöffnet werden?",
+     "translation": "Ja, jedoch muss bei Stoffen, für die in Unterabschnitt 3.2.3.2 Tabelle C, Spalte 19 eine Bezeichnung mit einem oder zwei blauen Kegel(n) oder Licht(ern) vorgeschrieben ist, das Laden seit mindestens 10 Minuten unterbrochen sein.",
+     "known": false
+    },
+    {
+     "word": "Wann darf für eine Ladungsprobe nach dem Laden eines blauen Kegel/blaues Licht führenden Tankschiffes die Probeentnahmeöffnung frühestens geöffnet werden?",
+     "translation": "Sobald die Beladung seit mindestens 10 Minuten unterbrochen bzw. beendet und der entsprechende Ladetank entspannt worden ist.",
+     "known": false
+    },
+    {
+     "word": "Welches Gerät muss, sofern in Unterabschnitt 3.2.3.2 Tabelle C gefordert, auf Tankschiffen mitgeführt werden?",
+     "translation": "Ein Gasspürgerät.",
+     "known": false
+    },
+    {
+     "word": "Welches Gerät muss, sofern in Teil 8 und in Unterabschnitt 3.2.3.2 Tabelle C gefordert, an Bord von Tankschiffen vorhanden sein?",
+     "translation": "Ein Gasspürgerät.",
+     "known": false
+    },
+    {
+     "word": "Welche der nachstehend genannten Messapparaturen gehört nicht zu den Geräten zum Messen vor dem Betreten von Ladetanks, Kofferdämmen und sonstigen geschlossenen Räumen?",
+     "translation": "Das Pyrometer.",
+     "known": false
+    },
+    {
+     "word": "Von einem Ladetank ist nicht bekannt, welche Ladung darin zuletzt befördert wurde. Der Ladetank wird mit einem Gasspürgerät gemessen. Das Gerät zeigt an, dass keine Explosionsgefahr besteht. Ist es zu verantworten, den Ladetank ohne umluftunabhängiges Atemschutzgerät zu betreten?",
+     "translation": "Nein, denn es können sich giftige Gase darin befinden.",
+     "known": false
+    },
+    {
+     "word": "Welche Konzentration an entzündbaren Gasen und Dämpfen muss gemäß ADN in einem leeren Tank, der frei von giftigen Gasen ist, unterschritten sein, damit der Ladetank für Reinigungsarbeiten betreten werden darf?",
+     "translation": "10 % der unteren Explosionsgrenze.",
+     "known": false
+    },
+    {
+     "word": "Auf welcher Höhe muss in einem Ladetank, leer von Benzin, mit einem Gasspürgerät gemessen werden, wenn festgestellt werden muss, ob eine Explosionsgefahr vorhanden ist?",
+     "translation": "Durchgehend; oben, auf halber Höhe und unten im Ladetank.",
+     "known": false
+    },
+    {
+     "word": "Eine Probeentnahme findet über eine Probeentnahmeöffnung statt. Warum darf aus Sicherheitsgründen hierfür niemals eine Nylonschnur verwendet werden?",
+     "translation": "Bei Verwendung einer Nylonschnur kann eine elektrostatische Aufladung auftreten.",
+     "known": false
+    },
+    {
+     "word": "Welche Probeentnahmeeinrichtung muss mindestens benutzt werden, wenn nach dem Laden von UN 1203 BENZIN auf einem Tankschiff des Typs N eine Probe entnommen werden muss?",
+     "translation": "Eine teilweise geschlossene Probeentnahmeeinrichtung.",
+     "known": false
+    },
+    {
+     "word": "Welche persönliche Schutzausrüstung muss laut ADN mindestens getragen werden, wenn eine Ladungsprobe von UN 1718 BUTYLPHOSPHAT entnommen werden muss?",
+     "translation": "Schutzbrille, Schutzhandschuhe, Schutzstiefel und Schutzkleidung.",
+     "known": false
+    },
+    {
+     "word": "Darf man aus einem Ladetank eine Probe von UN 1213 ISOBUTYLACETAT mit einer geschlossenen Probeentnahmeeinrichtung entnehmen?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "Wann dürfen laut ADN die Ladetankluken geöffnet werden, wenn ein Schiff als letzte Ladung UN 2282, HEXANOLE hatte und die Ladetanks gereinigt werden müssen?",
+     "translation": "Nachdem der Ladetank entgast worden ist und die Konzentration an entzündbaren Gasen im Ladetank weniger als 10 % der unteren Explosionsgrenze ist.",
+     "known": false
+    },
+    {
+     "word": "Was bedeutet „Ladetankzustand 3“ in Unterabschnitt 3.2.3.2 Tabelle C?",
+     "translation": "Ladetank offen mit Flammendurchschlagsicherung.",
+     "known": false
+    },
+    {
+     "word": "Welche Vorschriften müssen bei einem leeren, ungereinigten Tankschiff des Typs N eingehalten werden, das Benzin befördert hat und anschließend Gasöl befördern soll?",
+     "translation": "Alle zutreffenden Vorschriften des ADN.",
+     "known": false
+    },
+    {
+     "word": "Darf ein Schiffsführer auf einem mit UN 1203 BENZIN beladenem Tankschiff Personen mitnehmen, die nicht zur Schiffsbesatzung gehören, normalerweise nicht an Bord leben oder nicht aus dienstlichen Gründen an Bord sind?",
+     "translation": "Nein, in keinem Fall.",
+     "known": false
+    },
+    {
+     "word": "Wann müssen die leeren Kofferdämme eines Tankschiffes überprüft werden, um festzustellen, ob das Schott zum beförderten Ladegut hin dicht ist?",
+     "translation": "Einmal pro Woche.",
+     "known": false
+    },
+    {
+     "word": "Dürfen die Kofferdämme eines Tankschiffes mit Ballastwasser gefüllt werden?",
+     "translation": "Ja, wenn sie keine Betriebsräume sind und die angrenzenden Laderäume leer sind und dies unterem anderem in der Intaktstabilitätsberechnung / Leckstabilitätsberechnung mitberücksichtigt worden ist.",
+     "known": false
+    },
+    {
+     "word": "Wie wird der höchstzulässige Füllungsgrad für einen Stoff vor dem Befüllen eines Tankschiffes festgestellt?",
+     "translation": "Anhand der Tabelle C, des Zulassungszeugnisses und der in Absatz 7.2.4.21.3 angegebenen Formel.",
+     "known": false
+    },
+    {
+     "word": "Welches ist der höchstzulässige Füllungsgrad für UN 1203 BENZIN in einem Tankschiff des Typs N?",
+     "translation": "97 %.",
+     "known": false
+    },
+    {
+     "word": "Wo findet man im ADN die Bestimmungen über den höchstzulässigen Füllungsgrad von Tankschiffen?",
+     "translation": "In den Unterabschnitten 3.2.3.2 Tabelle C und 7.2.4.21.",
+     "known": false
+    },
+    {
+     "word": "Wo ist vorgeschrieben, bis zu welchem Füllungsgrad ein Ladetank eines Tankschiffes gefüllt werden darf?",
+     "translation": "In den Unterabschnitten 3.2.3.2 Tabelle C und 7.2.4.21 des ADN.",
+     "known": false
+    },
+    {
+     "word": "Dürfen die Gehäuse der Flammendurchschlagsicherungen zum Ein- oder Ausbau der Flammensperre geöffnet werden, wenn das Tankschiff einen Stoff geladen hatte, für den eine Bezeichnung mit einem blauen Kegel vorgeschrieben war?",
+     "translation": "Ja, aber nur bei leeren Ladetanks, nachdem die Ladetanks entspannt worden sind und die Konzentration an entzündbaren Gasen im Ladetank unter 10 % der unteren Explosionsgrenze liegt.",
+     "known": false
+    },
+    {
+     "word": "Darf während des Löschens von gefährlichen Gütern, bei denen nach Unterabschnitt 3.2.3.2 Tabelle C Spalte (17) Explosionsschutz erforderlich ist, gleichzeitig gebunkert werden?",
+     "translation": "Nur durch Bunkerboote, sofern die Explosionsschutzbestimmungen für das gefährliche Gut eingehalten werden.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Kunststofftrossen zum Festmachen während des Ladens oder Löschens eines Tankschiffs des Typs N geschlossen verwendet werden?",
+     "translation": "Nur wenn das Abtreiben des Schiffes durch Drahtseile verhindert ist.",
+     "known": false
+    },
+    {
+     "word": "Welches ist der höchstzulässige Füllungsgrad bei der Beförderung von UN 2031, SALPERTERSÄURE, andere als rotrauchende mit mindestens 65 % Säure aber höchstens 70 % Säure?",
+     "translation": "97 %.",
+     "known": false
+    },
+    {
+     "word": "Wie muss ein Tankschiff bezeichnet werden, wenn es UN 1301, VINYLACETAT, STABILISIERT befördert?",
+     "translation": "Das Schiff ist mit einem blauen Licht bzw. mit einem blauen Kegel zu bezeichnen.",
+     "known": false
+    },
+    {
+     "word": "Was ist hinsichtlich der Bezeichnung eines Tankschiffes mit blauem Licht/blauem Kegel, zu beachten, wenn Benzin gelöscht, aber die Ladetanks noch nicht entgast wurden?",
+     "translation": "Die Bezeichnung bleibt unverändert.",
+     "known": false
+    },
+    {
+     "word": "Kann das Flüssigkeitsniveau der Ladung eines geschlossenen Ladetanks während der Beförderung ansteigen?",
+     "translation": "Ja, vor allem, wenn sich die flüssige Ladung erwärmt (z.B. durch Sonneneinstrahlung).)",
+     "known": false
+    },
+    {
+     "word": "Warum dürfen die Ladetanks nicht randvoll gefüllt werden?",
+     "translation": "Weil sich die Flüssigkeit beim Erwärmen ausdehnt, Schaden am Schiff anrichten oder/und aus dem Tank auslaufen könnte.",
+     "known": false
+    },
+    {
+     "word": "Was muss bei der Beförderung von gefährlichen Gütern in Versandstücken auf Tankschiffen beachtet werden?",
+     "translation": "Es dürfen nur Restladung, Waschwasser, Ladungsrückstände und Slops in maximal 6 zugelassenen Restebehältern und Slopbehältern mit einem Fassungsvermögen von insgesamt nicht mehr als 12 m 3 Inhalt sowie maximal 30 Ladungsproben mitgenommen werden.",
+     "known": false
+    },
+    {
+     "word": "Ein leerer Ladetank mit 200 m3 Inhalt wird geschlossen, so dass keine Luft mehr austreten kann. Danach werden 20 m 3 Flüssigkeit in diesen Ladetank gepumpt. Wie hoch ist ungefähr der absolute Druck im Ladetank nach dem Einfüllen der Flüssigkeit?",
+     "translation": "110 kPa.",
+     "known": false
+    },
+    {
+     "word": "Ein leerer Ladetank von 300 m³ wird geschlossen, so dass keine Luft austreten kann. Danach werden 15 m³ Flüssigkeit eingepumpt. Wie hoch ist ungefähr der absolute Druck im Ladetank nach dem Einfüllen der Flüssigkeit?",
+     "translation": "Mehr als 100 kPa.",
+     "known": false
+    },
+    {
+     "word": "Wie groß muss der Ladetank mindestens sein, wenn eine Partie von 285 m3 geladen werden soll und der zulässige Füllungsgrad 95 % beträgt?",
+     "translation": "300 m3.",
+     "known": false
+    },
+    {
+     "word": "An welchen Stellen dürfen Tankschiffe geladen oder gelöscht werden?",
+     "translation": "An von der zuständigen Behörde zugelassenen Stellen.",
+     "known": false
+    },
+    {
+     "word": "Welcher nachstehend genannte Stoff kristallisiert bei einer Temperatur von ungefähr 6 °C?",
+     "translation": "UN 1114 BENZEN.",
+     "known": false
+    },
+    {
+     "word": "Welcher nachstehend genannte Stoff darf bei einer tieferen Temperatur als 4 °C in ein Tankschiff ohne Heizmöglichkeit geladen werden?",
+     "translation": "UN 2055 STYREN, MONOMER, STABILISIERT.",
+     "known": false
+    },
+    {
+     "word": "Worauf ist zu achten, wenn nach der Beladung mit UN 1203, BENZIN weitere 4 Ladetanks mit UN 1202, GASÖL beladen werden sollen?",
+     "translation": "Es sind die gleichen Sicherheitsvorkehrungen zu treffen wie bei der Beladung mit Benzin.",
+     "known": false
+    },
+    {
+     "word": "Wozu dient der Freiraum über der Ladung, wenn ein Ladetank bis zum höchstzulässigen Füllungsgrad beladen wird?",
+     "translation": "Um die Ausdehnung der Ladung zu ermöglichen.",
+     "known": false
+    },
+    {
+     "word": "Warum wird bei der Beförderung gefährlicher Güter manchmal über der Ladung Stickstoff eingebracht?",
+     "translation": "Um die Ladung von der Außenluft abzuschließen.",
+     "known": false
+    },
+    {
+     "word": "Wann darf mit Laden und Löschen von Tankschiffen begonnen werden?",
+     "translation": "Nachdem in der Prüfliste alle zutreffenden Fragen mit JA beantwortet wurden.",
+     "known": false
+    },
+    {
+     "word": "Welcher maximal zulässige Füllungsgrad gilt für UN 1203, OTTOKRAFTSTOFF MIT MEHR ALS 10% BENZEN?",
+     "translation": "95 %.",
+     "known": false
+    },
+    {
+     "word": "Bis zu welchem Füllungsgrad dürfen die Ladetanks höchstens befüllt werden, wenn UN 1230, METHANOL geladen werden muss, und die zulässige relative Dichte laut Zulassungszeugnis 1,1 beträgt?",
+     "translation": "Bis 95 %.",
+     "known": false
+    },
+    {
+     "word": "Bis zu welchem Füllungsgrad dürfen die Ladetanks höchstens befüllt werden, wenn UN 1662, NITROBENZEN geladen werden muss und die zulässige relative Dichte laut Zulassungszeugnis 1,1 beträgt?",
+     "translation": "Bis 90,9 %.",
+     "known": false
+    },
+    {
+     "word": "Bis zu welchem Füllungsgrad dürfen die Ladetanks höchstens befüllt werden, wenn UN 1999, TEERE, FLÜSSIG geladen wird und die Temperatur des Stoffes 85 \u0000C beträgt?",
+     "translation": "Bis 97 %.",
+     "known": false
+    },
+    {
+     "word": "Warum dürfen die Wallgänge während der Beförderung von UN 1780, FUMARYLCHLORID mit einem Tankschiff des Typ N nicht mit Ballastwasser gefüllt sein?",
+     "translation": "Weil der Stoff heftig mit Wasser reagiert.",
+     "known": false
+    },
+    {
+     "word": "Dürfen zur Verbesserung der Kursstabilität bei starkem Wind die anliegenden Wallgänge mit Ballastwasser gefüllt werden, wenn UN 2796, SCHWEFELSÄURE befördert wird?",
+     "translation": "Nein, das ist bei dieser Ladung verboten.",
+     "known": false
+    },
+    {
+     "word": "Wie viel Grad Celsius entsprechen 279 Kelvin?",
+     "translation": "6 \u0000C.",
+     "known": false
+    },
+    {
+     "word": "Ein Tankschiff befördert UN 1294, TOLUEN. Wie viele Ladungsproben und in welchen Mengen dürfen an Bord dieses Schiffes mitgenommen werden?",
+     "translation": "30 Gefäße je 500 ml.",
+     "known": false
+    },
+    {
+     "word": "Dürfen an Bord von Bilgenentölungsbooten Behälter für öl- und fetthaltige Schiffsbetriebsabfälle mitgeführt werden?",
+     "translation": "Ja, das ist erlaubt, wenn der Inhalt der Behälter 2 m3 nicht überschreitet und sie sicher im Bereich der Ladung aufgestellt sind.",
+     "known": false
+    },
+    {
+     "word": "Muss laut ADN eine Prüfliste ausgefüllt werden, wenn ein Bunkerboot Schiffsbetriebsstoffe an ein mit entzündbaren Chemikalien beladenes Tankschiff übergibt?",
+     "translation": "Nein, das ist nicht erforderlich.",
+     "known": false
+    },
+    {
+     "word": "Welcher Druck darf an der Übergabestelle nicht überschritten werden, wenn ein Schiff beladen wird und die Gasabfuhrleitung an der Landanlage angeschlossen ist?",
+     "translation": "Der Öffnungsdruck des Hochgeschwindigkeitsventils.",
+     "known": false
+    },
+    {
+     "word": "Welcher Überdruck muss durch die Kapazität der bordeigenen Inertgasanlage eines Schiffes in den Ladetanks mindestens aufrechterhalten werden können?",
+     "translation": "7 kPa.",
+     "known": false
+    },
+    {
+     "word": "Was muss getan werden, wenn bei der Beförderung von UN 1230, METHANOL, der Ladetankinnenüberdruck über 40 kPa steigt?",
+     "translation": "Die Berieselungsanlage sofort in Betrieb nehmen.",
+     "known": false
+    },
+    {
+     "word": "Dürfen die Öffnungen in den Fußleisten (Spillrand) an Bord von Schiffen, die mit UN 2448 SCHWEFEL, GESCHMOLZEN beladen werden, abgedichtet werden?",
+     "translation": "Die Öffnungen in diesen Fußleisten (Spillrand) dürfen während des Ladens nicht abgedichtet werden.",
+     "known": false
+    },
+    {
+     "word": "Dürfen die Öffnungen in den Fußleisten (Spillrand) an Bord von Schiffen, die mit UN 1993 ENTZÜNDBARER FLÜSSIGER STOFF, N.A.G. beladen werden, abgedichtet werden?",
+     "translation": "Die Öffnungen in diesen Fußleisten (Spillrand) dürfen während des Ladens und Löschens abgedichtet werden.",
+     "known": false
+    },
+    {
+     "word": "Dürfen die Öffnungen in den Fußleisten (Spillrand) an Bord von Schiffen, die mit UN 1993 ENTZÜNDBARER FLÜSSIGER STOFF, N.A.G. beladen werden, während der Fahrt abgedichtet werden?",
+     "translation": "Die Öffnungen in diesen Fußleisten (Spillrand) dürfen während der Fahrt nicht abgedichtet werden.",
+     "known": false
+    },
+    {
+     "word": "Mit welchem Code werden Stoffe mit längerfristigen gesundheitlichen Wirkungen (krebserzeugend, erbgutverändernd, fortpflanzungsgefährdend) in der Spalte 5, Gefahren, der Tabelle C in Unterabschnitt 3.2.3.2 gekennzeichnet?",
+     "translation": "CMR.",
+     "known": false
+    },
+    {
+     "word": "Mit welchem Code werden Stoffe, die auf der Wasseroberfläche aufschwimmen, nicht verdampfen und schlecht wasserlöslich sind, in der Spalte 5, Gefahren, der Tabelle C in Unterabschnitt 3.2.3.2 gekennzeichnet?",
+     "translation": "F.",
+     "known": false
+    },
+    {
+     "word": "Mit welchem Code werden Stoffe, die auf den Gewässergrund absinken und schlecht wasserlöslich sind, in der Spalte 5, Gefahren, der Tabelle C in Unterabschnitt 3.2.3.2 gekennzeichnet?",
+     "translation": "S.",
+     "known": false
+    },
+    {
+     "word": "Mit welchem Code werden Umweltgefährdende Stoffe mit akuter oder chronischer Giftigkeit in der Spalte 5, Gefahren, der Tabelle C in Unterabschnitt 3.2.3.2 gekennzeichnet?",
+     "translation": "N1, N2 oder N3.",
+     "known": false
+    },
+    {
+     "word": "Was muss hinsichtlich der Bezeichnung „blauer Kegel“ bzw. „blaues Licht“ eines Tankschiffes beachtet werden, wenn eine gültige Gasfreiheitsbescheinigung vorliegt?",
+     "translation": "Die Bezeichnung kann weggenommen werden.",
+     "known": false
+    },
+    {
+     "word": "Was bestätigt das Zulassungszeugnis für ein Tankschiff, das für die Beförderung entzündbarer flüssiger Stoffe zugelassen ist?",
+     "translation": "Dass Bau und Ausrüstung des Schiffes den anzuwendenden Vorschriften des ADN entsprechen.",
+     "known": false
+    },
+    {
+     "word": "An welchen Stellen im ADN wird die Prüfliste und deren Verwendung beschrieben?",
+     "translation": "Im Unterabschnitt 7.2.4.10 und im Abschnitt 8.6.3.",
+     "known": false
+    },
+    {
+     "word": "Wann muss die Prüfliste nach dem Muster im Abschnitt 8.6.3 ausgefüllt werden?",
+     "translation": "Bevor mit dem Laden oder Löschen eines Tankschiffes begonnen wird.",
+     "known": false
+    },
+    {
+     "word": "In wie vielen Exemplaren muss die Prüfliste entsprechend dem Muster im Abschnitt 8.6.3 ausgefertigt werden?",
+     "translation": "In zwei Exemplaren.",
+     "known": false
+    },
+    {
+     "word": "Wer muss die Prüfliste unterzeichnen?",
+     "translation": "Der Schiffsführer oder eine von ihm beauftragte Person an Bord und die Person der Landanlage, die für das Laden bzw. Löschen verantwortlich ist.",
+     "known": false
+    },
+    {
+     "word": "Wer unterzeichnet die Prüfliste, die vor dem Laden oder Löschen gefährlicher Güter für ein Tankschiff ausgefüllt werden muss?",
+     "translation": "Die Prüfliste muss vom Schiffsführer oder einer von ihm beauftragten Person an Bord und von der für den Umschlag verantwortlichen Person der Landanlage unterzeichnet werden.",
+     "known": false
+    },
+    {
+     "word": "In welcher Sprache oder in welchen Sprachen ist die Prüfliste mindestens vorzulegen?",
+     "translation": "Mindestens in den für den Schiffsführer und die für die Bedienung der Landanlage verantwortlichen Personen verständlichen Sprachen.",
+     "known": false
+    },
+    {
+     "word": "In welchem Abschnitt findet man im ADN einen Vordruck der Prüfliste nach Unterabschnitt 7.2.4.10?",
+     "translation": "Im Abschnitt 8.6.3.",
+     "known": false
+    },
+    {
+     "word": "Ein leeres Tankschiff hatte als letzte Ladung UN 1202, GASÖL. Darf dieses Tankschiff einen Schubleichter, der mit 200 Tonnen Weizen beladen ist, längsseits gekoppelt mitnehmen?",
+     "translation": "Ja, aber nur wenn auch der Schubleichter über ein Zulassungszeugnis verfügt.",
+     "known": false
+    },
+    {
+     "word": "Darf ein leeres, entgastes Tankschiff (mit Gasfreiheitsbescheinigung) durch ein Trockengüterschiff mitgenommen werden?",
+     "translation": "Ja, das Trockengüterschiff braucht kein Zulassungszeugnis.",
+     "known": false
+    },
+    {
+     "word": "Wer hat an Bord eines Tankschiffes darauf zu achten, dass die Personen an Bord die schriftlichen Weisungen verstehen und in der Lage sind, diese richtig anzuwenden?",
+     "translation": "Der Schiffsführer des Tankschiffes.",
+     "known": false
+    },
+    {
+     "word": "In einem Verband befördert ein Tankschiff gefährliche Güter. Der Tankschubleichter befördert ein nicht gefährliches, also nicht dem ADN unterliegendes Gut. Müssen beide Schiffe mit einem Zulassungszeugnis versehen sein?",
+     "translation": "Ja.",
+     "known": false
+    },
+    {
+     "word": "In welchem Dokument ist die maximal zulässige Laderate für ein Tankschiff des Typ N festgelegt?",
+     "translation": "Im Zulassungszeugnis oder in den Ladeinstruktionen.",
+     "known": false
+    },
+    {
+     "word": "Wann verliert eine durch einen anerkannten Sachverständigen ausgestellte Gasfreiheitsbescheinigung seine Gültigkeit?",
+     "translation": "Wenn sich wieder giftige oder brennbare Stoffe, Gase oder Dämpfe auf dem Schiff befinden.",
+     "known": false
+    },
+    {
+     "word": "Was muss der Schiffsführer eines Tankschiffes in den Stauplan eintragen?",
+     "translation": "Die UN-Nummer oder Stoffnummer, die offizielle Benennung des Stoffes, Klasse und Nebengefahren und soweit vorhanden Verpackungsgruppe pro Ladetank.",
+     "known": false
+    },
+    {
+     "word": "In welchem Fall muss der Schiffsführer laut ADN selbst ein Beförderungspapier ausfüllen?",
+     "translation": "Wenn die Ladetanks leer oder entladen sind.",
+     "known": false
+    },
+    {
+     "word": "Welches Produkt muss in der Schiffsstoffliste aufgeführt sein, damit eine Reiseregistrierung erforderlich ist?",
+     "translation": "UN 1203 BENZIN oder OTTOKRAFTSTOFF.",
+     "known": false
+    },
+    {
+     "word": "Wie lange muss die Reiseregistrierung mindestens an Bord bleiben?",
+     "translation": "Drei Monate.",
+     "known": false
+    },
+    {
+     "word": "Welche Angaben muss die von der Klassifikationsgesellschaft ausgestellte Schiffsstoffliste enthalten?",
+     "translation": "Die gefährlichen Güter, die mit diesem Schiff befördert werden dürfen.",
+     "known": false
+    },
+    {
+     "word": "Welchen Zweck erfüllt das Zulassungszeugnis eines Tankschiffes?",
+     "translation": "Es bestätigt, dass das Schiff den anwendbaren Vorschriften des ADN entspricht.",
+     "known": false
+    },
+    {
+     "word": "Welche maximale Gültigkeitsdauer kann ein vorläufiges Zulassungszeugnis eines Tankschiffes besitzen?",
+     "translation": "Drei Monate.",
+     "known": false
+    },
+    {
+     "word": "In welcher / welchen Sprache(n) müssen die schriftlichen Weisungen ausgestellt sein, wenn der Schiffsführer nur die deutsche Sprache beherrscht?",
+     "translation": "In Deutsch und in einer Sprache, die auch der Sachkundige lesen und verstehen kann.",
+     "known": false
+    },
+    {
+     "word": "Welche Angaben müssen unter anderem in der Reiseregistrierung erfasst werden?",
+     "translation": "Ladestelle und UN-Nummer.",
+     "known": false
+    },
+    {
+     "word": "Unter welchen Bedingungen dürfen auf einem Tankschiff, das gefährliche Güter entladen hat, im Bereich der Ladung Reparaturarbeiten ausgeführt werden, die elektrischen Strom erfordern?",
+     "translation": "Wenn sich das Schiff nicht in einer oder unmittelbar angrenzend an eine landseitig ausgewiesene Zone aufhält und eine Genehmigung der zuständigen Behörde oder eine Gasfreiheitsbescheinigung für das Schiff vorliegt.",
+     "known": false
+    },
+    {
+     "word": "Welche Art von Schuhwerk muss beim Umschlag entzündbarer Flüssigkeiten aus Sicherheitsgründen auf einem Tankschiff getragen werden?",
+     "translation": "Schutzstiefel.",
+     "known": false
+    },
+    {
+     "word": "Welche Werkzeuge dürfen im Bereich der Ladung eines beladenen Tankschiffes des Typs N verwendet werden?",
+     "translation": "Funkenarme Werkzeuge.",
+     "known": false
+    },
+    {
+     "word": "Dürfen Wallgänge und Doppelböden an Bord von Tankschiffen betreten werden?",
+     "translation": "Ja, nur zu Kontrollzwecken und zur Durchführung von Reinigungsarbeiten, keinesfalls aber während der Fahrt.",
+     "known": false
+    },
+    {
+     "word": "Darf an Deck eines Tankschiffes eine tragbare, explosionsgeschützte Kabellampe verwendet werden?",
+     "translation": "Nein.",
+     "known": false
+    },
+    {
+     "word": "geraucht werden?",
+     "translation": "Darf an Deck eines Tankschiffes des Typs N offen, das 1.000 t UN 1202 GASÖL geladen hat, Nein, das Rauchverbot gilt an Deck aller Typ N-Tankschiffe.",
+     "known": false
+    },
+    {
+     "word": "Darf auf einem Tankschiff des Typs N geschlossen, das einen Stoff befördert, für den keine Bezeichnung mit blauem Licht bzw. blauem Kegel erforderlich ist, in der Wohnung während der Fahrt geraucht werden?",
+     "translation": "Ja, sofern die Fenster, Türen, Oberlichter und Luken geschlossen sind oder das Lüftungssystem so eingestellt ist, dass ein Überdruck von 0,1 kPa gewährleistet ist.",
+     "known": false
+    },
+    {
+     "word": "Innerhalb welcher Zeitabstände müssen auf einem Tankschiff des Typs N die Handfeuerlöscher untersucht werden?",
+     "translation": "Einmal innerhalb von zwei Jahren.",
+     "known": false
+    },
+    {
+     "word": "Darf auf einem Tankschiff Typ N-offen, das mit UN 1202 HEIZÖL, LEICHT beladen ist, während des Löschens innerhalb der Wohnung auf einem Gasölherd gekocht oder eine Petroleumlampe in Betrieb gehalten werden?",
+     "translation": "Nein, auf dem Schiff darf kein Feuer oder offenes Licht vorhanden sein.",
+     "known": false
+    },
+    {
+     "word": "Wie sind die elektrischen Anlagen und Geräte gekennzeichnet, die während des Ladens und Löschens von UN 1203 BENZIN nicht benutzt werden dürfen?",
+     "translation": "Durch rote Kennzeichnung.",
+     "known": false
+    },
+    {
+     "word": "Unter welchen Bedingungen darf man ein umluftunabhängiges Atemschutzgerät benutzen, um in einen Tank einzusteigen?",
+     "translation": "Umluftunabhängige Atemschutzgeräte dürfen nur mit der erforderlichen Schutzausrüstung, mit einer Sicherheitsleine und unter Aufsicht eingesetzt werden.",
+     "known": false
+    },
+    {
+     "word": "Wodurch kann elektrostatische Aufladung entstehen?",
+     "translation": "Durch Reibung elektrisch schlecht leitender Stoffe oder Gegenstände aneinander.",
+     "known": false
+    },
+    {
+     "word": "Was muss getan werden, um beim Befüllen eines Ladetanks die elektrostatische Aufladung möglichst gering zu halten?",
+     "translation": "Die Befüllung mit reduzierter Ladeleistung beginnen, bis der Auslauf des Füllrohres in der Flüssigkeit steht.",
+     "known": false
+    },
+    {
+     "word": "Was ist zu beachten, wenn an Bord eines Tankschiffes des Typs N ein Personenkraftwagen oder ein Motorboot mitgeführt werden soll?",
+     "translation": "Das Fahrzeug muss außerhalb des Bereichs der Ladung stehen.",
+     "known": false
+    },
+    {
+     "word": "Dürfen an Deck, eines mit gefährlichen Gütern beladen Tankschiffs, außerhalb des Bereichs der Ladung, Reparaturarbeiten durchgeführt werden, die die Anwendung von Feuer erfordern?",
+     "translation": "Nein, das darf man nur, wenn eine Genehmigung der zuständigen Behörde oder eine Gasfreiheitsbescheinigung vorliegt.",
+     "known": false
+    },
+    {
+     "word": "Darf man auf einem fahrenden Tankschiff, das mit UN 1203 BENZIN beladen ist, im Maschinenraum schweißen?",
+     "translation": "Ja, sofern die Türen und Öffnungen geschlossen sind.",
+     "known": false
+    },
+    {
+     "word": "Weshalb müssen die Schlauchleitungen von Tankwaschmaschinen regelmäßig auf elektrische Leitfähigkeit kontrolliert werden?",
+     "translation": "Um elektrostatische Entladung zu vermeiden.",
+     "known": false
+    },
+    {
+     "word": "Ist es gestattet, an Bord eines Tankschiffes des Typs - N offen mit Flammendurchschlagsicherungen am Tanklukendeckel mit einer nicht für diese Zone zugelassenen elektrischen Bohrmaschine zu arbeiten?",
+     "translation": "Nur, wenn die Genehmigung der zuständigen Behörde oder eine Gasfreiheitsbescheinigung vorliegt und sich das Schiff nicht in einer oder unmittelbar angrenzend an eine landseitig ausgewiesene Zone aufhält.",
+     "known": false
+    },
+    {
+     "word": "Ladetanks dürfen nur ausgespritzt werden, nachdem sie belüftet wurden. Weshalb?",
+     "translation": "Wegen der Gefahr der elektrostatischen Aufladung.",
+     "known": false
+    },
+    {
+     "word": "Darf ein leerer Ladetank, dessen vorheriger Inhalt nicht bekannt ist, ohne umluftunabhängiges Atemschutzgerät betreten werden, wenn die Gaskonzentration gemessen werden soll und das Gasspürgerät nicht anspricht?",
+     "translation": "Nein, denn die Anwesenheit giftiger Gase und der Sauerstoffgehalt wurden nicht geprüft.",
+     "known": false
+    },
+    {
+     "word": "Welche Art Maske oder Atemschutzgerät muss an Bord vorhanden sein, wenn ein Tankschiff gefährliche Güter der Klasse 3 befördert, für die Explosionsschutz gefordert ist?",
+     "translation": "Ein geeignetes umluftabhängiges Atemschutzgerät",
+     "known": false
+    },
+    {
+     "word": "Wann müssen Filtermasken verwendet werden?",
+     "translation": "Beim Probenehmen, wenn in Unterabschnitt 3.2.3.2 Tabelle C ein Toximeter gefordert wird.",
+     "known": false
+    },
+    {
+     "word": "Während des Ladens eines Tankschiffes gelangt ein Sinker ins Gewässer. Was passiert mit dem Stoff?",
+     "translation": "Der Stoff wird auf den Boden absinken.",
+     "known": false
+    },
+    {
+     "word": "Dürfen an Bord von Tankschiffen Reinigungsarbeiten mit Flüssigkeiten mit einem Flammpunkt von weniger als 55 °C durchgeführt werden?",
+     "translation": "Ja, aber nur im explosionsgefährdeten Bereich.",
+     "known": false
+    },
+    {
+     "word": "Müssen gemäß ADN die Personen, die die Ladeleitung oder den Verladearm anschließen, Atemschutz tragen, wenn UN 1173 ETHYLACETAT geladen wird und die Vorladung ebenfalls UN 1173 ETHYLACETAT war?",
+     "translation": "Nein, das ist bei diesem Produkt nicht erforderlich.",
+     "known": false
+    },
+    {
+     "word": "Müssen die Personen, die für UN 2079 DIETHYLENTRIAMIN nach UN 1202 die Ladeleitung oder den Verladearm anschließen, laut ADN Atemschutz tragen, wenn die Ladetanks gereinigt und entgast sind?",
+     "translation": "Nein, das ist bei diesem Produkt nicht erforderlich.",
+     "known": false
+    },
+    {
+     "word": "Müssen bei der Beladung eines Tankschiffs des Typ N mit UN 2289 ISOPHORONDIAMIN die Personen, die die Ladeleitung oder den Verladearm anschließen, laut ADN Schutzausrüstung tragen?",
+     "translation": "Ja, bei diesem Produkt ist dies vorgeschrieben.",
+     "known": false
+    },
+    {
+     "word": "Muss an Bord eines Tankschiffes das gefährliche Güter befördert immer ein Gasspürgerät laut ADN an Bord mitgeführt werden?",
+     "translation": "Nein, nur, wenn dies in Unterabschnitt 3.2.3.2 Tabelle C gefordert wird.",
+     "known": false
+    },
+    {
+     "word": "Was wird laut ADN unter dem Begriff „Dauerbrand“ verstanden?",
+     "translation": "Das gleichmäßige Brennen mit unbestimmter Zeitdauer.",
+     "known": false
+    },
+    {
+     "word": "Muss an Bord eines Tankschiffes, das gefährliche Güter befördert, immer für jede sich an Bord befindliche Person ein Fluchtgerät laut ADN vorhanden sein?",
+     "translation": "Nein, nur wenn dies in Unterabschnitt 3.2.3.2 Tabelle C gefordert wird.",
+     "known": false
+    },
+    {
+     "word": "Ist laut ADN auf jedem Tankschiff, das gefährliche Güter befördert, für jedes Besatzungsmitglied ein Paar Schutzstiefel vorgeschrieben?",
+     "translation": "Ja, das gilt für alle Tankschiffe.",
+     "known": false
+    },
+    {
+     "word": "Müssen nach ADN umluftunabhängige Atemschutzgeräte an Bord vorhanden sein?",
+     "translation": "Nein. Es ist davon abhängig, ob man einen geschlossenen Raum betreten möchte.",
+     "known": false
+    },
+    {
+     "word": "Wo kann der Typ des Filters, der für ein im ADN gefordertes umluftabhängiges Atemschutzgerät benutzt werden muss, gefunden werden?",
+     "translation": "In den Anweisungen des Herstellers des Filters.",
+     "known": false
+    }
+   ]
+  }
+ ]
+}
