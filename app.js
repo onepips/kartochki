@@ -12,7 +12,10 @@ async function renderHome() {
   }
 
   $app.innerHTML = `
-    <header class="top"><h1>Мої папки</h1></header>
+    <header class="top top-home">
+      <h1>Мої папки</h1>
+      <button class="icon-btn" id="more" aria-label="Експорт та імпорт">⋯</button>
+    </header>
     <main class="list">
       ${folders.length ? folders.map(f => {
         const s = stats[f.id] || { known: 0, unknown: 0 };
@@ -33,6 +36,15 @@ async function renderHome() {
     if (!name) return;
     await DB.put('folders', { id: uid(), name, createdAt: Date.now() });
     renderHome();
+  };
+
+  $app.querySelector('#more').onclick = async () => {
+    const action = await actionSheet('Резервна копія', [
+      { label: 'Експорт у файл', value: 'export' },
+      { label: 'Імпорт з файлу', value: 'import' },
+    ]);
+    if (action === 'export') exportAll();
+    else if (action === 'import') pickImportFile();
   };
 
   $app.querySelectorAll('[data-open]').forEach(b => b.onclick = () => {
@@ -57,6 +69,98 @@ async function renderHome() {
       }
     }
   });
+}
+
+// ---------- Експорт / Імпорт ----------
+function blobToDataUrl(blob) {
+  return new Promise((resolve, reject) => {
+    const r = new FileReader();
+    r.onload = () => resolve(r.result);
+    r.onerror = () => reject(r.error);
+    r.readAsDataURL(blob);
+  });
+}
+
+async function exportAll() {
+  const [folders, words] = await Promise.all([DB.all('folders'), DB.all('words')]);
+  if (!folders.length) { toast('Немає що експортувати'); return; }
+  folders.sort((a, b) => a.createdAt - b.createdAt);
+  const data = { app: 'kartochki', version: 1, folders: [] };
+  for (const f of folders) {
+    const list = words.filter(w => w.folderId === f.id).sort((a, b) => a.createdAt - b.createdAt);
+    const out = [];
+    for (const w of list) {
+      const item = { word: w.word, translation: w.translation, known: !!w.known };
+      if (w.photoFront) item.photoFront = await blobToDataUrl(w.photoFront);
+      if (w.photo) item.photo = await blobToDataUrl(w.photo);
+      out.push(item);
+    }
+    data.folders.push({ name: f.name, words: out });
+  }
+  const date = new Date().toISOString().slice(0, 10);
+  const file = new File([JSON.stringify(data)], `kartochki-${date}.json`, { type: 'application/json' });
+
+  // На айфоні відкриваємо меню «Поділитися» (Зберегти у Файли, AirDrop…)
+  if (navigator.canShare && navigator.canShare({ files: [file] })) {
+    try { await navigator.share({ files: [file] }); } catch { /* користувач закрив меню */ }
+    return;
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(file);
+  a.download = file.name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+function pickImportFile() {
+  const input = document.createElement('input');
+  input.type = 'file';
+  // Без фільтра типу: iOS іноді робить .json файли сірими. Вміст перевіряється після вибору
+  input.onchange = () => input.files[0] && importFile(input.files[0]);
+  input.click();
+}
+
+async function importFile(file) {
+  let data;
+  try { data = JSON.parse(await file.text()); } catch { data = null; }
+  if (!data || !Array.isArray(data.folders)) { toast('Це не файл з картками'); return; }
+
+  const existing = new Set((await DB.all('folders')).map(f => f.name));
+  let nFolders = 0, nWords = 0;
+  const now = Date.now();
+
+  for (const [fi, src] of data.folders.entries()) {
+    if (!src || !Array.isArray(src.words)) continue;
+    // Якщо папка з такою назвою вже є, додаємо номер
+    let name = String(src.name || 'Папка').trim() || 'Папка';
+    if (existing.has(name)) {
+      let k = 2;
+      while (existing.has(`${name} (${k})`)) k++;
+      name = `${name} (${k})`;
+    }
+    existing.add(name);
+    const folderId = uid();
+    const words = [];
+    for (const [wi, w] of src.words.entries()) {
+      if (!w || !w.word || !w.translation) continue;
+      words.push({
+        id: uid(),
+        folderId,
+        word: String(w.word),
+        translation: String(w.translation),
+        photoFront: w.photoFront ? await (await fetch(w.photoFront)).blob() : null,
+        photo: w.photo ? await (await fetch(w.photo)).blob() : null,
+        known: !!w.known,
+        createdAt: now + wi,
+      });
+    }
+    await DB.put('folders', { id: folderId, name, createdAt: now + fi });
+    await DB.putMany('words', words);
+    nFolders++;
+    nWords += words.length;
+  }
+  toast(`Додано папок: ${nFolders}, слів: ${nWords}`);
+  if (!location.hash) renderHome(); else location.hash = '';
 }
 
 // ---------- Екран папки ----------
@@ -110,7 +214,7 @@ async function renderFolder(id) {
     <main class="list">
       ${words.length ? words.map(w => `
         <button class="word" data-word="${w.id}">
-          ${w.photo ? `<img class="thumb" src="${photoUrl(w.photo)}" alt="">` : `<span class="thumb thumb-empty"></span>`}
+          ${(w.photoFront || w.photo) ? `<img class="thumb" src="${photoUrl(w.photoFront || w.photo)}" alt="">` : `<span class="thumb thumb-empty"></span>`}
           <span class="word-text">
             <span class="word-main">${esc(w.word)}</span>
             <span class="word-tr">${esc(w.translation)}</span>
@@ -156,46 +260,51 @@ async function resizeImage(file, max = 900) {
 function wordSheet(w, folderId) {
   return new Promise(resolve => {
     let changed = false;
-    let photo = w ? w.photo || null : null;
-    let previewUrl = null;
+    // photoFront — фото до слова, photo — фото до перекладу
+    const photos = { photoFront: w ? w.photoFront || null : null, photo: w ? w.photo || null : null };
+    const previewUrls = {};
 
     const s = openSheet(`
       <h2 class="sheet-title">${w ? 'Редагувати слово' : 'Нове слово'}</h2>
       <form class="sheet-form">
         <input class="input" name="word" type="text" placeholder="Слово або речення" value="${esc(w ? w.word : '')}" autocomplete="off" autocapitalize="off">
         <input class="input" name="tr" type="text" placeholder="Переклад" value="${esc(w ? w.translation : '')}" autocomplete="off">
-        <div class="photo-field"></div>
+        <div class="photo-field" data-key="photoFront" data-label="Фото до слова"></div>
+        <div class="photo-field" data-key="photo" data-label="Фото до перекладу"></div>
         <div class="sheet-actions">
           <button type="button" class="btn btn-ghost" data-cancel>Скасувати</button>
           <button type="submit" class="btn btn-primary">Зберегти</button>
         </div>
         ${w ? `<button type="button" class="link-danger" data-delete>Видалити слово</button>` : ''}
       </form>`, () => {
-        if (previewUrl) URL.revokeObjectURL(previewUrl);
+        Object.values(previewUrls).forEach(u => u && URL.revokeObjectURL(u));
         resolve(changed);
       });
 
     const form = s.el.querySelector('form');
-    const field = s.el.querySelector('.photo-field');
 
-    function drawPhoto() {
-      if (previewUrl) URL.revokeObjectURL(previewUrl);
-      previewUrl = photo ? URL.createObjectURL(photo) : null;
+    function drawPhoto(field) {
+      const key = field.dataset.key;
+      const label = field.dataset.label;
+      const photo = photos[key];
+      if (previewUrls[key]) URL.revokeObjectURL(previewUrls[key]);
+      previewUrls[key] = photo ? URL.createObjectURL(photo) : null;
       field.innerHTML = photo
-        ? `<div class="photo-preview"><img src="${previewUrl}" alt=""><button type="button" class="photo-remove" aria-label="Прибрати фото">×</button></div>`
-        : `<label class="photo-pick">+ Фото (за бажанням)<input type="file" accept="image/*" hidden></label>`;
+        ? `<div class="photo-label">${label}</div>
+           <div class="photo-preview"><img src="${previewUrls[key]}" alt=""><button type="button" class="photo-remove" aria-label="Прибрати фото">×</button></div>`
+        : `<label class="photo-pick">+ ${label}<input type="file" accept="image/*" hidden></label>`;
       if (photo) {
-        field.querySelector('.photo-remove').onclick = () => { photo = null; drawPhoto(); };
+        field.querySelector('.photo-remove').onclick = () => { photos[key] = null; drawPhoto(field); };
       } else {
         field.querySelector('input').onchange = async e => {
           const file = e.target.files[0];
           if (!file) return;
-          try { photo = await resizeImage(file); } catch { photo = file; }
-          drawPhoto();
+          try { photos[key] = await resizeImage(file); } catch { photos[key] = file; }
+          drawPhoto(field);
         };
       }
     }
-    drawPhoto();
+    s.el.querySelectorAll('.photo-field').forEach(drawPhoto);
 
     if (!w) setTimeout(() => form.word.focus(), 50);
     s.el.querySelector('[data-cancel]').onclick = s.close;
@@ -207,8 +316,8 @@ function wordSheet(w, folderId) {
       if (!word) { form.word.focus(); return; }
       if (!translation) { form.tr.focus(); return; }
       await DB.put('words', w
-        ? { ...w, word, translation, photo }
-        : { id: uid(), folderId, word, translation, photo, known: false, createdAt: Date.now() });
+        ? { ...w, word, translation, ...photos }
+        : { id: uid(), folderId, word, translation, ...photos, known: false, createdAt: Date.now() });
       changed = true;
       s.close();
     };
@@ -277,6 +386,7 @@ async function renderCards(folderId, onlyIds) {
       <div class="card enter">
         <div class="card-inner">
           <div class="face front">
+            ${w.photoFront ? `<img class="card-photo" src="${photoUrl(w.photoFront)}" alt="" draggable="false">` : ''}
             <span class="card-word${big(w.word)}">${esc(w.word)}</span>
             <span class="hint">Натисни, щоб перевернути</span>
           </div>
@@ -408,6 +518,7 @@ function doneScreen(stage, res, deck, folderId, restart) {
 async function renderQuiz(folderId, onlyIds) {
   const d = await loadStudy(folderId, onlyIds);
   if (!d) return;
+  freePhotoUrls();
   // Варіанти відповідей беремо з усіх слів папки
   const pool = [...new Set(d.all.map(w => w.translation))];
 
@@ -436,7 +547,10 @@ async function renderQuiz(folderId, onlyIds) {
     let answered = false;
 
     stage.innerHTML = `
-      <div class="q-card enter"><span class="card-word${w.word.length > 40 ? ' long' : ''}">${esc(w.word)}</span></div>
+      <div class="q-card enter">
+        ${w.photoFront ? `<img class="card-photo" src="${photoUrl(w.photoFront)}" alt="">` : ''}
+        <span class="card-word${w.word.length > 40 ? ' long' : ''}">${esc(w.word)}</span>
+      </div>
       <div class="options">
         ${opts.map((t, k) => `<button class="option" data-k="${k}">${esc(t)}</button>`).join('')}
       </div>`;
