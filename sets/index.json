@@ -1,3 +1,12 @@
 [
-  { "title": "Deutsch B1-B2", "sub": "152 слова · 7 тем", "file": "deutsch-b1-b2.json" }
+  {
+    "title": "Deutsch B1-B2",
+    "sub": "152 слова · 7 тем",
+    "file": "deutsch-b1-b2.json"
+  },
+  {
+    "title": "Deutsch Alltag",
+    "sub": "190 слів · 9 тем",
+    "file": "deutsch-alltag.json"
+  }
 ]

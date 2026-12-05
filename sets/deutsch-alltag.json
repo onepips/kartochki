@@ -1,0 +1,1191 @@
+{
+ "app": "kartochki",
+ "version": 1,
+ "folders": [
+  {
+   "name": "08 Starke Verben",
+   "words": [
+    {
+     "word": "anfangen – fing an – hat angefangen (er fängt an)",
+     "translation": "починати",
+     "example": "Meine Schicht fängt um sechs an.",
+     "known": false
+    },
+    {
+     "word": "beginnen – begann – hat begonnen",
+     "translation": "починати(ся)",
+     "example": "Der Kurs hat gestern begonnen.",
+     "known": false
+    },
+    {
+     "word": "bleiben – blieb – ist geblieben",
+     "translation": "залишатися",
+     "example": "Ich bin gestern bis Mitternacht in der Küche geblieben.",
+     "known": false
+    },
+    {
+     "word": "bringen – brachte – hat gebracht",
+     "translation": "приносити",
+     "example": "Kannst du mir bitte das Messer bringen?",
+     "known": false
+    },
+    {
+     "word": "empfehlen – empfahl – hat empfohlen (er empfiehlt)",
+     "translation": "рекомендувати",
+     "example": "Der Kellner empfiehlt heute den Fisch.",
+     "known": false
+    },
+    {
+     "word": "essen – aß – hat gegessen (er isst)",
+     "translation": "їсти",
+     "example": "Nach der Schicht essen wir zusammen.",
+     "known": false
+    },
+    {
+     "word": "fahren – fuhr – ist gefahren (er fährt)",
+     "translation": "їхати",
+     "example": "Ich fahre mit dem Fahrrad zur Arbeit.",
+     "known": false
+    },
+    {
+     "word": "fallen – fiel – ist gefallen (er fällt)",
+     "translation": "падати",
+     "example": "Mir ist ein Teller auf den Boden gefallen.",
+     "known": false
+    },
+    {
+     "word": "finden – fand – hat gefunden",
+     "translation": "знаходити / вважати",
+     "example": "Ich finde die Arbeit anstrengend.",
+     "known": false
+    },
+    {
+     "word": "geben – gab – hat gegeben (er gibt)",
+     "translation": "давати",
+     "example": "Der Chef hat mir einen freien Tag gegeben.",
+     "known": false
+    },
+    {
+     "word": "gehen – ging – ist gegangen",
+     "translation": "йти",
+     "example": "Nach der Arbeit bin ich sofort nach Hause gegangen.",
+     "known": false
+    },
+    {
+     "word": "gewinnen – gewann – hat gewonnen",
+     "translation": "вигравати",
+     "example": "Unser Team hat das Spiel gewonnen.",
+     "known": false
+    },
+    {
+     "word": "halten – hielt – hat gehalten (er hält)",
+     "translation": "тримати / зупинятися",
+     "example": "Der Bus hält direkt vor dem Restaurant.",
+     "known": false
+    },
+    {
+     "word": "heißen – hieß – hat geheißen",
+     "translation": "називатися",
+     "example": "Wie heißt das auf Deutsch?",
+     "known": false
+    },
+    {
+     "word": "kennen – kannte – hat gekannt",
+     "translation": "знати (когось, щось)",
+     "example": "Ich kenne den neuen Koch noch nicht.",
+     "known": false
+    },
+    {
+     "word": "kommen – kam – ist gekommen",
+     "translation": "приходити",
+     "example": "Die Gäste sind heute früh gekommen.",
+     "known": false
+    },
+    {
+     "word": "lassen – ließ – hat gelassen (er lässt)",
+     "translation": "залишати / дозволяти",
+     "example": "Lass das Wasser nicht laufen!",
+     "known": false
+    },
+    {
+     "word": "laufen – lief – ist gelaufen (er läuft)",
+     "translation": "бігти / йти / працювати",
+     "example": "Die Spülmaschine läuft schon.",
+     "known": false
+    },
+    {
+     "word": "leihen – lieh – hat geliehen",
+     "translation": "позичати",
+     "example": "Kannst du mir zehn Euro leihen?",
+     "known": false
+    },
+    {
+     "word": "lesen – las – hat gelesen (er liest)",
+     "translation": "читати",
+     "example": "Ich lese jeden Abend Nachrichten auf Deutsch.",
+     "known": false
+    },
+    {
+     "word": "liegen – lag – hat gelegen",
+     "translation": "лежати",
+     "example": "Das Messer liegt auf dem Tisch.",
+     "known": false
+    },
+    {
+     "word": "nehmen – nahm – hat genommen (er nimmt)",
+     "translation": "брати",
+     "example": "Ich nehme den Bus um sieben.",
+     "known": false
+    },
+    {
+     "word": "rufen – rief – hat gerufen",
+     "translation": "кликати",
+     "example": "Der Koch hat mich in die Küche gerufen.",
+     "known": false
+    },
+    {
+     "word": "schlafen – schlief – hat geschlafen (er schläft)",
+     "translation": "спати",
+     "example": "Nach der Spätschicht schlafe ich lange.",
+     "known": false
+    },
+    {
+     "word": "schließen – schloss – hat geschlossen",
+     "translation": "зачиняти",
+     "example": "Das Restaurant schließt um 23 Uhr.",
+     "known": false
+    },
+    {
+     "word": "schreiben – schrieb – hat geschrieben",
+     "translation": "писати",
+     "example": "Ich habe dem Chef eine Nachricht geschrieben.",
+     "known": false
+    },
+    {
+     "word": "sehen – sah – hat gesehen (er sieht)",
+     "translation": "бачити",
+     "example": "Hast du meinen Schlüssel gesehen?",
+     "known": false
+    },
+    {
+     "word": "sein – war – ist gewesen",
+     "translation": "бути",
+     "example": "Ich bin noch nie in Hamburg gewesen.",
+     "known": false
+    },
+    {
+     "word": "sitzen – saß – hat gesessen",
+     "translation": "сидіти",
+     "example": "Wir haben in der Pause draußen gesessen.",
+     "known": false
+    },
+    {
+     "word": "stehen – stand – hat gestanden",
+     "translation": "стояти",
+     "example": "Ich habe den ganzen Tag gestanden.",
+     "known": false
+    },
+    {
+     "word": "steigen – stieg – ist gestiegen",
+     "translation": "підніматися / зростати",
+     "example": "Die Preise sind stark gestiegen.",
+     "known": false
+    },
+    {
+     "word": "tragen – trug – hat getragen (er trägt)",
+     "translation": "носити",
+     "example": "In der Küche tragen wir Schürzen.",
+     "known": false
+    },
+    {
+     "word": "treffen – traf – hat getroffen (er trifft)",
+     "translation": "зустрічати",
+     "example": "Ich habe meinen Freund im Supermarkt getroffen.",
+     "known": false
+    },
+    {
+     "word": "trinken – trank – hat getrunken",
+     "translation": "пити",
+     "example": "Bei der Hitze trinke ich viel Wasser.",
+     "known": false
+    },
+    {
+     "word": "tun – tat – hat getan",
+     "translation": "робити",
+     "example": "Was kann ich für Sie tun?",
+     "known": false
+    },
+    {
+     "word": "vergessen – vergaß – hat vergessen (er vergisst)",
+     "translation": "забувати",
+     "example": "Ich habe meine Jacke vergessen.",
+     "known": false
+    },
+    {
+     "word": "verlieren – verlor – hat verloren",
+     "translation": "губити / програвати",
+     "example": "Ich habe meinen Ausweis verloren.",
+     "known": false
+    },
+    {
+     "word": "verstehen – verstand – hat verstanden",
+     "translation": "розуміти",
+     "example": "Ich habe die Frage nicht verstanden.",
+     "known": false
+    },
+    {
+     "word": "waschen – wusch – hat gewaschen (er wäscht)",
+     "translation": "мити, прати",
+     "example": "Ich wasche das Gemüse.",
+     "known": false
+    },
+    {
+     "word": "werden – wurde – ist geworden (er wird)",
+     "translation": "ставати",
+     "example": "Ich will Fachinformatiker werden.",
+     "known": false
+    },
+    {
+     "word": "werfen – warf – hat geworfen (er wirft)",
+     "translation": "кидати",
+     "example": "Wir werfen alte Lebensmittel weg.",
+     "known": false
+    },
+    {
+     "word": "wissen – wusste – hat gewusst (ich weiß / er weiß)",
+     "translation": "знати (факт)",
+     "example": "Weißt du, wann die Lieferung kommt?",
+     "known": false
+    },
+    {
+     "word": "ziehen – zog – hat gezogen",
+     "translation": "тягнути",
+     "example": "Zieh die Tür bitte fest zu.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "09 Wohnen",
+   "words": [
+    {
+     "word": "die Wohnung, -en",
+     "translation": "квартира",
+     "example": "Ich suche eine günstige Wohnung in der Nähe der Arbeit.",
+     "known": false
+    },
+    {
+     "word": "die Miete, -n",
+     "translation": "орендна плата",
+     "example": "Die Miete zahle ich am Anfang des Monats.",
+     "known": false
+    },
+    {
+     "word": "die Nebenkosten (nur Pl.)",
+     "translation": "комунальні платежі",
+     "example": "Die Nebenkosten sind dieses Jahr gestiegen.",
+     "known": false
+    },
+    {
+     "word": "die Kaution, -en",
+     "translation": "застава (за квартиру)",
+     "example": "Wenn ich ausziehe, bekomme ich die Kaution zurück.",
+     "known": false
+    },
+    {
+     "word": "der Vermieter, -",
+     "translation": "орендодавець",
+     "example": "Der Vermieter repariert morgen die Heizung.",
+     "known": false
+    },
+    {
+     "word": "der Mieter, -",
+     "translation": "орендар",
+     "example": "Als Mieter muss man die Hausordnung beachten.",
+     "known": false
+    },
+    {
+     "word": "der Nachbar, -n (n-Dekl.)",
+     "translation": "сусід",
+     "example": "Ich habe dem Nachbarn sein Paket gegeben.",
+     "known": false
+    },
+    {
+     "word": "der Mitbewohner, -",
+     "translation": "сусід по квартирі",
+     "example": "Mein Mitbewohner kocht heute.",
+     "known": false
+    },
+    {
+     "word": "die Heizung, -en",
+     "translation": "опалення",
+     "example": "Die Heizung funktioniert nicht.",
+     "known": false
+    },
+    {
+     "word": "der Strom (nur Sg.)",
+     "translation": "електрика",
+     "example": "Strom ist in Deutschland teuer.",
+     "known": false
+    },
+    {
+     "word": "der Müll (nur Sg.)",
+     "translation": "сміття",
+     "example": "Am Dienstag bringen wir den Müll raus.",
+     "known": false
+    },
+    {
+     "word": "die Waschmaschine, -n",
+     "translation": "пральна машина",
+     "example": "Die Waschmaschine steht im Keller.",
+     "known": false
+    },
+    {
+     "word": "der Schlüssel, -",
+     "translation": "ключ",
+     "example": "Ich habe meinen Schlüssel verloren.",
+     "known": false
+    },
+    {
+     "word": "der Keller, -",
+     "translation": "підвал",
+     "example": "Mein Fahrrad steht im Keller.",
+     "known": false
+    },
+    {
+     "word": "der Haushalt, -e",
+     "translation": "домашнє господарство",
+     "example": "Im Haushalt koche ich und mein Mitbewohner putzt.",
+     "known": false
+    },
+    {
+     "word": "einziehen – zog ein – ist eingezogen",
+     "translation": "в'їжджати (у квартиру)",
+     "example": "Im März bin ich in die neue Wohnung eingezogen.",
+     "known": false
+    },
+    {
+     "word": "ausziehen – zog aus – ist ausgezogen",
+     "translation": "виїжджати (з квартири)",
+     "example": "Wir ziehen Ende des Jahres aus.",
+     "known": false
+    },
+    {
+     "word": "umziehen – zog um – ist umgezogen",
+     "translation": "переїжджати",
+     "example": "Nächsten Monat ziehe ich in eine andere Stadt um.",
+     "known": false
+    },
+    {
+     "word": "aufräumen – räumte auf – hat aufgeräumt",
+     "translation": "прибирати, наводити лад",
+     "example": "Am Sonntag räume ich mein Zimmer auf.",
+     "known": false
+    },
+    {
+     "word": "reparieren – reparierte – hat repariert",
+     "translation": "ремонтувати",
+     "example": "Der Hausmeister hat die Tür repariert.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "10 Behoerden",
+   "words": [
+    {
+     "word": "die Behörde, -n",
+     "translation": "державна установа",
+     "example": "Bei der Behörde muss man oft lange warten.",
+     "known": false
+    },
+    {
+     "word": "das Amt, Ämter",
+     "translation": "відомство, установа",
+     "example": "Morgen muss ich zum Amt.",
+     "known": false
+    },
+    {
+     "word": "die Ausländerbehörde, -n",
+     "translation": "відомство у справах іноземців",
+     "example": "Die Ausländerbehörde hat mir einen Brief geschickt.",
+     "known": false
+    },
+    {
+     "word": "der Termin, -e",
+     "translation": "запис (до лікаря, в установу)",
+     "example": "Ich habe einen Termin beim Bürgeramt.",
+     "known": false
+    },
+    {
+     "word": "der Antrag, Anträge",
+     "translation": "офіційна заява",
+     "example": "Ich habe einen Antrag gestellt.",
+     "known": false
+    },
+    {
+     "word": "beantragen – beantragte – hat beantragt",
+     "translation": "подавати заяву на (щось)",
+     "example": "Ich muss einen neuen Pass beantragen.",
+     "known": false
+    },
+    {
+     "word": "das Formular, -e",
+     "translation": "бланк, форма",
+     "example": "Das Formular ist sehr kompliziert.",
+     "known": false
+    },
+    {
+     "word": "ausfüllen – füllte aus – hat ausgefüllt",
+     "translation": "заповнювати",
+     "example": "Füllen Sie bitte das Formular aus.",
+     "known": false
+    },
+    {
+     "word": "die Anmeldung, -en",
+     "translation": "реєстрація (за місцем проживання) / запис",
+     "example": "Nach dem Umzug braucht man eine neue Anmeldung.",
+     "known": false
+    },
+    {
+     "word": "der Aufenthaltstitel, -",
+     "translation": "дозвіл на проживання",
+     "example": "Mein Aufenthaltstitel ist noch zwei Jahre gültig.",
+     "known": false
+    },
+    {
+     "word": "der Ausweis, -e",
+     "translation": "посвідчення особи",
+     "example": "Bitte zeigen Sie Ihren Ausweis.",
+     "known": false
+    },
+    {
+     "word": "der Reisepass, Reisepässe",
+     "translation": "закордонний паспорт",
+     "example": "Mein Reisepass ist abgelaufen.",
+     "known": false
+    },
+    {
+     "word": "die Unterlagen (nur Pl.)",
+     "translation": "документи",
+     "example": "Bringen Sie bitte alle Unterlagen mit.",
+     "known": false
+    },
+    {
+     "word": "die Bescheinigung, -en",
+     "translation": "довідка",
+     "example": "Ich brauche eine Bescheinigung vom Arbeitgeber.",
+     "known": false
+    },
+    {
+     "word": "die Unterschrift, -en",
+     "translation": "підпис",
+     "example": "Hier fehlt noch Ihre Unterschrift.",
+     "known": false
+    },
+    {
+     "word": "unterschreiben – unterschrieb – hat unterschrieben",
+     "translation": "підписувати",
+     "example": "Ich habe den Vertrag unterschrieben.",
+     "known": false
+    },
+    {
+     "word": "die Frist, -en",
+     "translation": "строк, кінцева дата",
+     "example": "Die Frist endet am Freitag.",
+     "known": false
+    },
+    {
+     "word": "gültig",
+     "translation": "дійсний (документ)",
+     "example": "Der Ausweis ist bis 2030 gültig.",
+     "known": false
+    },
+    {
+     "word": "die Krankenkasse, -n",
+     "translation": "лікарняна каса (медстрахування)",
+     "example": "Ich bin bei der AOK krankenversichert. Das ist meine Krankenkasse.",
+     "known": false
+    },
+    {
+     "word": "die Versicherung, -en",
+     "translation": "страхування",
+     "example": "Eine Haftpflichtversicherung ist in Deutschland wichtig.",
+     "known": false
+    },
+    {
+     "word": "die Steuer, -n",
+     "translation": "податок",
+     "example": "Vom Lohn werden Steuern abgezogen.",
+     "known": false
+    },
+    {
+     "word": "die Steuererklärung, -en",
+     "translation": "податкова декларація",
+     "example": "Dieses Jahr mache ich zum ersten Mal eine Steuererklärung.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "11 Gesundheit",
+   "words": [
+    {
+     "word": "der Arzt, Ärzte / die Ärztin, -nen",
+     "translation": "лікар / лікарка",
+     "example": "Ich muss zum Arzt.",
+     "known": false
+    },
+    {
+     "word": "der Hausarzt, Hausärzte",
+     "translation": "сімейний лікар",
+     "example": "Mein Hausarzt hat mich krankgeschrieben.",
+     "known": false
+    },
+    {
+     "word": "die Praxis, Praxen",
+     "translation": "кабінет лікаря, практика",
+     "example": "Die Praxis ist am Mittwochnachmittag geschlossen.",
+     "known": false
+    },
+    {
+     "word": "das Rezept, -e",
+     "translation": "рецепт (від лікаря / кулінарний)",
+     "example": "Für das Medikament brauchen Sie ein Rezept.",
+     "known": false
+    },
+    {
+     "word": "die Apotheke, -n",
+     "translation": "аптека",
+     "example": "Die Apotheke ist gleich um die Ecke.",
+     "known": false
+    },
+    {
+     "word": "das Medikament, -e",
+     "translation": "ліки",
+     "example": "Nehmen Sie das Medikament dreimal täglich.",
+     "known": false
+    },
+    {
+     "word": "die Krankheit, -en",
+     "translation": "хвороба",
+     "example": "Die Grippe ist eine ansteckende Krankheit.",
+     "known": false
+    },
+    {
+     "word": "der Schmerz, -en",
+     "translation": "біль",
+     "example": "Ich habe Schmerzen im Rücken.",
+     "known": false
+    },
+    {
+     "word": "wehtun – tat weh – hat wehgetan (+ Dat.)",
+     "translation": "боліти",
+     "example": "Mir tut der Kopf weh.",
+     "known": false
+    },
+    {
+     "word": "das Fieber (nur Sg.)",
+     "translation": "температура (підвищена)",
+     "example": "Ich habe seit gestern Fieber.",
+     "known": false
+    },
+    {
+     "word": "die Erkältung, -en",
+     "translation": "застуда",
+     "example": "Ich habe eine starke Erkältung.",
+     "known": false
+    },
+    {
+     "word": "sich erkälten – erkältete sich – hat sich erkältet",
+     "translation": "застудитися",
+     "example": "Ich habe mich im Regen erkältet.",
+     "known": false
+    },
+    {
+     "word": "die Verletzung, -en",
+     "translation": "травма",
+     "example": "Schnittverletzungen sind in der Küche häufig.",
+     "known": false
+    },
+    {
+     "word": "sich verletzen – verletzte sich – hat sich verletzt",
+     "translation": "травмуватися",
+     "example": "Ich habe mich am Finger verletzt.",
+     "known": false
+    },
+    {
+     "word": "krankschreiben – schrieb krank – hat krankgeschrieben",
+     "translation": "виписати лікарняний",
+     "example": "Der Arzt hat mich drei Tage krankgeschrieben.",
+     "known": false
+    },
+    {
+     "word": "untersuchen – untersuchte – hat untersucht",
+     "translation": "оглядати, обстежувати",
+     "example": "Die Ärztin hat mich gründlich untersucht.",
+     "known": false
+    },
+    {
+     "word": "sich ausruhen – ruhte sich aus – hat sich ausgeruht",
+     "translation": "відпочивати",
+     "example": "Am Wochenende muss ich mich ausruhen.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "12 Geld Einkaufen",
+   "words": [
+    {
+     "word": "das Konto, Konten",
+     "translation": "банківський рахунок",
+     "example": "Der Lohn kommt direkt auf mein Konto.",
+     "known": false
+    },
+    {
+     "word": "die Überweisung, -en",
+     "translation": "банківський переказ",
+     "example": "Ich bezahle die Miete per Überweisung.",
+     "known": false
+    },
+    {
+     "word": "überweisen – überwies – hat überwiesen",
+     "translation": "переказувати (гроші)",
+     "example": "Ich habe das Geld gestern überwiesen.",
+     "known": false
+    },
+    {
+     "word": "die Rechnung, -en",
+     "translation": "рахунок (до оплати)",
+     "example": "Die Rechnung muss bis Freitag bezahlt werden.",
+     "known": false
+    },
+    {
+     "word": "die Quittung, -en",
+     "translation": "квитанція, чек",
+     "example": "Brauchen Sie eine Quittung?",
+     "known": false
+    },
+    {
+     "word": "bar bezahlen",
+     "translation": "платити готівкою",
+     "example": "Kann ich bar bezahlen?",
+     "known": false
+    },
+    {
+     "word": "die Kasse, -n",
+     "translation": "каса",
+     "example": "An der Kasse war eine lange Schlange.",
+     "known": false
+    },
+    {
+     "word": "das Angebot, -e",
+     "translation": "пропозиція / акція",
+     "example": "Butter ist diese Woche im Angebot.",
+     "known": false
+    },
+    {
+     "word": "der Preis, -e",
+     "translation": "ціна",
+     "example": "Die Preise im Supermarkt sind gestiegen.",
+     "known": false
+    },
+    {
+     "word": "günstig",
+     "translation": "недорогий, вигідний",
+     "example": "Im Discounter ist Gemüse günstiger.",
+     "known": false
+    },
+    {
+     "word": "sparen – sparte – hat gespart",
+     "translation": "заощаджувати",
+     "example": "Ich spare für einen neuen Laptop.",
+     "known": false
+    },
+    {
+     "word": "ausgeben – gab aus – hat ausgegeben",
+     "translation": "витрачати (гроші)",
+     "example": "Ich gebe zu viel Geld für Essen aus.",
+     "known": false
+    },
+    {
+     "word": "umtauschen – tauschte um – hat umgetauscht",
+     "translation": "обміняти (товар)",
+     "example": "Kann ich die Schuhe umtauschen?",
+     "known": false
+    },
+    {
+     "word": "der Vertrag, Verträge",
+     "translation": "договір",
+     "example": "Mein Handyvertrag läuft noch ein Jahr.",
+     "known": false
+    },
+    {
+     "word": "die Gebühr, -en",
+     "translation": "збір, плата (за послугу)",
+     "example": "Für die Karte zahlt man keine Gebühr.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "13 Verkehr",
+   "words": [
+    {
+     "word": "die Haltestelle, -n",
+     "translation": "зупинка",
+     "example": "Die Haltestelle ist direkt vor dem Haus.",
+     "known": false
+    },
+    {
+     "word": "der Bahnhof, Bahnhöfe",
+     "translation": "вокзал",
+     "example": "Wir treffen uns am Bahnhof.",
+     "known": false
+    },
+    {
+     "word": "das Gleis, -e",
+     "translation": "колія (номер платформи)",
+     "example": "Der Zug fährt von Gleis 3 ab.",
+     "known": false
+    },
+    {
+     "word": "die Fahrkarte, -n",
+     "translation": "квиток",
+     "example": "Hast du schon eine Fahrkarte gekauft?",
+     "known": false
+    },
+    {
+     "word": "die Verspätung, -en",
+     "translation": "запізнення",
+     "example": "Der Zug hat 20 Minuten Verspätung.",
+     "known": false
+    },
+    {
+     "word": "die Abfahrt, -en",
+     "translation": "відправлення",
+     "example": "Die Abfahrt ist um 7:15 Uhr.",
+     "known": false
+    },
+    {
+     "word": "die Ankunft, Ankünfte",
+     "translation": "прибуття",
+     "example": "Nach meiner Ankunft rufe ich dich an.",
+     "known": false
+    },
+    {
+     "word": "einsteigen – stieg ein – ist eingestiegen",
+     "translation": "сідати (в транспорт)",
+     "example": "Bitte schnell einsteigen!",
+     "known": false
+    },
+    {
+     "word": "aussteigen – stieg aus – ist ausgestiegen",
+     "translation": "виходити (з транспорту)",
+     "example": "Ich steige am Marktplatz aus.",
+     "known": false
+    },
+    {
+     "word": "umsteigen – stieg um – ist umgestiegen",
+     "translation": "пересідати",
+     "example": "In Köln muss ich umsteigen.",
+     "known": false
+    },
+    {
+     "word": "verpassen – verpasste – hat verpasst",
+     "translation": "пропустити, запізнитися на",
+     "example": "Ich habe den Bus verpasst.",
+     "known": false
+    },
+    {
+     "word": "der Stau, -s",
+     "translation": "затор",
+     "example": "Wegen eines Unfalls gab es einen langen Stau.",
+     "known": false
+    },
+    {
+     "word": "der Führerschein, -e",
+     "translation": "водійські права",
+     "example": "Ich mache gerade den Führerschein.",
+     "known": false
+    },
+    {
+     "word": "die Strecke, -n",
+     "translation": "відрізок шляху, маршрут",
+     "example": "Die Strecke ist wegen Bauarbeiten gesperrt.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "14 Zeit",
+   "words": [
+    {
+     "word": "bereits",
+     "translation": "вже",
+     "example": "Ich habe die Aufgabe bereits erledigt.",
+     "known": false
+    },
+    {
+     "word": "inzwischen",
+     "translation": "тим часом / вже (на цей момент)",
+     "example": "Inzwischen spreche ich besser Deutsch.",
+     "known": false
+    },
+    {
+     "word": "damals",
+     "translation": "тоді (колись давно)",
+     "example": "Damals habe ich noch kein Deutsch gesprochen.",
+     "known": false
+    },
+    {
+     "word": "neulich",
+     "translation": "нещодавно",
+     "example": "Neulich habe ich einen alten Freund getroffen.",
+     "known": false
+    },
+    {
+     "word": "bisher",
+     "translation": "досі, дотепер",
+     "example": "Bisher hat alles gut geklappt.",
+     "known": false
+    },
+    {
+     "word": "sofort",
+     "translation": "негайно, одразу",
+     "example": "Komm bitte sofort in die Küche!",
+     "known": false
+    },
+    {
+     "word": "rechtzeitig",
+     "translation": "вчасно (заздалегідь)",
+     "example": "Ich muss mich rechtzeitig bewerben.",
+     "known": false
+    },
+    {
+     "word": "pünktlich",
+     "translation": "вчасно, точно",
+     "example": "Der Bus war heute pünktlich.",
+     "known": false
+    },
+    {
+     "word": "regelmäßig",
+     "translation": "регулярно",
+     "example": "Ich lerne regelmäßig Deutsch.",
+     "known": false
+    },
+    {
+     "word": "selten",
+     "translation": "рідко",
+     "example": "Ich habe selten einen freien Samstag.",
+     "known": false
+    },
+    {
+     "word": "meistens",
+     "translation": "здебільшого",
+     "example": "Meistens fahre ich mit dem Fahrrad.",
+     "known": false
+    },
+    {
+     "word": "ab und zu",
+     "translation": "час від часу",
+     "example": "Ab und zu koche ich ukrainisch.",
+     "known": false
+    },
+    {
+     "word": "zuerst",
+     "translation": "спочатку",
+     "example": "Zuerst wasche ich die Hände.",
+     "known": false
+    },
+    {
+     "word": "danach (Verb direkt danach)",
+     "translation": "після цього, потім",
+     "example": "Ich putze die Küche. Danach gehe ich nach Hause.",
+     "known": false
+    },
+    {
+     "word": "vorher",
+     "translation": "перед тим, заздалегідь",
+     "example": "Ruf mich vorher an!",
+     "known": false
+    },
+    {
+     "word": "schließlich",
+     "translation": "зрештою, врешті",
+     "example": "Schließlich habe ich den Job bekommen.",
+     "known": false
+    },
+    {
+     "word": "gleichzeitig",
+     "translation": "одночасно",
+     "example": "Ich kann nicht gleichzeitig kochen und telefonieren.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "15 Adjektive",
+   "words": [
+    {
+     "word": "anstrengend",
+     "translation": "виснажливий, важкий",
+     "example": "Die Arbeit am Wochenende ist sehr anstrengend.",
+     "known": false
+    },
+    {
+     "word": "erschöpft",
+     "translation": "виснажений",
+     "example": "Nach der Doppelschicht war ich total erschöpft.",
+     "known": false
+    },
+    {
+     "word": "zufrieden mit + Dat.",
+     "translation": "задоволений (чимось)",
+     "example": "Der Chef ist mit meiner Arbeit zufrieden.",
+     "known": false
+    },
+    {
+     "word": "enttäuscht von + Dat.",
+     "translation": "розчарований",
+     "example": "Ich war von dem Ergebnis enttäuscht.",
+     "known": false
+    },
+    {
+     "word": "überrascht",
+     "translation": "здивований",
+     "example": "Ich war überrascht, wie schnell ich gelernt habe.",
+     "known": false
+    },
+    {
+     "word": "stolz auf + Akk.",
+     "translation": "гордий (кимось / чимось)",
+     "example": "Ich bin stolz auf mein Zertifikat.",
+     "known": false
+    },
+    {
+     "word": "neugierig auf + Akk.",
+     "translation": "цікаво (про щось майбутнє)",
+     "example": "Ich bin neugierig auf die Ausbildung.",
+     "known": false
+    },
+    {
+     "word": "verantwortlich für + Akk.",
+     "translation": "відповідальний за",
+     "example": "Ich bin für die Salate verantwortlich.",
+     "known": false
+    },
+    {
+     "word": "abhängig von + Dat.",
+     "translation": "залежний від",
+     "example": "Der Plan ist vom Wetter abhängig.",
+     "known": false
+    },
+    {
+     "word": "bereit zu + Dat.",
+     "translation": "готовий до",
+     "example": "Ich bin bereit zu lernen.",
+     "known": false
+    },
+    {
+     "word": "geduldig",
+     "translation": "терплячий",
+     "example": "Mein Chef ist sehr geduldig mit mir.",
+     "known": false
+    },
+    {
+     "word": "höflich",
+     "translation": "ввічливий",
+     "example": "Sei bitte höflich zu den Gästen.",
+     "known": false
+    },
+    {
+     "word": "ehrlich",
+     "translation": "чесний",
+     "example": "Ehrlich gesagt bin ich heute sehr müde.",
+     "known": false
+    },
+    {
+     "word": "ordentlich",
+     "translation": "охайний, акуратний",
+     "example": "Mein Arbeitsplatz ist immer ordentlich.",
+     "known": false
+    },
+    {
+     "word": "sauber",
+     "translation": "чистий",
+     "example": "Die Küche muss am Abend sauber sein.",
+     "known": false
+    },
+    {
+     "word": "schmutzig",
+     "translation": "брудний",
+     "example": "Die Schürze ist schmutzig.",
+     "known": false
+    },
+    {
+     "word": "bequem",
+     "translation": "зручний",
+     "example": "Ich trage bequeme Schuhe bei der Arbeit.",
+     "known": false
+    },
+    {
+     "word": "gemütlich",
+     "translation": "затишний",
+     "example": "Unsere Wohnung ist klein, aber gemütlich.",
+     "known": false
+    },
+    {
+     "word": "schwierig",
+     "translation": "складний",
+     "example": "Die Grammatik ist schwierig, aber nicht unmöglich.",
+     "known": false
+    },
+    {
+     "word": "möglich / unmöglich",
+     "translation": "можливий / неможливий",
+     "example": "Ist es möglich, den Termin zu verschieben?",
+     "known": false
+    },
+    {
+     "word": "sicher",
+     "translation": "впевнений / безпечний",
+     "example": "Bist du sicher, dass der Bus fährt?",
+     "known": false
+    },
+    {
+     "word": "eilig (es eilig haben)",
+     "translation": "терміновий (поспішати)",
+     "example": "Ich habe es eilig.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "16 Kleine Woerter",
+   "words": [
+    {
+     "word": "eigentlich",
+     "translation": "взагалі-то, власне",
+     "example": "Eigentlich habe ich heute frei.",
+     "known": false
+    },
+    {
+     "word": "ziemlich",
+     "translation": "досить",
+     "example": "Das Essen war ziemlich teuer.",
+     "known": false
+    },
+    {
+     "word": "sogar",
+     "translation": "навіть",
+     "example": "Am Samstag arbeite ich sogar zwölf Stunden.",
+     "known": false
+    },
+    {
+     "word": "kaum",
+     "translation": "ледве, майже не",
+     "example": "Ich habe kaum geschlafen.",
+     "known": false
+    },
+    {
+     "word": "fast",
+     "translation": "майже",
+     "example": "Ich bin fast fertig.",
+     "known": false
+    },
+    {
+     "word": "ungefähr",
+     "translation": "приблизно",
+     "example": "Die Fahrt dauert ungefähr eine Stunde.",
+     "known": false
+    },
+    {
+     "word": "überhaupt nicht",
+     "translation": "зовсім не",
+     "example": "Das stimmt überhaupt nicht.",
+     "known": false
+    },
+    {
+     "word": "zum Glück",
+     "translation": "на щастя",
+     "example": "Zum Glück war der Fehler nicht schlimm.",
+     "known": false
+    },
+    {
+     "word": "jedenfalls",
+     "translation": "принаймні, в будь-якому разі",
+     "example": "Ich komme jedenfalls morgen pünktlich.",
+     "known": false
+    },
+    {
+     "word": "übrigens",
+     "translation": "до речі",
+     "example": "Übrigens, morgen kommt die Lieferung später.",
+     "known": false
+    },
+    {
+     "word": "sonst",
+     "translation": "інакше / зазвичай",
+     "example": "Beeil dich, sonst verpasst du den Bus.",
+     "known": false
+    },
+    {
+     "word": "also",
+     "translation": "отже, тобто (НЕ «також»!)",
+     "example": "Der Bus kommt nicht, also gehe ich zu Fuß.",
+     "known": false
+    },
+    {
+     "word": "auch",
+     "translation": "також",
+     "example": "Ich arbeite auch am Sonntag.",
+     "known": false
+    },
+    {
+     "word": "Es kommt darauf an.",
+     "translation": "Залежить від обставин.",
+     "example": "Wie lange dauert das? – Es kommt darauf an.",
+     "known": false
+    },
+    {
+     "word": "Es geht um + Akk.",
+     "translation": "Ідеться про",
+     "example": "Im Gespräch geht es um meine Ausbildung.",
+     "known": false
+    },
+    {
+     "word": "Lust haben auf + Akk. / zu + Inf.",
+     "translation": "мати бажання",
+     "example": "Ich habe keine Lust, heute zu kochen.",
+     "known": false
+    },
+    {
+     "word": "Bescheid sagen / Bescheid geben",
+     "translation": "повідомити, дати знати",
+     "example": "Sag mir bitte Bescheid, wenn du fertig bist.",
+     "known": false
+    },
+    {
+     "word": "Das ist mir egal.",
+     "translation": "Мені байдуже.",
+     "example": "Ob Tee oder Kaffee, das ist mir egal.",
+     "known": false
+    },
+    {
+     "word": "Keine Ahnung.",
+     "translation": "Гадки не маю.",
+     "example": "Wo ist der Chef? – Keine Ahnung.",
+     "known": false
+    },
+    {
+     "word": "Das klappt.",
+     "translation": "Це вийде / це спрацює.",
+     "example": "Morgen um zehn? – Ja, das klappt.",
+     "known": false
+    }
+   ]
+  }
+ ]
+}
