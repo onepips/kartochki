@@ -1,4 +1,5 @@
 const $app = document.getElementById('app');
+const APP_VERSION = 8;
 
 // ---------- Головне меню ----------
 async function renderHome() {
@@ -38,13 +39,26 @@ async function renderHome() {
     renderHome();
   };
 
-  $app.querySelector('#more').onclick = async () => {
-    const action = await actionSheet('Резервна копія', [
-      { label: 'Експорт у файл', value: 'export' },
-      { label: 'Імпорт з файлу', value: 'import' },
-    ]);
-    if (action === 'export') exportAll();
-    else if (action === 'import') pickImportFile();
+  $app.querySelector('#more').onclick = () => {
+    // Поле вибору файлу прямо в меню: айфон відкриває його надійно лише від прямого дотику
+    const s = openSheet(`
+      <h2 class="sheet-title">Резервна копія · версія ${APP_VERSION}</h2>
+      <div class="sheet-list">
+        <button class="sheet-item" data-export>Експорт у файл</button>
+        <label class="sheet-item sheet-label">Імпорт з файлу<input type="file" hidden></label>
+      </div>
+      <button class="btn btn-ghost btn-block" data-cancel>Скасувати</button>`);
+    s.el.querySelector('[data-cancel]').onclick = s.close;
+    s.el.querySelector('[data-export]').onclick = () => { s.close(); exportAll(); };
+    const input = s.el.querySelector('input[type=file]');
+    input.onchange = async () => {
+      const file = input.files[0];
+      s.close();
+      if (!file) return;
+      toast('Імпортую…');
+      try { await importFile(file); }
+      catch (e) { toast('Помилка імпорту: ' + (e && e.message || e)); }
+    };
   };
 
   $app.querySelectorAll('[data-open]').forEach(b => b.onclick = () => {

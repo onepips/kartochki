@@ -415,3 +415,4 @@ button:focus-visible { outline: 2px solid var(--accent-hi); outline-offset: 2px;
 .chips { display: flex; gap: 8px; margin: -4px 0 12px; flex-wrap: wrap; }
 .chips .chip { margin-left: 0; }
 .card-example { font-size: 15px; font-style: italic; color: var(--muted); line-height: 1.4; max-width: 100%; overflow-wrap: anywhere; }
+.sheet-label { display: grid; place-items: center; cursor: pointer; }

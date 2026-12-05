@@ -1,0 +1,953 @@
+{
+ "app": "kartochki",
+ "version": 1,
+ "folders": [
+  {
+   "name": "01 Kueche",
+   "words": [
+    {
+     "word": "die Küchenhilfe, -n",
+     "translation": "помічник/помічниця на кухні",
+     "example": "Ich arbeite als Küchenhilfe in einem Restaurant.",
+     "known": false
+    },
+    {
+     "word": "die Schicht, -en",
+     "translation": "зміна (робоча)",
+     "example": "Meine Schicht beginnt um sechs Uhr.",
+     "known": false
+    },
+    {
+     "word": "der Vorrat, Vorräte",
+     "translation": "запас",
+     "example": "Bevor die Vorräte zu Ende gehen, bestellen wir neue Ware.",
+     "known": false
+    },
+    {
+     "word": "die Zutat, -en",
+     "translation": "інгредієнт",
+     "example": "Für die Soße fehlt noch eine Zutat.",
+     "known": false
+    },
+    {
+     "word": "die Lieferung, -en",
+     "translation": "доставка, поставка",
+     "example": "Die Lieferung kommt morgen früh.",
+     "known": false
+    },
+    {
+     "word": "die Bestellung, -en",
+     "translation": "замовлення",
+     "example": "Der Kellner bringt die Bestellung in die Küche.",
+     "known": false
+    },
+    {
+     "word": "die Haltbarkeit (nur Sg.)",
+     "translation": "термін придатності",
+     "example": "Wir prüfen die Haltbarkeit, bevor wir die Milch benutzen.",
+     "known": false
+    },
+    {
+     "word": "die Vorbereitung, -en",
+     "translation": "підготовка",
+     "example": "Die Vorbereitung dauert jeden Morgen zwei Stunden.",
+     "known": false
+    },
+    {
+     "word": "die Hygiene (nur Sg.)",
+     "translation": "гігієна",
+     "example": "In der Küche ist Hygiene sehr wichtig.",
+     "known": false
+    },
+    {
+     "word": "der Abfall, Abfälle",
+     "translation": "відходи, сміття",
+     "example": "Wir trennen den Abfall nach Sorten.",
+     "known": false
+    },
+    {
+     "word": "das Gericht, -e",
+     "translation": "страва",
+     "example": "Das Gericht des Tages ist Gulasch.",
+     "known": false
+    },
+    {
+     "word": "die Spülmaschine, -n",
+     "translation": "посудомийна машина",
+     "example": "Ich räume die Spülmaschine aus.",
+     "known": false
+    },
+    {
+     "word": "der Herd, -e",
+     "translation": "плита",
+     "example": "Der Topf steht auf dem Herd.",
+     "known": false
+    },
+    {
+     "word": "das Schneidebrett, -er",
+     "translation": "обробна дошка",
+     "example": "Für Fleisch nehmen wir das rote Schneidebrett.",
+     "known": false
+    },
+    {
+     "word": "der Zeitdruck (nur Sg.)",
+     "translation": "поспіх, брак часу",
+     "example": "Am Samstag arbeiten wir immer unter Zeitdruck.",
+     "known": false
+    },
+    {
+     "word": "zubereiten – bereitete zu – hat zubereitet",
+     "translation": "готувати (страву)",
+     "example": "Während der Koch das Fleisch zubereitet, schneide ich das Gemüse.",
+     "known": false
+    },
+    {
+     "word": "schneiden – schnitt – hat geschnitten",
+     "translation": "різати",
+     "example": "Ich habe heute zehn Kilo Zwiebeln geschnitten.",
+     "known": false
+    },
+    {
+     "word": "schälen – schälte – hat geschält",
+     "translation": "чистити (від шкірки)",
+     "example": "Jeden Morgen schäle ich Kartoffeln.",
+     "known": false
+    },
+    {
+     "word": "braten – briet – hat gebraten (er brät)",
+     "translation": "смажити",
+     "example": "Der Koch brät das Steak drei Minuten auf jeder Seite.",
+     "known": false
+    },
+    {
+     "word": "lagern – lagerte – hat gelagert",
+     "translation": "зберігати (на складі)",
+     "example": "Fleisch muss man kühl lagern.",
+     "known": false
+    },
+    {
+     "word": "auftauen – taute auf – hat aufgetaut",
+     "translation": "розморожувати",
+     "example": "Wir tauen den Fisch über Nacht im Kühlschrank auf.",
+     "known": false
+    },
+    {
+     "word": "spülen – spülte – hat gespült",
+     "translation": "мити (посуд)",
+     "example": "Nach dem Service spüle ich die großen Töpfe.",
+     "known": false
+    },
+    {
+     "word": "sich beschweren über + Akk. – beschwerte sich – hat sich beschwert",
+     "translation": "скаржитися на",
+     "example": "Der Gast hat sich über das kalte Essen beschwert.",
+     "known": false
+    },
+    {
+     "word": "aushalten – hielt aus – hat ausgehalten",
+     "translation": "витримувати",
+     "example": "Obwohl es sehr heiß ist, halte ich die Hitze aus.",
+     "known": false
+    },
+    {
+     "word": "verschwenden – verschwendete – hat verschwendet",
+     "translation": "марнувати",
+     "example": "Wir wollen keine Lebensmittel verschwenden.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "02 Arbeit",
+   "words": [
+    {
+     "word": "der Arbeitgeber, -",
+     "translation": "роботодавець",
+     "example": "Mein Arbeitgeber zahlt pünktlich.",
+     "known": false
+    },
+    {
+     "word": "der Arbeitnehmer, -",
+     "translation": "найманий працівник",
+     "example": "Arbeitnehmer haben ein Recht auf Urlaub.",
+     "known": false
+    },
+    {
+     "word": "das Gehalt, Gehälter",
+     "translation": "зарплата (місячна, фіксована)",
+     "example": "In der Ausbildung ist das Gehalt nicht sehr hoch.",
+     "known": false
+    },
+    {
+     "word": "der Lohn, Löhne",
+     "translation": "зарплата (часто погодинна)",
+     "example": "Mein Lohn kommt am Ende des Monats.",
+     "known": false
+    },
+    {
+     "word": "der Arbeitsvertrag, Arbeitsverträge",
+     "translation": "трудовий договір",
+     "example": "Bevor du anfängst, musst du den Arbeitsvertrag unterschreiben.",
+     "known": false
+    },
+    {
+     "word": "die Überstunde, -n",
+     "translation": "понаднормова година",
+     "example": "Letzte Woche habe ich zehn Überstunden gemacht.",
+     "known": false
+    },
+    {
+     "word": "die Krankmeldung, -en",
+     "translation": "лікарняний (документ)",
+     "example": "Ich habe die Krankmeldung an den Chef geschickt.",
+     "known": false
+    },
+    {
+     "word": "die Kündigung, -en",
+     "translation": "звільнення, розірвання договору",
+     "example": "Er hat die Kündigung schriftlich bekommen.",
+     "known": false
+    },
+    {
+     "word": "die Verantwortung (nur Sg.)",
+     "translation": "відповідальність",
+     "example": "Der Chef trägt die Verantwortung für die Küche.",
+     "known": false
+    },
+    {
+     "word": "die Aufgabe, -n",
+     "translation": "завдання, обов'язок",
+     "example": "Meine Aufgabe ist es, das Gemüse vorzubereiten.",
+     "known": false
+    },
+    {
+     "word": "der Kollege, -n (n-Dekl.)",
+     "translation": "колега",
+     "example": "Ich helfe dem neuen Kollegen.",
+     "known": false
+    },
+    {
+     "word": "kündigen – kündigte – hat gekündigt",
+     "translation": "звільнятися / звільняти",
+     "example": "Er hat gekündigt, weil er eine Ausbildung beginnt.",
+     "known": false
+    },
+    {
+     "word": "sich krankmelden – meldete sich krank – hat sich krankgemeldet",
+     "translation": "взяти лікарняний",
+     "example": "Ich habe mich heute krankgemeldet.",
+     "known": false
+    },
+    {
+     "word": "verdienen – verdiente – hat verdient",
+     "translation": "заробляти",
+     "example": "Ein Fachinformatiker verdient gut.",
+     "known": false
+    },
+    {
+     "word": "zuständig sein für + Akk.",
+     "translation": "відповідати за (бути відповідальним)",
+     "example": "Ich bin für die Vorbereitung zuständig.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "03 Ausbildung IT",
+   "words": [
+    {
+     "word": "die Ausbildung, -en",
+     "translation": "професійне навчання (Ausbildung)",
+     "example": "Im September beginne ich eine Ausbildung.",
+     "known": false
+    },
+    {
+     "word": "der Ausbildungsplatz, Ausbildungsplätze",
+     "translation": "місце для Ausbildung",
+     "example": "Ich suche einen Ausbildungsplatz in der IT.",
+     "known": false
+    },
+    {
+     "word": "der/die Auszubildende, -n (der Azubi, -s)",
+     "translation": "учень у системі Ausbildung",
+     "example": "Als Auszubildender geht man auch zur Berufsschule.",
+     "known": false
+    },
+    {
+     "word": "die Bewerbung, -en",
+     "translation": "заява на роботу/навчання",
+     "example": "Ich schreibe meine erste Bewerbung.",
+     "known": false
+    },
+    {
+     "word": "sich bewerben um + Akk. / bei + Dat. – bewarb sich – hat sich beworben",
+     "translation": "подавати заявку",
+     "example": "Ich habe mich bei einer IT-Firma um einen Ausbildungsplatz beworben.",
+     "known": false
+    },
+    {
+     "word": "der Lebenslauf, Lebensläufe",
+     "translation": "резюме, CV",
+     "example": "Mein Lebenslauf ist noch nicht fertig.",
+     "known": false
+    },
+    {
+     "word": "das Anschreiben, -",
+     "translation": "супровідний лист",
+     "example": "Im Anschreiben erkläre ich, warum ich die Ausbildung machen will.",
+     "known": false
+    },
+    {
+     "word": "das Vorstellungsgespräch, -e",
+     "translation": "співбесіда",
+     "example": "Nächste Woche habe ich ein Vorstellungsgespräch.",
+     "known": false
+    },
+    {
+     "word": "das Zeugnis, -se",
+     "translation": "атестат / характеристика з роботи",
+     "example": "Für die Bewerbung brauche ich mein Zeugnis.",
+     "known": false
+    },
+    {
+     "word": "die Voraussetzung, -en",
+     "translation": "передумова, необхідна умова",
+     "example": "Gute Deutschkenntnisse sind eine Voraussetzung.",
+     "known": false
+    },
+    {
+     "word": "die Anforderung, -en",
+     "translation": "вимога",
+     "example": "Ich erfülle alle Anforderungen.",
+     "known": false
+    },
+    {
+     "word": "die Kenntnis, -se",
+     "translation": "знання (часто в множині)",
+     "example": "Ich habe Grundkenntnisse in Python.",
+     "known": false
+    },
+    {
+     "word": "die Fähigkeit, -en",
+     "translation": "здібність, вміння",
+     "example": "Teamarbeit ist eine wichtige Fähigkeit.",
+     "known": false
+    },
+    {
+     "word": "der Fachinformatiker, -",
+     "translation": "спеціаліст з ІТ (професія Ausbildung)",
+     "example": "Ich will Fachinformatiker für Anwendungsentwicklung werden.",
+     "known": false
+    },
+    {
+     "word": "die Anwendungsentwicklung (nur Sg.)",
+     "translation": "розробка програмних застосунків",
+     "example": "Anwendungsentwicklung interessiert mich mehr als Netzwerke.",
+     "known": false
+    },
+    {
+     "word": "die Programmiersprache, -n",
+     "translation": "мова програмування",
+     "example": "Python ist meine erste Programmiersprache.",
+     "known": false
+    },
+    {
+     "word": "die Datenbank, -en",
+     "translation": "база даних",
+     "example": "Die Kundendaten sind in einer Datenbank gespeichert.",
+     "known": false
+    },
+    {
+     "word": "das Netzwerk, -e",
+     "translation": "мережа",
+     "example": "Der Administrator kümmert sich um das Netzwerk.",
+     "known": false
+    },
+    {
+     "word": "der Fehler, -",
+     "translation": "помилка",
+     "example": "Ich habe den Fehler im Code gefunden.",
+     "known": false
+    },
+    {
+     "word": "die Lösung, -en",
+     "translation": "рішення (задачі, проблеми)",
+     "example": "Für jedes Problem gibt es eine Lösung.",
+     "known": false
+    },
+    {
+     "word": "entwickeln – entwickelte – hat entwickelt",
+     "translation": "розробляти",
+     "example": "Ich möchte eigene Apps entwickeln.",
+     "known": false
+    },
+    {
+     "word": "programmieren – programmierte – hat programmiert",
+     "translation": "програмувати",
+     "example": "Abends programmiere ich eine Stunde.",
+     "known": false
+    },
+    {
+     "word": "speichern – speicherte – hat gespeichert",
+     "translation": "зберігати (дані, файл)",
+     "example": "Vergiss nicht, die Datei zu speichern.",
+     "known": false
+    },
+    {
+     "word": "automatisieren – automatisierte – hat automatisiert",
+     "translation": "автоматизувати",
+     "example": "Viele Firmen wollen ihre Prozesse automatisieren.",
+     "known": false
+    },
+    {
+     "word": "die Berufsschule, -n",
+     "translation": "професійна школа",
+     "example": "Zwei Tage pro Woche bin ich in der Berufsschule.",
+     "known": false
+    },
+    {
+     "word": "der Betrieb, -e",
+     "translation": "підприємство, фірма",
+     "example": "In der Ausbildung arbeitet man drei Tage im Betrieb.",
+     "known": false
+    },
+    {
+     "word": "das Praktikum, Praktika",
+     "translation": "стажування, практика",
+     "example": "Ich mache im Sommer ein Praktikum.",
+     "known": false
+    },
+    {
+     "word": "der Praktikant, -en (n-Dekl.)",
+     "translation": "практикант",
+     "example": "Der Chef hat den Praktikanten gelobt.",
+     "known": false
+    },
+    {
+     "word": "der Abschluss, Abschlüsse",
+     "translation": "закінчення навчання / диплом",
+     "example": "Nach dem Abschluss möchte ich in einer IT-Firma arbeiten.",
+     "known": false
+    },
+    {
+     "word": "die Prüfung, -en",
+     "translation": "іспит",
+     "example": "Die Prüfung findet im Juni statt.",
+     "known": false
+    },
+    {
+     "word": "bestehen – bestand – hat bestanden",
+     "translation": "скласти (іспит)",
+     "example": "Ich will die B2-Prüfung beim ersten Mal bestehen.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "04 B2 Abstrakt",
+   "words": [
+    {
+     "word": "die Erfahrung, -en",
+     "translation": "досвід",
+     "example": "Ich habe schon Erfahrung in der Gastronomie.",
+     "known": false
+    },
+    {
+     "word": "der Vorteil, -e",
+     "translation": "перевага",
+     "example": "Ein Vorteil der Ausbildung ist das eigene Gehalt.",
+     "known": false
+    },
+    {
+     "word": "der Nachteil, -e",
+     "translation": "недолік",
+     "example": "Der Nachteil ist, dass man früh aufstehen muss.",
+     "known": false
+    },
+    {
+     "word": "die Entscheidung, -en",
+     "translation": "рішення (вибір)",
+     "example": "Das war die richtige Entscheidung.",
+     "known": false
+    },
+    {
+     "word": "die Möglichkeit, -en",
+     "translation": "можливість",
+     "example": "In Deutschland habe ich viele Möglichkeiten.",
+     "known": false
+    },
+    {
+     "word": "die Meinung, -en",
+     "translation": "думка",
+     "example": "Meiner Meinung nach ist Deutsch nicht so schwer.",
+     "known": false
+    },
+    {
+     "word": "die Ansicht, -en",
+     "translation": "погляд, думка",
+     "example": "Ich bin anderer Ansicht als mein Chef.",
+     "known": false
+    },
+    {
+     "word": "die Ursache, -n",
+     "translation": "причина",
+     "example": "Was ist die Ursache für das Problem?",
+     "known": false
+    },
+    {
+     "word": "die Folge, -n",
+     "translation": "наслідок",
+     "example": "Stress kann negative Folgen haben.",
+     "known": false
+    },
+    {
+     "word": "das Ziel, -e",
+     "translation": "мета, ціль",
+     "example": "Mein Ziel ist das B2-Zertifikat.",
+     "known": false
+    },
+    {
+     "word": "die Herausforderung, -en",
+     "translation": "виклик, складне завдання",
+     "example": "Die Ausbildung ist eine große Herausforderung.",
+     "known": false
+    },
+    {
+     "word": "die Bedingung, -en",
+     "translation": "умова",
+     "example": "Die Arbeitsbedingungen in der Küche sind hart.",
+     "known": false
+    },
+    {
+     "word": "der Unterschied, -e",
+     "translation": "різниця",
+     "example": "Was ist der Unterschied zwischen Lohn und Gehalt?",
+     "known": false
+    },
+    {
+     "word": "die Entwicklung, -en",
+     "translation": "розвиток",
+     "example": "Die Entwicklung der IT geht sehr schnell.",
+     "known": false
+    },
+    {
+     "word": "die Gesellschaft, -en",
+     "translation": "суспільство / товариство (фірма)",
+     "example": "Computer verändern die Gesellschaft.",
+     "known": false
+    },
+    {
+     "word": "die Umwelt (nur Sg.)",
+     "translation": "довкілля",
+     "example": "Wir trennen den Müll, um die Umwelt zu schützen.",
+     "known": false
+    },
+    {
+     "word": "der Einfluss, Einflüsse",
+     "translation": "вплив",
+     "example": "Das Wetter hat Einfluss auf die Zahl der Gäste.",
+     "known": false
+    },
+    {
+     "word": "die Gelegenheit, -en",
+     "translation": "нагода, шанс",
+     "example": "Ich nutze jede Gelegenheit, Deutsch zu sprechen.",
+     "known": false
+    },
+    {
+     "word": "das Verhalten (nur Sg.)",
+     "translation": "поведінка",
+     "example": "Sein Verhalten gegenüber Gästen ist sehr höflich.",
+     "known": false
+    },
+    {
+     "word": "entscheiden – entschied – hat entschieden / sich entscheiden für + Akk.",
+     "translation": "вирішувати / зробити вибір на користь",
+     "example": "Ich habe mich für eine Ausbildung in der IT entschieden.",
+     "known": false
+    },
+    {
+     "word": "beeinflussen – beeinflusste – hat beeinflusst",
+     "translation": "впливати на",
+     "example": "Der Lohn beeinflusst meine Entscheidung.",
+     "known": false
+    },
+    {
+     "word": "verschieben – verschob – hat verschoben",
+     "translation": "відкладати, переносити",
+     "example": "Wir müssen das Treffen auf Montag verschieben.",
+     "known": false
+    },
+    {
+     "word": "erreichen – erreichte – hat erreicht",
+     "translation": "досягати",
+     "example": "Ich will mein Ziel bis Juni erreichen.",
+     "known": false
+    },
+    {
+     "word": "unterstützen – unterstützte – hat unterstützt",
+     "translation": "підтримувати",
+     "example": "Meine Kollegen unterstützen mich beim Deutschlernen.",
+     "known": false
+    },
+    {
+     "word": "vermeiden – vermied – hat vermieden",
+     "translation": "уникати",
+     "example": "Ich versuche, Fehler zu vermeiden.",
+     "known": false
+    },
+    {
+     "word": "verbessern – verbesserte – hat verbessert",
+     "translation": "покращувати",
+     "example": "Ich möchte meine Grammatik verbessern.",
+     "known": false
+    },
+    {
+     "word": "bewältigen – bewältigte – hat bewältigt",
+     "translation": "впоратися з (складним завданням)",
+     "example": "Am Wochenende bewältigen wir über 200 Bestellungen.",
+     "known": false
+    },
+    {
+     "word": "zurechtkommen mit + Dat. – kam zurecht – ist zurechtgekommen",
+     "translation": "давати раду, справлятися з",
+     "example": "Ich komme mit dem neuen Chef gut zurecht.",
+     "known": false
+    },
+    {
+     "word": "zuverlässig",
+     "translation": "надійний",
+     "example": "Er ist ein zuverlässiger Kollege.",
+     "known": false
+    },
+    {
+     "word": "selbstständig",
+     "translation": "самостійний",
+     "example": "In der Küche arbeite ich schon sehr selbstständig.",
+     "known": false
+    },
+    {
+     "word": "notwendig",
+     "translation": "необхідний",
+     "example": "Für die Ausbildung ist ein Schulabschluss notwendig.",
+     "known": false
+    },
+    {
+     "word": "erfolgreich",
+     "translation": "успішний",
+     "example": "Ich will die Prüfung erfolgreich bestehen.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "05 Verben Praep",
+   "words": [
+    {
+     "word": "warten auf + Akk. – wartete – hat gewartet",
+     "translation": "чекати на",
+     "example": "Ich warte auf die Lieferung.",
+     "known": false
+    },
+    {
+     "word": "sich freuen auf + Akk.",
+     "translation": "чекати з радістю (майбутнє)",
+     "example": "Ich freue mich auf das Wochenende.",
+     "known": false
+    },
+    {
+     "word": "sich freuen über + Akk.",
+     "translation": "радіти (тому, що вже є)",
+     "example": "Ich freue mich über das Lob vom Chef.",
+     "known": false
+    },
+    {
+     "word": "sich ärgern über + Akk.",
+     "translation": "злитися на, дратуватися через",
+     "example": "Der Chef ärgert sich über das Chaos.",
+     "known": false
+    },
+    {
+     "word": "sich interessieren für + Akk.",
+     "translation": "цікавитися",
+     "example": "Ich interessiere mich für Informatik.",
+     "known": false
+    },
+    {
+     "word": "sich kümmern um + Akk.",
+     "translation": "піклуватися про, займатися",
+     "example": "Ich kümmere mich um die Bestellungen.",
+     "known": false
+    },
+    {
+     "word": "sich konzentrieren auf + Akk.",
+     "translation": "зосереджуватися на",
+     "example": "Beim Schneiden muss man sich auf das Messer konzentrieren.",
+     "known": false
+    },
+    {
+     "word": "sich vorbereiten auf + Akk. – bereitete sich vor – hat sich vorbereitet",
+     "translation": "готуватися до",
+     "example": "Ich bereite mich auf die B2-Prüfung vor.",
+     "known": false
+    },
+    {
+     "word": "teilnehmen an + Dat. – nahm teil – hat teilgenommen",
+     "translation": "брати участь у",
+     "example": "Ich habe an einem Python-Kurs teilgenommen.",
+     "known": false
+    },
+    {
+     "word": "denken an + Akk. – dachte – hat gedacht",
+     "translation": "думати про",
+     "example": "Ich denke oft an meine Familie.",
+     "known": false
+    },
+    {
+     "word": "sprechen über + Akk. / mit + Dat. – sprach – hat gesprochen",
+     "translation": "говорити про / з",
+     "example": "Ich habe mit dem Chef über meinen Urlaub gesprochen.",
+     "known": false
+    },
+    {
+     "word": "fragen nach + Dat.",
+     "translation": "питати про",
+     "example": "Der Gast fragt nach der Speisekarte.",
+     "known": false
+    },
+    {
+     "word": "sich erinnern an + Akk.",
+     "translation": "пам'ятати, згадувати",
+     "example": "Ich erinnere mich an meinen ersten Arbeitstag.",
+     "known": false
+    },
+    {
+     "word": "sich gewöhnen an + Akk.",
+     "translation": "звикати до",
+     "example": "Ich habe mich an die Hitze in der Küche gewöhnt.",
+     "known": false
+    },
+    {
+     "word": "abhängen von + Dat. – hing ab – hat abgehangen",
+     "translation": "залежати від",
+     "example": "Das hängt vom Wetter ab.",
+     "known": false
+    },
+    {
+     "word": "bestehen aus + Dat.",
+     "translation": "складатися з",
+     "example": "Die Soße besteht aus fünf Zutaten.",
+     "known": false
+    },
+    {
+     "word": "sich beschäftigen mit + Dat.",
+     "translation": "займатися (чимось)",
+     "example": "Abends beschäftige ich mich mit Programmieren.",
+     "known": false
+    },
+    {
+     "word": "Angst haben vor + Dat.",
+     "translation": "боятися (чогось)",
+     "example": "Ich habe keine Angst vor der Prüfung.",
+     "known": false
+    },
+    {
+     "word": "sich bedanken bei + Dat. für + Akk.",
+     "translation": "дякувати комусь за",
+     "example": "Ich bedanke mich bei dir für die Hilfe.",
+     "known": false
+    },
+    {
+     "word": "sich entschuldigen bei + Dat. für + Akk.",
+     "translation": "вибачатися перед кимось за",
+     "example": "Ich habe mich beim Gast für den Fehler entschuldigt.",
+     "known": false
+    },
+    {
+     "word": "träumen von + Dat.",
+     "translation": "мріяти про",
+     "example": "Ich träume von einer eigenen Firma.",
+     "known": false
+    },
+    {
+     "word": "bitten um + Akk. – bat – hat gebeten",
+     "translation": "просити про",
+     "example": "Ich bitte den Chef um einen freien Tag.",
+     "known": false
+    },
+    {
+     "word": "achten auf + Akk.",
+     "translation": "звертати увагу на",
+     "example": "Achte bitte auf die Haltbarkeit!",
+     "known": false
+    },
+    {
+     "word": "sich verlassen auf + Akk. – verließ sich – hat sich verlassen",
+     "translation": "покладатися на",
+     "example": "Der Chef verlässt sich auf mich.",
+     "known": false
+    },
+    {
+     "word": "gehören zu + Dat.",
+     "translation": "належати до (бути частиною)",
+     "example": "Putzen gehört zu meinen Aufgaben.",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "06 Verben Dativ",
+   "words": [
+    {
+     "word": "helfen + Dat. – half – hat geholfen",
+     "translation": "допомагати комусь",
+     "example": "Ich helfe dem Koch bei der Vorbereitung.",
+     "known": false
+    },
+    {
+     "word": "gefallen + Dat. – gefiel – hat gefallen",
+     "translation": "подобатися комусь",
+     "example": "Die Arbeit gefällt mir nicht immer.",
+     "known": false
+    },
+    {
+     "word": "gehören + Dat.",
+     "translation": "належати комусь",
+     "example": "Wem gehört dieses Messer?",
+     "known": false
+    },
+    {
+     "word": "danken + Dat.",
+     "translation": "дякувати комусь",
+     "example": "Ich danke dir für deine Hilfe.",
+     "known": false
+    },
+    {
+     "word": "antworten + Dat. – antwortete – hat geantwortet",
+     "translation": "відповідати комусь",
+     "example": "Ich habe dem Chef noch nicht geantwortet.",
+     "known": false
+    },
+    {
+     "word": "passen + Dat.",
+     "translation": "підходити комусь",
+     "example": "Passt dir Montag um zehn?",
+     "known": false
+    },
+    {
+     "word": "fehlen + Dat.",
+     "translation": "бракувати комусь / сумувати за",
+     "example": "Mir fehlt meine Familie.",
+     "known": false
+    },
+    {
+     "word": "gratulieren + Dat.",
+     "translation": "вітати когось",
+     "example": "Ich gratuliere dir zum Geburtstag!",
+     "known": false
+    },
+    {
+     "word": "glauben + Dat. (Person)",
+     "translation": "вірити комусь",
+     "example": "Ich glaube dir.",
+     "known": false
+    },
+    {
+     "word": "vertrauen + Dat.",
+     "translation": "довіряти комусь",
+     "example": "Der Chef vertraut seinen Mitarbeitern.",
+     "known": false
+    },
+    {
+     "word": "folgen + Dat. – folgte – ist gefolgt",
+     "translation": "йти слідом за / слідувати",
+     "example": "Folgen Sie mir bitte!",
+     "known": false
+    },
+    {
+     "word": "schmecken + Dat.",
+     "translation": "смакувати комусь",
+     "example": "Hat Ihnen das Essen geschmeckt?",
+     "known": false
+    }
+   ]
+  },
+  {
+   "name": "07 Konnektoren",
+   "words": [
+    {
+     "word": "weil (Verb am Ende)",
+     "translation": "бо, тому що",
+     "example": "Ich bin müde, weil ich zehn Stunden gearbeitet habe.",
+     "known": false
+    },
+    {
+     "word": "obwohl (Verb am Ende)",
+     "translation": "хоча",
+     "example": "Obwohl ich müde bin, lerne ich noch Deutsch.",
+     "known": false
+    },
+    {
+     "word": "nachdem (Verb am Ende)",
+     "translation": "після того як",
+     "example": "Nachdem ich die Küche geputzt hatte, ging ich nach Hause.",
+     "known": false
+    },
+    {
+     "word": "während (Verb am Ende)",
+     "translation": "поки / тоді як",
+     "example": "Während ich spüle, putzt mein Kollege den Boden.",
+     "known": false
+    },
+    {
+     "word": "sobald (Verb am Ende)",
+     "translation": "щойно, як тільки",
+     "example": "Sobald die Lieferung kommt, rufe ich dich an.",
+     "known": false
+    },
+    {
+     "word": "falls (Verb am Ende)",
+     "translation": "якщо, у разі якщо",
+     "example": "Falls du Hilfe brauchst, sag es mir.",
+     "known": false
+    },
+    {
+     "word": "denn (normale Wortstellung)",
+     "translation": "бо (звичайний порядок слів)",
+     "example": "Ich komme später, denn mein Bus hat Verspätung.",
+     "known": false
+    },
+    {
+     "word": "deshalb (Verb direkt danach)",
+     "translation": "тому",
+     "example": "Der Bus kam nicht, deshalb kam ich zu spät.",
+     "known": false
+    },
+    {
+     "word": "trotzdem (Verb direkt danach)",
+     "translation": "попри це, все одно",
+     "example": "Ich war krank, trotzdem bin ich zur Arbeit gegangen.",
+     "known": false
+    },
+    {
+     "word": "außerdem (Verb direkt danach)",
+     "translation": "крім того",
+     "example": "Die Arbeit ist hart, außerdem ist der Lohn niedrig.",
+     "known": false
+    },
+    {
+     "word": "allerdings (Verb direkt danach)",
+     "translation": "однак, щоправда",
+     "example": "Die Ausbildung ist interessant, allerdings verdient man wenig.",
+     "known": false
+    },
+    {
+     "word": "sondern (nach Verneinung)",
+     "translation": "а (після заперечення)",
+     "example": "Ich bin nicht Koch, sondern Küchenhilfe.",
+     "known": false
+    }
+   ]
+  }
+ ]
+}
