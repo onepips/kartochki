@@ -91,6 +91,7 @@ async function exportAll() {
     const out = [];
     for (const w of list) {
       const item = { word: w.word, translation: w.translation, known: !!w.known };
+      if (w.example) item.example = w.example;
       if (w.photoFront) item.photoFront = await blobToDataUrl(w.photoFront);
       if (w.photo) item.photo = await blobToDataUrl(w.photo);
       out.push(item);
@@ -120,9 +121,75 @@ function pickImportFile() {
   input.click();
 }
 
+// Розбирає один рядок з урахуванням лапок ("текст; з роздільником")
+function splitLine(line, sep) {
+  const out = [];
+  let cur = '', q = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (q) {
+      if (c === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+      else if (c === '"') q = false;
+      else cur += c;
+    } else if (c === '"' && cur === '') q = true;
+    else if (c === sep) { out.push(cur); cur = ''; }
+    else cur += c;
+  }
+  out.push(cur);
+  return out.map(s => s.trim());
+}
+
+function stripHtml(s) {
+  const d = document.createElement('div');
+  d.innerHTML = s.replace(/<br\s*\/?>/gi, ' ');
+  return d.textContent.trim();
+}
+
+// Текстовий файл Anki: слово; переклад; приклад; теги. Кожен тег стає папкою
+function parseAnki(text, fileName) {
+  const seps = { semicolon: ';', tab: '\t', comma: ',', pipe: '|', colon: ':', space: ' ' };
+  let sep = null, html = false, tagsCol = 0, columns = null;
+  const rows = [];
+  for (const raw of text.replace(/^﻿/, '').split(/\r?\n/)) {
+    if (raw.startsWith('#')) {
+      const m = raw.match(/^#([^:]+):(.*)$/);
+      if (!m) continue;
+      const key = m[1].trim().toLowerCase(), val = m[2].trim();
+      if (key === 'separator') sep = seps[val.toLowerCase()] || val;
+      else if (key === 'html') html = val === 'true';
+      else if (key === 'tags column') tagsCol = parseInt(val, 10) || 0;
+      else if (key === 'columns') columns = val;
+      continue;
+    }
+    if (raw.trim()) rows.push(raw);
+  }
+  if (!rows.length) return null;
+  if (!sep) sep = rows[0].includes('\t') ? '\t' : ';';
+  if (columns && !tagsCol) {
+    const i = splitLine(columns, sep).findIndex(c => /^tags$/i.test(c));
+    if (i >= 0) tagsCol = i + 1;
+  }
+
+  const base = fileName.replace(/\.[^.]+$/, '').replace(/_/g, ' ');
+  const groups = new Map();
+  for (const row of rows) {
+    const cells = splitLine(row, sep).map(c => html ? stripHtml(c) : c);
+    const tag = tagsCol ? (cells[tagsCol - 1] || '').split(/\s+/)[0] : '';
+    const fields = cells.filter((_, i) => i !== tagsCol - 1);
+    const [word, translation, example] = fields;
+    if (!word || !translation) continue;
+    const name = tag ? tag.replace(/_/g, ' ') : base;
+    if (!groups.has(name)) groups.set(name, []);
+    groups.get(name).push({ word, translation, example: example || '' });
+  }
+  if (!groups.size) return null;
+  return { folders: [...groups].map(([name, words]) => ({ name, words })) };
+}
+
 async function importFile(file) {
+  const text = await file.text();
   let data;
-  try { data = JSON.parse(await file.text()); } catch { data = null; }
+  try { data = JSON.parse(text); } catch { data = parseAnki(text, file.name); }
   if (!data || !Array.isArray(data.folders)) { toast('Це не файл з картками'); return; }
 
   const existing = new Set((await DB.all('folders')).map(f => f.name));
@@ -148,6 +215,7 @@ async function importFile(file) {
         folderId,
         word: String(w.word),
         translation: String(w.translation),
+        example: w.example ? String(w.example) : '',
         photoFront: w.photoFront ? await (await fetch(w.photoFront)).blob() : null,
         photo: w.photo ? await (await fetch(w.photo)).blob() : null,
         known: !!w.known,
@@ -185,11 +253,15 @@ async function renderFolder(id) {
   const [f, words] = await Promise.all([DB.get('folders', id), DB.wordsIn(id)]);
   if (!f) { location.hash = ''; return; }
   freePhotoUrls();
-  words.sort((a, b) => b.createdAt - a.createdAt);
+  const ch = chunkOf(f, words);
+  const chunkWords = ch.words;
+  const chunked = ch.count > 1;
 
   const onlyUnknown = !!f.onlyUnknown;
-  const unknownCount = words.filter(w => !w.known).length;
-  const studyCount = onlyUnknown ? unknownCount : words.length;
+  const unknownCount = chunkWords.filter(w => !w.known).length;
+  const studyCount = onlyUnknown ? unknownCount : chunkWords.length;
+  // У списку новіші слова зверху
+  const listWords = chunkWords.slice().reverse();
 
   $app.innerHTML = `
     <header class="top top-back">
@@ -197,8 +269,23 @@ async function renderFolder(id) {
       <h1>${esc(f.name)}</h1>
     </header>
 
+    <div class="chips">
+      <button class="chip" id="size">${ch.size ? `По ${ch.size} слів` : 'Усі слова'}</button>
+      <button class="chip" id="dir">${f.reverse ? 'Переклад → слово' : 'Слово → переклад'}</button>
+    </div>
+
+    ${chunked ? `
+    <div class="chunk-nav">
+      <button class="icon-btn" id="prev" aria-label="Попередня порція" ${ch.index === 0 ? 'disabled' : ''}>‹</button>
+      <div class="chunk-info">
+        <span class="chunk-title">Порція ${ch.index + 1} з ${ch.count}</span>
+        <span class="chunk-sub">слова ${ch.from}–${ch.to} · знаю ${chunkWords.length - unknownCount}/${chunkWords.length}</span>
+      </div>
+      <button class="icon-btn" id="next" aria-label="Наступна порція" ${ch.index === ch.count - 1 ? 'disabled' : ''}>›</button>
+    </div>` : ''}
+
     <div class="segment">
-      <button class="seg-btn${onlyUnknown ? '' : ' active'}" data-filter="all">Усі · ${words.length}</button>
+      <button class="seg-btn${onlyUnknown ? '' : ' active'}" data-filter="all">Усі · ${chunkWords.length}</button>
       <button class="seg-btn${onlyUnknown ? ' active' : ''}" data-filter="unknown">Не знаю · ${unknownCount}</button>
     </div>
 
@@ -210,9 +297,9 @@ async function renderFolder(id) {
         </button>`).join('')}
     </div>
 
-    <h2 class="section">Слова</h2>
+    <h2 class="section">${chunked ? `Слова порції` : `Слова`}</h2>
     <main class="list">
-      ${words.length ? words.map(w => `
+      ${listWords.length ? listWords.map(w => `
         <button class="word" data-word="${w.id}">
           ${(w.photoFront || w.photo) ? `<img class="thumb" src="${photoUrl(w.photoFront || w.photo)}" alt="">` : `<span class="thumb thumb-empty"></span>`}
           <span class="word-text">
@@ -225,6 +312,33 @@ async function renderFolder(id) {
     <button class="fab" id="add" aria-label="Нове слово">+</button>`;
 
   $app.querySelector('#back').onclick = () => { location.hash = ''; };
+
+  $app.querySelector('#size').onclick = async () => {
+    const v = await actionSheet('Скільки слів вчити за раз', [
+      { label: 'По 10', value: 10 },
+      { label: 'По 15', value: 15 },
+      { label: 'По 20', value: 20 },
+      { label: 'По 30', value: 30 },
+      { label: 'Усі слова одразу', value: 0 },
+    ]);
+    if (v === null) return;
+    await DB.put('folders', { ...f, chunkSize: v, chunkIndex: 0 });
+    renderFolder(id);
+  };
+
+  $app.querySelector('#dir').onclick = async () => {
+    await DB.put('folders', { ...f, reverse: !f.reverse });
+    renderFolder(id);
+  };
+
+  const goChunk = async delta => {
+    await DB.put('folders', { ...f, chunkIndex: ch.index + delta });
+    renderFolder(id);
+  };
+  if (chunked) {
+    $app.querySelector('#prev').onclick = () => goChunk(-1);
+    $app.querySelector('#next').onclick = () => goChunk(1);
+  }
 
   $app.querySelectorAll('[data-filter]').forEach(b => b.onclick = async () => {
     await DB.put('folders', { ...f, onlyUnknown: b.dataset.filter === 'unknown' });
@@ -269,6 +383,7 @@ function wordSheet(w, folderId) {
       <form class="sheet-form">
         <input class="input" name="word" type="text" placeholder="Слово або речення" value="${esc(w ? w.word : '')}" autocomplete="off" autocapitalize="off">
         <input class="input" name="tr" type="text" placeholder="Переклад" value="${esc(w ? w.translation : '')}" autocomplete="off">
+        <input class="input" name="ex" type="text" placeholder="Приклад речення (за бажанням)" value="${esc(w ? w.example || '' : '')}" autocomplete="off">
         <div class="photo-field" data-key="photoFront" data-label="Фото до слова"></div>
         <div class="photo-field" data-key="photo" data-label="Фото до перекладу"></div>
         <div class="sheet-actions">
@@ -315,9 +430,10 @@ function wordSheet(w, folderId) {
       const translation = form.tr.value.trim();
       if (!word) { form.word.focus(); return; }
       if (!translation) { form.tr.focus(); return; }
+      const example = form.ex.value.trim();
       await DB.put('words', w
-        ? { ...w, word, translation, ...photos }
-        : { id: uid(), folderId, word, translation, ...photos, known: false, createdAt: Date.now() });
+        ? { ...w, word, translation, example, ...photos }
+        : { id: uid(), folderId, word, translation, example, ...photos, known: false, createdAt: Date.now() });
       changed = true;
       s.close();
     };
@@ -345,12 +461,9 @@ function shuffle(a) {
 
 // onlyIds — якщо треба пройти лише певні слова (напр. «повторити не знаю»)
 async function renderCards(folderId, onlyIds) {
-  const [f, all] = await Promise.all([DB.get('folders', folderId), DB.wordsIn(folderId)]);
-  if (!f) { location.hash = ''; return; }
-  let words = all;
-  if (onlyIds) words = all.filter(w => onlyIds.includes(w.id));
-  else if (f.onlyUnknown) words = all.filter(w => !w.known);
-  if (!words.length) { location.hash = '#/folder/' + folderId; return; }
+  const d = await loadStudy(folderId, onlyIds);
+  if (!d) return;
+  const words = d.words;
 
   freePhotoUrls();
   const deck = shuffle(words);
@@ -394,6 +507,7 @@ async function renderCards(folderId, onlyIds) {
             ${w.photo ? `<img class="card-photo" src="${photoUrl(w.photo)}" alt="" draggable="false">` : ''}
             <span class="card-word${big(w.translation)}">${esc(w.translation)}</span>
             <span class="card-sub">${esc(w.word)}</span>
+            ${w.example ? `<span class="card-example">${esc(w.example)}</span>` : ''}
           </div>
         </div>
         <div class="stamp stamp-yes">ЗНАЮ</div>
@@ -464,21 +578,44 @@ async function renderCards(folderId, onlyIds) {
 // Записує відповідь і оновлює позначку «знаю / не знаю»
 function mark(w, known, res) {
   (known ? res.known : res.unknown).push(w.id);
-  if (w.known !== known) {
-    w.known = known;
-    DB.put('words', { ...w });
+  const src = w._src || w; // справжнє слово, а не перевернута копія
+  if (src.known !== known) {
+    src.known = w.known = known;
+    DB.put('words', { ...src });
   }
+}
+
+// Для напрямку «переклад → слово» міняємо сторони місцями (лише для показу)
+function flipSides(w) {
+  return { ...w, word: w.translation, translation: w.word, photoFront: w.photo || null, photo: w.photoFront || null, _src: w };
 }
 
 // Завантажує слова для навчання з урахуванням перемикача «Усі / Не знаю»
 async function loadStudy(folderId, onlyIds) {
   const [f, all] = await Promise.all([DB.get('folders', folderId), DB.wordsIn(folderId)]);
   if (!f) { location.hash = ''; return null; }
-  let words = all;
+  let words;
   if (onlyIds) words = all.filter(w => onlyIds.includes(w.id));
-  else if (f.onlyUnknown) words = all.filter(w => !w.known);
+  else {
+    words = chunkOf(f, all).words;
+    if (f.onlyUnknown) words = words.filter(w => !w.known);
+  }
   if (!words.length) { location.hash = '#/folder/' + folderId; return null; }
+  if (f.reverse) return { f, all: all.map(flipSides), words: words.map(flipSides) };
   return { f, all, words };
+}
+
+// Поточна порція слів папки. size 0 = усі слова
+function chunkOf(f, all) {
+  const ordered = all.slice().sort((a, b) => a.createdAt - b.createdAt);
+  const size = f.chunkSize || 0;
+  if (!size || ordered.length <= size) {
+    return { words: ordered, index: 0, count: 1, from: 1, to: ordered.length, size };
+  }
+  const count = Math.ceil(ordered.length / size);
+  const index = Math.min(Math.max(f.chunkIndex || 0, 0), count - 1);
+  const from = index * size;
+  return { words: ordered.slice(from, from + size), index, count, from: from + 1, to: Math.min(from + size, ordered.length), size };
 }
 
 function studyHeader(title) {

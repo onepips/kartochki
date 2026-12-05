@@ -359,3 +359,59 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 button:focus { outline: none; }
 button:focus-visible { outline: 2px solid var(--accent-hi); outline-offset: 2px; }
+
+.photo-field { display: flex; flex-direction: column; gap: 6px; }
+.photo-label { font-size: 13px; color: var(--muted); }
+.photo-preview img { max-height: 120px; }
+
+/* Повідомлення */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(100px + env(safe-area-inset-bottom));
+  transform: translate(-50%, 10px);
+  max-width: calc(100% - 32px);
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  font-size: 15px;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.25s, transform 0.25s;
+  z-index: 20;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+.top-home .icon-btn { margin-left: auto; margin-right: -10px; }
+
+/* ---------- Порції ---------- */
+.chip {
+  margin-left: auto;
+  flex: none;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+.chip:active { background: var(--surface-2); }
+
+.chunk-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 6px;
+  margin-bottom: 12px;
+}
+.chunk-nav .icon-btn { font-size: 28px; color: var(--text); }
+.chunk-nav .icon-btn:disabled { color: var(--line); }
+.chunk-info { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.chunk-title { font-weight: 600; }
+.chunk-sub { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.chips { display: flex; gap: 8px; margin: -4px 0 12px; flex-wrap: wrap; }
+.chips .chip { margin-left: 0; }
+.card-example { font-size: 15px; font-style: italic; color: var(--muted); line-height: 1.4; max-width: 100%; overflow-wrap: anywhere; }
