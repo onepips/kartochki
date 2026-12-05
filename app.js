@@ -117,7 +117,16 @@ function pickImportFile() {
   const input = document.createElement('input');
   input.type = 'file';
   // Без фільтра типу: iOS іноді робить .json файли сірими. Вміст перевіряється після вибору
-  input.onchange = () => input.files[0] && importFile(input.files[0]);
+  // На айфоні поле вибору файлу має бути на сторінці, інакше iOS «губить» вибраний файл
+  input.style.display = 'none';
+  document.body.appendChild(input);
+  input.onchange = async () => {
+    const file = input.files[0];
+    input.remove();
+    if (!file) return;
+    try { await importFile(file); }
+    catch (e) { toast('Помилка імпорту: ' + (e && e.message || e)); }
+  };
   input.click();
 }
 
