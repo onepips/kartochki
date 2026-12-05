@@ -40,6 +40,17 @@ const DB = {
   async wordsIn(folderId) {
     return req((await store('words')).index('folderId').getAll(folderId));
   },
+  // Зберігає багато записів за один раз (для імпорту)
+  async putMany(name, arr) {
+    const d = await openDB();
+    const tx = d.transaction(name, 'readwrite');
+    const st = tx.objectStore(name);
+    arr.forEach(o => st.put(o));
+    return new Promise((resolve, reject) => {
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => reject(tx.error);
+    });
+  },
   // Видаляє папку разом з усіма її словами
   async deleteFolder(id) {
     const d = await openDB();

@@ -81,3 +81,13 @@ function confirmSheet(text, okText = 'Видалити') {
     s.el.querySelector('[data-ok]').onclick = () => { result = true; s.close(); };
   });
 }
+
+// Коротке повідомлення внизу екрана
+function toast(text) {
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.textContent = text;
+  document.body.appendChild(el);
+  requestAnimationFrame(() => el.classList.add('show'));
+  setTimeout(() => { el.classList.remove('show'); setTimeout(() => el.remove(), 300); }, 2600);
+}

@@ -1,5 +1,5 @@
 const $app = document.getElementById('app');
-const APP_VERSION = 9;
+const APP_VERSION = 10;
 
 // ---------- Головне меню ----------
 async function renderHome() {
