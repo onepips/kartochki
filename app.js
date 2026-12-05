@@ -1,5 +1,5 @@
 const $app = document.getElementById('app');
-const APP_VERSION = 8;
+const APP_VERSION = 9;
 
 // ---------- Головне меню ----------
 async function renderHome() {
@@ -44,12 +44,14 @@ async function renderHome() {
     const s = openSheet(`
       <h2 class="sheet-title">Резервна копія · версія ${APP_VERSION}</h2>
       <div class="sheet-list">
+        <button class="sheet-item" data-sets>Готові набори</button>
         <button class="sheet-item" data-export>Експорт у файл</button>
         <label class="sheet-item sheet-label">Імпорт з файлу<input type="file" hidden></label>
       </div>
       <button class="btn btn-ghost btn-block" data-cancel>Скасувати</button>`);
     s.el.querySelector('[data-cancel]').onclick = s.close;
     s.el.querySelector('[data-export]').onclick = () => { s.close(); exportAll(); };
+    s.el.querySelector('[data-sets]').onclick = () => { s.close(); chooseSet(); };
     const input = s.el.querySelector('input[type=file]');
     input.onchange = async () => {
       const file = input.files[0];
@@ -125,6 +127,28 @@ async function exportAll() {
   a.download = file.name;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+// Готові набори лежать на сайті в папці sets/ — без вибору файлів на телефоні
+async function chooseSet() {
+  let list;
+  try {
+    const r = await fetch('sets/index.json', { cache: 'no-store' });
+    list = await r.json();
+  } catch {
+    toast('Не вдалося завантажити список. Перевір інтернет');
+    return;
+  }
+  const file = await actionSheet('Готові набори', list.map(x => ({ label: `${x.title} · ${x.sub}`, value: x.file })));
+  if (!file) return;
+  toast('Завантажую…');
+  try {
+    const r = await fetch('sets/' + file, { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status);
+    await importFile(new File([await r.blob()], file));
+  } catch (e) {
+    toast('Помилка: ' + (e && e.message || e));
+  }
 }
 
 function pickImportFile() {
